@@ -3,11 +3,11 @@
   "url": "ftp://ftp.nioch.nsc.ru/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-11-28T06:24:19.437Z",
-  "tcp_latency_ms": 919.427,
-  "started_at": "2026-11-28T06:25:41.132Z",
-  "listed_at": "2026-11-28T06:25:47.913Z",
-  "duration_ms": 6781.764,
+  "checked_at": "2026-11-29T05:43:14.644Z",
+  "tcp_latency_ms": 950.725,
+  "started_at": "2026-11-29T05:44:33.572Z",
+  "listed_at": "2026-11-29T05:44:39.594Z",
+  "duration_ms": 6022.679,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -61,14 +61,14 @@
     "other": 0,
     "file_bytes": 465,
     "oldest_modified_at": "1993-08-30T18:32:54Z",
-    "latest_modified_at": "2026-11-15T21:40:04Z"
+    "latest_modified_at": "2026-11-28T06:45:44Z"
   },
   "entries": [
     {
       "name": "incoming",
       "type": "directory",
       "size": 4096,
-      "modified_at": "2026-11-15T21:40:04Z",
+      "modified_at": "2026-11-28T06:45:44Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
