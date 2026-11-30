@@ -3,11 +3,11 @@
   "url": "ftp://ftp.saix.net/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-11-29T05:42:21.529Z",
-  "tcp_latency_ms": 211.251,
-  "started_at": "2026-11-29T05:44:19.468Z",
-  "listed_at": "2026-11-29T05:44:26.492Z",
-  "duration_ms": 7023.533,
+  "checked_at": "2026-11-30T06:16:48.302Z",
+  "tcp_latency_ms": 340.338,
+  "started_at": "2026-11-30T06:18:50.318Z",
+  "listed_at": "2026-11-30T06:18:53.787Z",
+  "duration_ms": 3468.208,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -59,9 +59,9 @@
     "directories": 1,
     "links": 0,
     "other": 0,
-    "file_bytes": 2052975845,
+    "file_bytes": 2053552785,
     "oldest_modified_at": "2017-03-29T11:55:50Z",
-    "latest_modified_at": "2026-11-26T21:50:46Z"
+    "latest_modified_at": "2026-11-29T23:41:04Z"
   },
   "entries": [
     {
@@ -105,8 +105,8 @@
     {
       "name": "ls-lR.gz",
       "type": "file",
-      "size": 225762037,
-      "modified_at": "2026-11-26T21:50:46Z",
+      "size": 225838998,
+      "modified_at": "2026-11-29T23:41:04Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -124,8 +124,8 @@
     {
       "name": "ls-lR",
       "type": "file",
-      "size": 1827213739,
-      "modified_at": "2026-11-26T21:44:26Z",
+      "size": 1827713718,
+      "modified_at": "2026-11-29T23:34:43Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
