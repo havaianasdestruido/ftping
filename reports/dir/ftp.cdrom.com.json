@@ -3,11 +3,11 @@
   "url": "ftp://ftp.cdrom.com/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-11-30T06:15:19.971Z",
-  "tcp_latency_ms": 197.819,
-  "started_at": "2026-11-30T06:18:31.115Z",
-  "listed_at": "2026-11-30T06:18:31.931Z",
-  "duration_ms": 815.698,
+  "checked_at": "2026-12-01T14:21:11.571Z",
+  "tcp_latency_ms": 80.402,
+  "started_at": "2026-12-01T14:23:57.110Z",
+  "listed_at": "2026-12-01T14:23:57.582Z",
+  "duration_ms": 471.876,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -17,7 +17,7 @@
   "unparsed_lines": 0,
   "server": {
     "welcome": "220 FTP Server ready.",
-    "login_response": "*** Welcome to the ftp.cdrom.com server! ***\n \n     You are user 1 out of a maximum of 10 authorized anonymous logins.\n     The current time here is Mon Nov 30 00:18:31 2026.\n     If you experience any problems here, contact : Your.a.idoit.moran@localhost\n \n \n230 Anonymous login ok, restrictions apply.",
+    "login_response": "*** Welcome to the ftp.cdrom.com server! ***\n \n     You are user 1 out of a maximum of 10 authorized anonymous logins.\n     The current time here is Tue Dec 01 08:23:57 2026.\n     If you experience any problems here, contact : Your.a.idoit.moran@localhost\n \n \n230 Anonymous login ok, restrictions apply.",
     "system": "UNIX Type: L8",
     "features": [
       "CLNT",
@@ -42,7 +42,7 @@
     "name": "/",
     "type": "directory",
     "size": null,
-    "modified_at": "2026-11-10T13:18:32Z",
+    "modified_at": "2026-11-20T18:26:49Z",
     "created_at": null,
     "accessed_at": null,
     "changed_at": null,
@@ -65,7 +65,7 @@
     "other": 0,
     "file_bytes": 268,
     "oldest_modified_at": "2025-08-21T19:30:43Z",
-    "latest_modified_at": "2026-11-29T09:26:37Z"
+    "latest_modified_at": "2026-11-20T18:26:49Z"
   },
   "entries": [
     {
@@ -110,7 +110,7 @@
       "name": "pub",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-11-10T13:18:32Z",
+      "modified_at": "2026-11-20T18:26:49Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -129,7 +129,7 @@
       "name": "uploads",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-11-29T09:26:37Z",
+      "modified_at": "2026-11-20T18:26:49Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

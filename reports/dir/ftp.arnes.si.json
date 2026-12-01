@@ -3,11 +3,11 @@
   "url": "ftp://ftp.arnes.si/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-11-30T06:18:01.379Z",
-  "tcp_latency_ms": 291.588,
-  "started_at": "2026-11-30T06:19:06.751Z",
-  "listed_at": "2026-11-30T06:19:09.553Z",
-  "duration_ms": 2802.176,
+  "checked_at": "2026-12-01T14:23:27.580Z",
+  "tcp_latency_ms": 228.612,
+  "started_at": "2026-12-01T14:24:27.941Z",
+  "listed_at": "2026-12-01T14:24:30.327Z",
+  "duration_ms": 2386.554,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,7 +58,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "1996-03-01T00:00:00",
-    "latest_modified_at": "2026-11-20T15:55:00"
+    "latest_modified_at": "2026-12-01T10:48:00"
   },
   "entries": [
     {
@@ -159,8 +159,8 @@
     {
       "name": "mirrors",
       "type": "directory",
-      "size": 208,
-      "modified_at": "2026-05-11T00:00:00",
+      "size": 186,
+      "modified_at": "2026-12-01T10:48:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
