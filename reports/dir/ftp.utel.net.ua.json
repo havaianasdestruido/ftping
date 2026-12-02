@@ -3,17 +3,17 @@
   "url": "ftp://ftp.utel.net.ua/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-01T14:23:32.788Z",
-  "tcp_latency_ms": 401.44,
-  "started_at": "2026-12-01T14:24:28.393Z",
-  "listed_at": "2026-12-01T14:24:28.592Z",
-  "duration_ms": 199.493,
+  "checked_at": "2026-12-02T20:11:33.049Z",
+  "tcp_latency_ms": 805.43,
+  "started_at": "2026-12-02T20:12:34.218Z",
+  "listed_at": "2026-12-02T20:12:34.834Z",
+  "duration_ms": 616.501,
   "path": "/",
   "login": "anonymous",
   "status": "error",
   "error": {
     "type": "error_perm",
-    "message": "530 You dont have access with your IP address to user : -  unknown . Add your IP to access list. Details : https://cityhost.ua/support/hosting/rabota-s-ftp/kak-dobavit-svoy-ip-v-perechen-razreshennyh-dlya-podklyucheniya/"
+    "message": "530 Wrong AUTH Data : login or password incorrect"
   },
   "listing_method": null,
   "timestamps_timezone": null,

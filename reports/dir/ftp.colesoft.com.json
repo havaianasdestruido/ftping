@@ -3,11 +3,11 @@
   "url": "ftp://ftp.colesoft.com/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-01T14:21:11.758Z",
-  "tcp_latency_ms": 62.589,
-  "started_at": "2026-12-01T14:23:57.110Z",
-  "listed_at": "2026-12-01T14:23:57.210Z",
-  "duration_ms": 100.341,
+  "checked_at": "2026-12-02T20:08:44.874Z",
+  "tcp_latency_ms": 157.372,
+  "started_at": "2026-12-02T20:11:56.711Z",
+  "listed_at": "2026-12-02T20:11:57.298Z",
+  "duration_ms": 587.6,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -71,7 +71,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2024-07-14T06:25:01Z",
-    "latest_modified_at": "2026-11-11T22:11:32Z"
+    "latest_modified_at": "2026-12-02T14:08:44Z"
   },
   "entries": [
     {
@@ -97,7 +97,7 @@
       "name": "incoming",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-11-11T14:53:23Z",
+      "modified_at": "2026-12-01T14:57:18Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -116,7 +116,7 @@
       "name": "package",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-11-11T22:11:32Z",
+      "modified_at": "2026-12-02T14:08:44Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

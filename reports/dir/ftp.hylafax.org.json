@@ -3,11 +3,11 @@
   "url": "ftp://ftp.hylafax.org/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-01T14:22:41.801Z",
-  "tcp_latency_ms": 42.8,
-  "started_at": "2026-12-01T14:24:18.085Z",
-  "listed_at": "2026-12-01T14:24:18.270Z",
-  "duration_ms": 185.071,
+  "checked_at": "2026-12-02T20:10:27.919Z",
+  "tcp_latency_ms": 316.942,
+  "started_at": "2026-12-02T20:12:20.676Z",
+  "listed_at": "2026-12-02T20:12:21.431Z",
+  "duration_ms": 754.884,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -57,7 +57,7 @@
     "other": 0,
     "file_bytes": 2259,
     "oldest_modified_at": "1998-10-09T00:00:00",
-    "latest_modified_at": "2026-12-01T09:15:00"
+    "latest_modified_at": "2026-12-02T09:15:00"
   },
   "entries": [
     {
@@ -254,7 +254,7 @@
       "name": "source",
       "type": "directory",
       "size": 4096,
-      "modified_at": "2026-12-01T09:15:00",
+      "modified_at": "2026-12-02T09:15:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
