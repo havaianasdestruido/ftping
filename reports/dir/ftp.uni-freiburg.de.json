@@ -3,11 +3,11 @@
   "url": "ftp://ftp.uni-freiburg.de/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-02T20:09:34.365Z",
-  "tcp_latency_ms": 3087.869,
-  "started_at": "2026-12-02T20:12:06.414Z",
-  "listed_at": "2026-12-02T20:12:09.130Z",
-  "duration_ms": 2715.548,
+  "checked_at": "2026-12-03T23:50:00.092Z",
+  "tcp_latency_ms": 630.947,
+  "started_at": "2026-12-03T23:52:35.938Z",
+  "listed_at": "2026-12-03T23:52:39.180Z",
+  "duration_ms": 3241.411,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,7 +58,7 @@
     "other": 0,
     "file_bytes": 49,
     "oldest_modified_at": "2003-07-10T00:00:00",
-    "latest_modified_at": "2026-11-27T06:15:00"
+    "latest_modified_at": "2026-12-03T08:55:00"
   },
   "entries": [
     {
@@ -121,8 +121,8 @@
     {
       "name": "incoming",
       "type": "directory",
-      "size": 98,
-      "modified_at": "2026-11-27T06:15:00",
+      "size": 130,
+      "modified_at": "2026-12-03T08:55:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

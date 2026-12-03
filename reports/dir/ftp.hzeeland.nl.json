@@ -3,11 +3,11 @@
   "url": "ftp://ftp.hzeeland.nl/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-02T20:10:18.951Z",
-  "tcp_latency_ms": 468.451,
-  "started_at": "2026-12-02T20:12:16.642Z",
-  "listed_at": "2026-12-02T20:12:18.850Z",
-  "duration_ms": 2208.527,
+  "checked_at": "2026-12-03T23:50:47.005Z",
+  "tcp_latency_ms": 305.045,
+  "started_at": "2026-12-03T23:52:47.530Z",
+  "listed_at": "2026-12-03T23:52:50.273Z",
+  "duration_ms": 2742.323,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -60,14 +60,14 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2024-02-13T00:00:00",
-    "latest_modified_at": "2026-10-08T13:45:00"
+    "latest_modified_at": "2026-12-03T07:55:00"
   },
   "entries": [
     {
       "name": "incoming",
       "type": "directory",
       "size": 4096,
-      "modified_at": "2026-10-08T13:45:00",
+      "modified_at": "2026-12-03T07:55:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

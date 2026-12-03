@@ -3,11 +3,11 @@
   "url": "ftp://ftp.dbit.com/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-02T20:08:49.871Z",
-  "tcp_latency_ms": 2481.94,
-  "started_at": "2026-12-02T20:11:57.119Z",
-  "listed_at": "2026-12-02T20:11:57.305Z",
-  "duration_ms": 185.27,
+  "checked_at": "2026-12-03T23:49:17.645Z",
+  "tcp_latency_ms": 1568.52,
+  "started_at": "2026-12-03T23:52:25.562Z",
+  "listed_at": "2026-12-03T23:52:26.172Z",
+  "duration_ms": 610.581,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -57,14 +57,14 @@
     "other": 0,
     "file_bytes": 215,
     "oldest_modified_at": "2002-08-14T15:07:19Z",
-    "latest_modified_at": "2026-11-24T23:05:36Z"
+    "latest_modified_at": "2026-12-03T03:38:29Z"
   },
   "entries": [
     {
       "name": "incoming",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-11-24T23:05:36Z",
+      "modified_at": "2026-12-03T03:38:29Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

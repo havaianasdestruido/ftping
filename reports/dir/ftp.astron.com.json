@@ -3,11 +3,11 @@
   "url": "ftp://ftp.astron.com/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-02T20:08:42.267Z",
-  "tcp_latency_ms": 111.373,
-  "started_at": "2026-12-02T20:11:56.707Z",
-  "listed_at": "2026-12-02T20:11:57.154Z",
-  "duration_ms": 447.235,
+  "checked_at": "2026-12-03T23:49:11.236Z",
+  "tcp_latency_ms": 171.384,
+  "started_at": "2026-12-03T23:52:25.241Z",
+  "listed_at": "2026-12-03T23:52:26.181Z",
+  "duration_ms": 940.057,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -65,14 +65,14 @@
     "other": 0,
     "file_bytes": 983,
     "oldest_modified_at": "2004-08-31T22:24:11Z",
-    "latest_modified_at": "2026-11-10T14:15:21Z"
+    "latest_modified_at": "2026-12-03T15:16:31Z"
   },
   "entries": [
     {
       "name": "pri",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-11-10T14:15:21Z",
+      "modified_at": "2026-12-03T15:16:31Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

@@ -3,11 +3,11 @@
   "url": "ftp://ftp.3gpp.org/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-02T20:10:22.432Z",
-  "tcp_latency_ms": 198.378,
-  "started_at": "2026-12-02T20:12:17.862Z",
-  "listed_at": "2026-12-02T20:12:20.044Z",
-  "duration_ms": 2182.443,
+  "checked_at": "2026-12-03T23:50:50.823Z",
+  "tcp_latency_ms": 168.671,
+  "started_at": "2026-12-03T23:52:48.897Z",
+  "listed_at": "2026-12-03T23:52:51.803Z",
+  "duration_ms": 2905.68,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -60,7 +60,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2008-11-04T18:53:00",
-    "latest_modified_at": "2026-12-02T08:56:00"
+    "latest_modified_at": "2026-12-03T10:15:00"
   },
   "entries": [
     {
@@ -181,7 +181,7 @@
       "name": "LS_Files",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-02T08:56:00",
+      "modified_at": "2026-12-03T10:15:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
