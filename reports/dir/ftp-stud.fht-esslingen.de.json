@@ -3,11 +3,11 @@
   "url": "ftp://ftp-stud.fht-esslingen.de/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-03T23:49:51.079Z",
-  "tcp_latency_ms": 880.552,
-  "started_at": "2026-12-03T23:52:31.894Z",
-  "listed_at": "2026-12-03T23:52:34.893Z",
-  "duration_ms": 2998.685,
+  "checked_at": "2026-12-04T12:59:35.667Z",
+  "tcp_latency_ms": 419.121,
+  "started_at": "2026-12-04T13:02:00.455Z",
+  "listed_at": "2026-12-04T13:02:04.145Z",
+  "duration_ms": 3689.62,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -56,9 +56,9 @@
     "directories": 3,
     "links": 13,
     "other": 0,
-    "file_bytes": 2561,
+    "file_bytes": 2621,
     "oldest_modified_at": "2001-09-24T00:00:00",
-    "latest_modified_at": "2026-12-04T00:52:00"
+    "latest_modified_at": "2026-12-04T14:02:00"
   },
   "entries": [
     {
@@ -293,7 +293,7 @@
       "name": "info",
       "type": "directory",
       "size": 4096,
-      "modified_at": "2026-12-04T00:52:00",
+      "modified_at": "2026-12-04T14:02:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -406,8 +406,8 @@
     {
       "name": "robots.txt",
       "type": "file",
-      "size": 416,
-      "modified_at": "2026-12-03T22:17:00",
+      "size": 476,
+      "modified_at": "2026-12-04T12:23:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

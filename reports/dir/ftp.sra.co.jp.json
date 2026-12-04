@@ -3,11 +3,11 @@
   "url": "ftp://ftp.sra.co.jp/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-03T23:50:30.401Z",
-  "tcp_latency_ms": 119.77,
-  "started_at": "2026-12-03T23:52:42.903Z",
-  "listed_at": "2026-12-03T23:52:44.506Z",
-  "duration_ms": 1602.489,
+  "checked_at": "2026-12-04T13:00:10.723Z",
+  "tcp_latency_ms": 465.233,
+  "started_at": "2026-12-04T13:02:11.714Z",
+  "listed_at": "2026-12-04T13:02:13.739Z",
+  "duration_ms": 2025.852,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -17,7 +17,7 @@
   "unparsed_lines": 0,
   "server": {
     "welcome": "220 SRA FTP Server",
-    "login_response": "Welcome to SRA archive.\n \n An unsupported service of SRA Inc, Tokyo, Japan.\n Use entirely at your own risk - no warranty is expressed or implied.\n \n If you have any problems using this service, please send E-mail to\n \"ftp-admin@sra.co.jp\"\n \n All transfers are logged with your host name and email address.\n If you don't like this policy, please disconnect now.\n \n Local time is Fri Dec 04 08:52:43 2026 (GMT+0900).\n230 Anonymous access granted, restrictions apply",
+    "login_response": "Welcome to SRA archive.\n \n An unsupported service of SRA Inc, Tokyo, Japan.\n Use entirely at your own risk - no warranty is expressed or implied.\n \n If you have any problems using this service, please send E-mail to\n \"ftp-admin@sra.co.jp\"\n \n All transfers are logged with your host name and email address.\n If you don't like this policy, please disconnect now.\n \n Local time is Fri Dec 04 22:02:12 2026 (GMT+0900).\n230 Anonymous access granted, restrictions apply",
     "system": "UNIX Type: L8",
     "features": [
       "CLNT",
@@ -63,7 +63,7 @@
     "other": 0,
     "file_bytes": 24003376,
     "oldest_modified_at": "1998-10-20T09:13:34Z",
-    "latest_modified_at": "2026-12-03T23:27:21Z"
+    "latest_modified_at": "2026-12-04T11:58:37Z"
   },
   "entries": [
     {
@@ -89,7 +89,7 @@
       "name": ".a",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-03T23:27:21Z",
+      "modified_at": "2026-12-04T11:58:37Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -108,7 +108,7 @@
       "name": ".r",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-03T23:27:21Z",
+      "modified_at": "2026-12-04T11:58:37Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -214,7 +214,7 @@
       "permissions": "lrwx------",
       "mode": "0700",
       "perm": "adfr",
-      "unique_id": "3A03FFAFU192890",
+      "unique_id": "3A03FFC9U192890",
       "media_type": null,
       "link_target": null
     },
@@ -233,7 +233,7 @@
       "permissions": "lrwx------",
       "mode": "0700",
       "perm": "adfr",
-      "unique_id": "3A03FFB0U1AF48B",
+      "unique_id": "3A03FFCAU1AF48B",
       "media_type": null,
       "link_target": null
     },

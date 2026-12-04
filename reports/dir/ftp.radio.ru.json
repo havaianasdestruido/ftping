@@ -3,31 +3,26 @@
   "url": "ftp://ftp.radio.ru/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-03T23:51:40.641Z",
-  "tcp_latency_ms": 905.681,
-  "started_at": "2026-12-03T23:53:01.509Z",
-  "listed_at": "2026-12-03T23:53:05.709Z",
-  "duration_ms": 4200.488,
+  "checked_at": "2026-12-04T13:01:11.219Z",
+  "tcp_latency_ms": 442.479,
+  "started_at": "2026-12-04T13:02:27.809Z",
+  "listed_at": "2026-12-04T13:02:45.571Z",
+  "duration_ms": 17762.196,
   "path": "/",
   "login": "anonymous",
-  "status": "ok",
-  "error": null,
-  "listing_method": "list",
-  "timestamps_timezone": "server-local",
+  "status": "error",
+  "error": {
+    "type": "TimeoutError",
+    "message": "timed out"
+  },
+  "listing_method": null,
+  "timestamps_timezone": null,
   "unparsed_lines": 0,
   "server": {
-    "welcome": "220 (vsFTPd 3.0.3)",
-    "login_response": "Login successful.",
-    "system": "UNIX Type: L8",
-    "features": [
-      "EPRT",
-      "EPSV",
-      "MDTM",
-      "PASV",
-      "REST",
-      "SIZE",
-      "TVFS"
-    ],
+    "welcome": null,
+    "login_response": null,
+    "system": null,
+    "features": [],
     "encoding": null
   },
   "root": {
@@ -50,34 +45,14 @@
     "link_target": null
   },
   "summary": {
-    "entries": 1,
+    "entries": 0,
     "files": 0,
-    "directories": 1,
+    "directories": 0,
     "links": 0,
     "other": 0,
     "file_bytes": 0,
-    "oldest_modified_at": "2026-01-07T00:00:00",
-    "latest_modified_at": "2026-01-07T00:00:00"
+    "oldest_modified_at": null,
+    "latest_modified_at": null
   },
-  "entries": [
-    {
-      "name": "pub",
-      "type": "directory",
-      "size": 4096,
-      "modified_at": "2026-01-07T00:00:00",
-      "created_at": null,
-      "accessed_at": null,
-      "changed_at": null,
-      "created_by": "1000",
-      "group": "1000",
-      "uid": null,
-      "gid": null,
-      "permissions": "drwxr-xr-x",
-      "mode": null,
-      "perm": null,
-      "unique_id": null,
-      "media_type": null,
-      "link_target": null
-    }
-  ]
+  "entries": []
 }
