@@ -3,11 +3,11 @@
   "url": "ftp://ftp.ai.kyutech.ac.jp/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-04T13:00:09.654Z",
-  "tcp_latency_ms": 1033.288,
-  "started_at": "2026-12-04T13:02:11.228Z",
-  "listed_at": "2026-12-04T13:02:14.417Z",
-  "duration_ms": 3189.006,
+  "checked_at": "2026-12-05T06:05:22.849Z",
+  "tcp_latency_ms": 813.323,
+  "started_at": "2026-12-05T06:07:31.484Z",
+  "listed_at": "2026-12-05T06:07:35.224Z",
+  "duration_ms": 3739.697,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,14 +58,14 @@
     "other": 0,
     "file_bytes": 4922,
     "oldest_modified_at": "2010-07-20T00:00:00",
-    "latest_modified_at": "2026-11-26T21:11:00"
+    "latest_modified_at": "2026-12-03T21:12:00"
   },
   "entries": [
     {
       "name": "GNU",
       "type": "directory",
       "size": 12288,
-      "modified_at": "2026-11-26T21:11:00",
+      "modified_at": "2026-12-03T21:12:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

@@ -3,11 +3,11 @@
   "url": "ftp://ftp.cubic.org/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-04T13:00:31.471Z",
-  "tcp_latency_ms": 307.562,
-  "started_at": "2026-12-04T13:02:17.773Z",
-  "listed_at": "2026-12-04T13:02:20.300Z",
-  "duration_ms": 2527.167,
+  "checked_at": "2026-12-05T06:05:46.652Z",
+  "tcp_latency_ms": 253.043,
+  "started_at": "2026-12-05T06:07:38.084Z",
+  "listed_at": "2026-12-05T06:07:39.700Z",
+  "duration_ms": 1615.685,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -42,7 +42,7 @@
     "name": "/",
     "type": "directory",
     "size": null,
-    "modified_at": "2026-12-04T03:19:04Z",
+    "modified_at": "2026-12-05T03:41:04Z",
     "created_at": null,
     "accessed_at": null,
     "changed_at": null,
@@ -65,7 +65,7 @@
     "other": 0,
     "file_bytes": 58795,
     "oldest_modified_at": "2015-12-25T21:13:27Z",
-    "latest_modified_at": "2026-12-04T03:19:04Z"
+    "latest_modified_at": "2026-12-05T03:41:04Z"
   },
   "entries": [
     {
@@ -91,7 +91,7 @@
       "name": "ls-lR",
       "type": "file",
       "size": 58439,
-      "modified_at": "2026-12-04T03:19:04Z",
+      "modified_at": "2026-12-05T03:41:04Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -102,7 +102,7 @@
       "permissions": "-rw-r--r--",
       "mode": "0644",
       "perm": "adfrw",
-      "unique_id": "FE03U280A79",
+      "unique_id": "FE03U281067",
       "media_type": null,
       "link_target": null
     },

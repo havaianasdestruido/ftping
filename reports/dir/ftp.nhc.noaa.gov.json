@@ -3,11 +3,11 @@
   "url": "ftp://ftp.nhc.noaa.gov/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-04T13:00:03.985Z",
-  "tcp_latency_ms": 319.343,
-  "started_at": "2026-12-04T13:02:09.330Z",
-  "listed_at": "2026-12-04T13:02:10.749Z",
-  "duration_ms": 1418.967,
+  "checked_at": "2026-12-05T06:05:16.628Z",
+  "tcp_latency_ms": 252.132,
+  "started_at": "2026-12-05T06:07:30.427Z",
+  "listed_at": "2026-12-05T06:07:31.049Z",
+  "duration_ms": 622.675,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -63,14 +63,14 @@
     "other": 0,
     "file_bytes": 677,
     "oldest_modified_at": "2024-03-27T00:18:53Z",
-    "latest_modified_at": "2026-12-02T15:09:24Z"
+    "latest_modified_at": "2026-12-04T16:17:32Z"
   },
   "entries": [
     {
       "name": "atcf",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-02T15:09:24Z",
+      "modified_at": "2026-12-04T16:17:32Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

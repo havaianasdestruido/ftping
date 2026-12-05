@@ -3,11 +3,11 @@
   "url": "ftp://ftp.unitopia.de/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-04T12:59:44.108Z",
-  "tcp_latency_ms": 558.227,
-  "started_at": "2026-12-04T13:02:05.104Z",
-  "listed_at": "2026-12-04T13:02:07.563Z",
-  "duration_ms": 2458.913,
+  "checked_at": "2026-12-05T06:04:55.620Z",
+  "tcp_latency_ms": 450.947,
+  "started_at": "2026-12-05T06:07:26.420Z",
+  "listed_at": "2026-12-05T06:07:27.932Z",
+  "duration_ms": 1512.12,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -62,7 +62,7 @@
     "other": 0,
     "file_bytes": 1358,
     "oldest_modified_at": "2001-12-14T23:23:18Z",
-    "latest_modified_at": "2026-12-04T02:47:08Z"
+    "latest_modified_at": "2026-12-05T02:47:08Z"
   },
   "entries": [
     {
@@ -88,7 +88,7 @@
       "name": "UNItopia",
       "type": "directory",
       "size": 4096,
-      "modified_at": "2026-12-04T02:47:08Z",
+      "modified_at": "2026-12-05T02:47:08Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

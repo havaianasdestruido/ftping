@@ -3,26 +3,34 @@
   "url": "ftp://ftp.lebedev.ru/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-04T13:01:05.035Z",
-  "tcp_latency_ms": 415.956,
-  "started_at": "2026-12-04T13:02:27.087Z",
-  "listed_at": "2026-12-04T13:02:57.345Z",
-  "duration_ms": 30258.051,
+  "checked_at": "2026-12-05T06:06:24.096Z",
+  "tcp_latency_ms": 440.765,
+  "started_at": "2026-12-05T06:07:48.114Z",
+  "listed_at": "2026-12-05T06:07:51.504Z",
+  "duration_ms": 3390.718,
   "path": "/",
   "login": "anonymous",
-  "status": "error",
-  "error": {
-    "type": "TimeoutError",
-    "message": "timed out"
-  },
-  "listing_method": null,
-  "timestamps_timezone": null,
+  "status": "ok",
+  "error": null,
+  "listing_method": "list",
+  "timestamps_timezone": "server-local",
   "unparsed_lines": 0,
   "server": {
-    "welcome": null,
-    "login_response": null,
-    "system": null,
-    "features": [],
+    "welcome": "220-P.N.Lebedev Physical Institute\n220-Russian Academy of Science\n220-FTP Server\n220 ",
+    "login_response": "Login successful.",
+    "system": "UNIX Type: L8",
+    "features": [
+      "AUTH",
+      "EPRT",
+      "EPSV",
+      "MDTM",
+      "PASV",
+      "PBSZ",
+      "PROT",
+      "REST",
+      "SIZE",
+      "TVFS"
+    ],
     "encoding": null
   },
   "root": {
@@ -45,14 +53,53 @@
     "link_target": null
   },
   "summary": {
-    "entries": 0,
-    "files": 0,
-    "directories": 0,
+    "entries": 2,
+    "files": 1,
+    "directories": 1,
     "links": 0,
     "other": 0,
-    "file_bytes": 0,
-    "oldest_modified_at": null,
-    "latest_modified_at": null
+    "file_bytes": 18,
+    "oldest_modified_at": "2022-09-28T00:00:00",
+    "latest_modified_at": "2026-10-20T12:33:00"
   },
-  "entries": []
+  "entries": [
+    {
+      "name": "aux.txt",
+      "type": "file",
+      "size": 18,
+      "modified_at": "2022-09-28T00:00:00",
+      "created_at": null,
+      "accessed_at": null,
+      "changed_at": null,
+      "created_by": "ftp",
+      "group": "ftp",
+      "uid": null,
+      "gid": null,
+      "permissions": "-rw-r--r--",
+      "mode": null,
+      "perm": null,
+      "unique_id": null,
+      "media_type": null,
+      "link_target": null
+    },
+    {
+      "name": "v",
+      "type": "directory",
+      "size": 122,
+      "modified_at": "2026-10-20T12:33:00",
+      "created_at": null,
+      "accessed_at": null,
+      "changed_at": null,
+      "created_by": "ftp",
+      "group": "ftp",
+      "uid": null,
+      "gid": null,
+      "permissions": "drwxr-xr-x",
+      "mode": null,
+      "perm": null,
+      "unique_id": null,
+      "media_type": null,
+      "link_target": null
+    }
+  ]
 }
