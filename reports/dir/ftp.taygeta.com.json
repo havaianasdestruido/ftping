@@ -3,11 +3,11 @@
   "url": "ftp://ftp.taygeta.com/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-05T06:04:33.780Z",
-  "tcp_latency_ms": 169.932,
-  "started_at": "2026-12-05T06:07:21.168Z",
-  "listed_at": "2026-12-05T06:07:24.546Z",
-  "duration_ms": 3378.007,
+  "checked_at": "2026-12-06T05:53:04.591Z",
+  "tcp_latency_ms": 153.844,
+  "started_at": "2026-12-06T05:55:37.481Z",
+  "listed_at": "2026-12-06T05:55:38.120Z",
+  "duration_ms": 639.008,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -17,11 +17,13 @@
   "unparsed_lines": 0,
   "server": {
     "welcome": "220 ProFTPD 1.3.5 Server (Taygeta Anonymous FTP Service) [10.250.7.157]",
-    "login_response": "Welcome to the Taygeta Scientific Inc anonymous FTP service\n        on ftp.taygeta.com. 130.213.45.219, you are user\n        number 1 of 24 anonymous users allowed.\n     \n \t  Please send any comments, suggestions, or reports of\n \t  problems to ftpadm@taygeta.com.  Problem reports should\n \t  include the time, date and your host name and IP.\n \t  \n \n          INCOMING CONTRIBUTIONS should go to /incoming or /incoming/forth\n \n \n     This archive is now searchable from http://www.taygeta.com/misc/ftp",
+    "login_response": "Welcome to the Taygeta Scientific Inc anonymous FTP service\n        on ftp.taygeta.com. ec2-3-42-157-135.us-west-2.compute.amazonaws.com, you are user\n        number 1 of 24 anonymous users allowed.\n     \n \t  Please send any comments, suggestions, or reports of\n \t  problems to ftpadm@taygeta.com.  Problem reports should\n \t  include the time, date and your host name and IP.\n \t  \n \n          INCOMING CONTRIBUTIONS should go to /incoming or /incoming/forth\n \n \n     This archive is now searchable fr",
     "system": "UNIX Type: L8",
     "features": [
-      "SIZE",
       "SITE",
+      "MFMT",
+      "LANG",
+      "SIZE",
       "MFF",
       "REST",
       "MLST",
@@ -29,9 +31,7 @@
       "EPRT",
       "EPSV",
       "MDTM",
-      "TVFS",
-      "MFMT",
-      "LANG"
+      "TVFS"
     ],
     "encoding": "utf-8"
   },
@@ -62,14 +62,14 @@
     "other": 0,
     "file_bytes": 1051,
     "oldest_modified_at": "2021-07-13T20:00:59Z",
-    "latest_modified_at": "2026-12-05T06:00:01Z"
+    "latest_modified_at": "2026-12-06T05:00:01Z"
   },
   "entries": [
     {
       "name": ".welcome",
       "type": "file",
       "size": 701,
-      "modified_at": "2026-12-05T06:00:01Z",
+      "modified_at": "2026-12-06T05:00:01Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
