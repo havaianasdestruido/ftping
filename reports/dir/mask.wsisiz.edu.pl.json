@@ -3,11 +3,11 @@
   "url": "ftp://mask.wsisiz.edu.pl/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-06T05:54:27.696Z",
-  "tcp_latency_ms": 350.567,
-  "started_at": "2026-12-06T05:56:02.357Z",
-  "listed_at": "2026-12-06T05:56:04.808Z",
-  "duration_ms": 2450.764,
+  "checked_at": "2026-12-07T06:20:29.556Z",
+  "tcp_latency_ms": 99.374,
+  "started_at": "2026-12-07T06:22:08.737Z",
+  "listed_at": "2026-12-07T06:22:10.134Z",
+  "duration_ms": 1397.016,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -47,7 +47,7 @@
     "name": "/",
     "type": "directory",
     "size": null,
-    "modified_at": "2026-12-06T02:56:32Z",
+    "modified_at": "2026-12-07T02:36:22Z",
     "created_at": null,
     "accessed_at": null,
     "changed_at": null,
@@ -68,9 +68,9 @@
     "directories": 2,
     "links": 0,
     "other": 0,
-    "file_bytes": 238492211,
+    "file_bytes": 238478200,
     "oldest_modified_at": "2015-04-07T11:00:57Z",
-    "latest_modified_at": "2026-12-06T02:56:11Z"
+    "latest_modified_at": "2026-12-07T02:36:00Z"
   },
   "entries": [
     {
@@ -114,8 +114,8 @@
     {
       "name": "ls-lR.Z",
       "type": "file",
-      "size": 37175661,
-      "modified_at": "2026-12-06T02:56:11Z",
+      "size": 37133773,
+      "modified_at": "2026-12-07T02:36:00Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -133,8 +133,8 @@
     {
       "name": "ls-lR.gz",
       "type": "file",
-      "size": 25594143,
-      "modified_at": "2026-12-06T02:56:11Z",
+      "size": 25597567,
+      "modified_at": "2026-12-07T02:36:00Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -152,8 +152,8 @@
     {
       "name": "ls-lR",
       "type": "file",
-      "size": 175722407,
-      "modified_at": "2026-12-06T02:56:11Z",
+      "size": 175746860,
+      "modified_at": "2026-12-07T02:36:00Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -164,7 +164,7 @@
       "permissions": "-rw-------",
       "mode": "0600",
       "perm": "dfr",
-      "unique_id": "FC00U3FF2005",
+      "unique_id": "FC00U3FF2013",
       "media_type": null,
       "link_target": null
     }

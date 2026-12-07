@@ -3,11 +3,11 @@
   "url": "ftp://ftp.helion.pl/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-06T05:54:25.619Z",
-  "tcp_latency_ms": 229.375,
-  "started_at": "2026-12-06T05:56:01.186Z",
-  "listed_at": "2026-12-06T05:56:04.246Z",
-  "duration_ms": 3060.349,
+  "checked_at": "2026-12-07T06:20:26.792Z",
+  "tcp_latency_ms": 127.213,
+  "started_at": "2026-12-07T06:22:07.794Z",
+  "listed_at": "2026-12-07T06:22:09.514Z",
+  "duration_ms": 1720.103,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -70,7 +70,7 @@
     "other": 0,
     "file_bytes": 133,
     "oldest_modified_at": "2004-06-22T08:12:42Z",
-    "latest_modified_at": "2026-12-06T05:25:30Z"
+    "latest_modified_at": "2026-12-07T05:20:10Z"
   },
   "entries": [
     {
@@ -134,7 +134,7 @@
       "name": "online",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-06T05:25:30Z",
+      "modified_at": "2026-12-07T05:20:10Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

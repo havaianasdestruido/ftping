@@ -3,11 +3,11 @@
   "url": "ftp://ftp.cdrom.com/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-06T05:52:40.134Z",
-  "tcp_latency_ms": 149.744,
-  "started_at": "2026-12-06T05:55:32.715Z",
-  "listed_at": "2026-12-06T05:55:33.497Z",
-  "duration_ms": 782.722,
+  "checked_at": "2026-12-07T06:18:31.732Z",
+  "tcp_latency_ms": 215.586,
+  "started_at": "2026-12-07T06:21:42.711Z",
+  "listed_at": "2026-12-07T06:21:44.583Z",
+  "duration_ms": 1872.5,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -17,7 +17,7 @@
   "unparsed_lines": 0,
   "server": {
     "welcome": "220 FTP Server ready.",
-    "login_response": "*** Welcome to the ftp.cdrom.com server! ***\n \n     You are user 1 out of a maximum of 10 authorized anonymous logins.\n     The current time here is Sat Dec 05 23:55:32 2026.\n     If you experience any problems here, contact : Your.a.idoit.moran@localhost\n \n \n230 Anonymous login ok, restrictions apply.",
+    "login_response": "*** Welcome to the ftp.cdrom.com server! ***\n \n     You are user 1 out of a maximum of 10 authorized anonymous logins.\n     The current time here is Mon Dec 07 00:21:43 2026.\n     If you experience any problems here, contact : Your.a.idoit.moran@localhost\n \n \n230 Anonymous login ok, restrictions apply.",
     "system": "UNIX Type: L8",
     "features": [
       "CLNT",
@@ -65,7 +65,7 @@
     "other": 0,
     "file_bytes": 268,
     "oldest_modified_at": "2025-08-21T19:30:43Z",
-    "latest_modified_at": "2026-11-20T18:26:49Z"
+    "latest_modified_at": "2026-12-06T06:40:20Z"
   },
   "entries": [
     {
@@ -129,7 +129,7 @@
       "name": "uploads",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-11-20T18:26:49Z",
+      "modified_at": "2026-12-06T06:40:20Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

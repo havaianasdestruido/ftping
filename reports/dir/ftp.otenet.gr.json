@@ -3,11 +3,11 @@
   "url": "ftp://ftp.otenet.gr/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-06T05:53:44.693Z",
-  "tcp_latency_ms": 454.187,
-  "started_at": "2026-12-06T05:55:47.875Z",
-  "listed_at": "2026-12-06T05:55:52.802Z",
-  "duration_ms": 4926.91,
+  "checked_at": "2026-12-07T06:19:41.150Z",
+  "tcp_latency_ms": 413.083,
+  "started_at": "2026-12-07T06:21:55.490Z",
+  "listed_at": "2026-12-07T06:21:58.182Z",
+  "duration_ms": 2691.798,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,14 +58,14 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2007-05-25T00:00:00",
-    "latest_modified_at": "2026-11-29T09:13:00"
+    "latest_modified_at": "2026-12-06T09:13:00"
   },
   "entries": [
     {
       "name": "FILELIST.gz",
       "type": "file",
       "size": 0,
-      "modified_at": "2026-11-29T09:13:00",
+      "modified_at": "2026-12-06T09:13:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
