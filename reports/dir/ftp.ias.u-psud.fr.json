@@ -3,11 +3,11 @@
   "url": "ftp://ftp.ias.u-psud.fr/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-07T06:19:37.750Z",
-  "tcp_latency_ms": 390.281,
-  "started_at": "2026-12-07T06:21:53.891Z",
-  "listed_at": "2026-12-07T06:21:55.468Z",
-  "duration_ms": 1577.177,
+  "checked_at": "2026-12-08T09:53:18.632Z",
+  "tcp_latency_ms": 833.898,
+  "started_at": "2026-12-08T09:55:30.730Z",
+  "listed_at": "2026-12-08T09:55:32.464Z",
+  "duration_ms": 1734.382,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -49,7 +49,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2010-01-19T14:14:58Z",
-    "latest_modified_at": "2026-11-28T20:08:40Z"
+    "latest_modified_at": "2026-12-08T09:31:18Z"
   },
   "entries": [
     {
@@ -1215,7 +1215,7 @@
       "name": "mdouspis",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-09-28T09:18:47Z",
+      "modified_at": "2026-12-08T09:31:18Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

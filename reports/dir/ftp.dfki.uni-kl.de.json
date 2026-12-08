@@ -3,11 +3,11 @@
   "url": "ftp://ftp.dfki.uni-kl.de/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-07T06:19:11.589Z",
-  "tcp_latency_ms": 529.455,
-  "started_at": "2026-12-07T06:21:49.487Z",
-  "listed_at": "2026-12-07T06:21:51.780Z",
-  "duration_ms": 2293.516,
+  "checked_at": "2026-12-08T09:52:53.568Z",
+  "tcp_latency_ms": 929.396,
+  "started_at": "2026-12-08T09:55:25.059Z",
+  "listed_at": "2026-12-08T09:55:28.134Z",
+  "duration_ms": 3075.302,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -57,7 +57,7 @@
     "other": 0,
     "file_bytes": 1932,
     "oldest_modified_at": "2002-07-02T00:00:00",
-    "latest_modified_at": "2026-12-01T13:21:00"
+    "latest_modified_at": "2026-12-07T08:35:00"
   },
   "entries": [
     {
@@ -120,8 +120,8 @@
     {
       "name": "pub",
       "type": "directory",
-      "size": 6,
-      "modified_at": "2026-12-01T13:21:00",
+      "size": 7,
+      "modified_at": "2026-12-07T08:35:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

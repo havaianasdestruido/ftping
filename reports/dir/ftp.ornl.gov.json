@@ -3,11 +3,11 @@
   "url": "ftp://ftp.ornl.gov/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-07T06:19:40.586Z",
-  "tcp_latency_ms": 43.807,
-  "started_at": "2026-12-07T06:21:55.320Z",
-  "listed_at": "2026-12-07T06:21:55.801Z",
-  "duration_ms": 480.247,
+  "checked_at": "2026-12-08T09:53:21.320Z",
+  "tcp_latency_ms": 93.36,
+  "started_at": "2026-12-08T09:55:32.677Z",
+  "listed_at": "2026-12-08T09:55:33.340Z",
+  "duration_ms": 663.186,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,7 +58,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2013-08-23T00:00:00",
-    "latest_modified_at": "2026-12-05T04:37:00"
+    "latest_modified_at": "2026-12-07T09:09:00"
   },
   "entries": [
     {
@@ -84,7 +84,7 @@
       "name": "incoming",
       "type": "directory",
       "size": 8192,
-      "modified_at": "2026-12-05T04:37:00",
+      "modified_at": "2026-12-07T09:09:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -103,7 +103,7 @@
       "name": "outgoing",
       "type": "directory",
       "size": 20480,
-      "modified_at": "2026-12-04T11:13:00",
+      "modified_at": "2026-12-07T09:09:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

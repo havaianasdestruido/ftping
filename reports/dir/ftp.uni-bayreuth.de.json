@@ -3,11 +3,11 @@
   "url": "ftp://ftp.uni-bayreuth.de/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-07T06:19:17.372Z",
-  "tcp_latency_ms": 269.502,
-  "started_at": "2026-12-07T06:21:51.785Z",
-  "listed_at": "2026-12-07T06:21:53.330Z",
-  "duration_ms": 1544.835,
+  "checked_at": "2026-12-08T09:52:59.178Z",
+  "tcp_latency_ms": 383.161,
+  "started_at": "2026-12-08T09:55:27.681Z",
+  "listed_at": "2026-12-08T09:55:29.792Z",
+  "duration_ms": 2110.948,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -16,8 +16,8 @@
   "timestamps_timezone": "utc",
   "unparsed_lines": 0,
   "server": {
-    "welcome": "220- \n  ----------             Rechenzentrum\n |\\  \\   |  |            Universitaet Bayreuth\n | \\  \\  |  |            Universitaetsstrasse 30\n |  \\  \\ |  |            D-95440 Bayreuth\n |   \\  \\|  |            Germany\n  ----------\n \n This server is located in Bayreuth, Germany.\n \n The local time is Mon Dec 07 07:21:52 2026 (Middle European Time Zone).\n Our service is available 24 hours a day, 7 days a week.\n \n All transfers are logged with your email address and your host address,\n so that if we d",
-    "login_response": "----------             IT-Servicezentrum\n |\\  \\   |  |            Universitaet Bayreuth\n | \\  \\  |  |            Universitaetsstrasse 30\n |  \\  \\ |  |            D-95440 Bayreuth\n |   \\  \\|  |            Germany\n  ----------\n \n This server is located in Bayreuth, Germany.\n \n The local time is Mon Dec 07 06:21:52 2026 (Middle European Time Zone).\n Our service is available 24 hours a day, 7 days a week.\n \n All transfers are logged with your email address and your host address,\n so that if we disco",
+    "welcome": "220- \n  ----------             Rechenzentrum\n |\\  \\   |  |            Universitaet Bayreuth\n | \\  \\  |  |            Universitaetsstrasse 30\n |  \\  \\ |  |            D-95440 Bayreuth\n |   \\  \\|  |            Germany\n  ----------\n \n This server is located in Bayreuth, Germany.\n \n The local time is Tue Dec 08 10:55:28 2026 (Middle European Time Zone).\n Our service is available 24 hours a day, 7 days a week.\n \n All transfers are logged with your email address and your host address,\n so that if we d",
+    "login_response": "----------             IT-Servicezentrum\n |\\  \\   |  |            Universitaet Bayreuth\n | \\  \\  |  |            Universitaetsstrasse 30\n |  \\  \\ |  |            D-95440 Bayreuth\n |   \\  \\|  |            Germany\n  ----------\n \n This server is located in Bayreuth, Germany.\n \n The local time is Tue Dec 08 09:55:28 2026 (Middle European Time Zone).\n Our service is available 24 hours a day, 7 days a week.\n \n All transfers are logged with your email address and your host address,\n so that if we disco",
     "system": "UNIX Type: L8",
     "features": [
       "AUTH",
@@ -70,14 +70,14 @@
     "other": 0,
     "file_bytes": 7192,
     "oldest_modified_at": "2012-07-02T05:56:50Z",
-    "latest_modified_at": "2026-12-07T04:23:00Z"
+    "latest_modified_at": "2026-12-08T08:23:03Z"
   },
   "entries": [
     {
       "name": ".snapshot",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-07T04:23:00Z",
+      "modified_at": "2026-12-08T08:23:03Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
