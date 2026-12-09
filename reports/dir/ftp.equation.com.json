@@ -3,11 +3,11 @@
   "url": "ftp://ftp.equation.com/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-07T06:18:35.926Z",
-  "tcp_latency_ms": 57.459,
-  "started_at": "2026-12-07T06:21:43.231Z",
-  "listed_at": "2026-12-07T06:21:43.451Z",
-  "duration_ms": 220.301,
+  "checked_at": "2026-12-09T09:43:35.079Z",
+  "tcp_latency_ms": 96.035,
+  "started_at": "2026-12-09T09:46:38.683Z",
+  "listed_at": "2026-12-09T09:46:39.080Z",
+  "duration_ms": 396.895,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -17,9 +17,10 @@
   "unparsed_lines": 0,
   "server": {
     "welcome": "220 ProFTPD 1.3.5b Server (Equation Solution FTP Server) [108.36.217.27]",
-    "login_response": "Welcome, archive user anonymous@172.210.0.105 !\n \n The local time is: Mon Dec 07 01:21:43 2026\n \n This is an experimental FTP server.  If have any unusual problems,\n please report them via e-mail to <root@NS1.equation.com>.\n \n If you do have problems, please try using a dash (-) as the first\n character of your password -- this will turn off the continuation\n messages that may be confusing your FTP client.\n230 Anonymous access granted, restrictions apply",
+    "login_response": "Welcome, archive user anonymous@172.149.56.184 !\n \n The local time is: Wed Dec 09 04:46:38 2026\n \n This is an experimental FTP server.  If have any unusual problems,\n please report them via e-mail to <root@NS1.equation.com>.\n \n If you do have problems, please try using a dash (-) as the first\n character of your password -- this will turn off the continuation\n messages that may be confusing your FTP client.\n230 Anonymous access granted, restrictions apply",
     "system": "UNIX Type: L8",
     "features": [
+      "EPRT",
       "SITE",
       "EPSV",
       "MDTM",
@@ -30,8 +31,7 @@
       "MFF",
       "REST",
       "MLST",
-      "UTF8",
-      "EPRT"
+      "UTF8"
     ],
     "encoding": "utf-8"
   },
@@ -62,7 +62,7 @@
     "other": 0,
     "file_bytes": 346,
     "oldest_modified_at": "2004-12-29T02:24:27Z",
-    "latest_modified_at": "2026-12-06T22:00:18Z"
+    "latest_modified_at": "2026-12-08T00:56:02Z"
   },
   "entries": [
     {
@@ -126,7 +126,7 @@
       "name": "gcc",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-06T22:00:18Z",
+      "modified_at": "2026-12-08T00:56:02Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

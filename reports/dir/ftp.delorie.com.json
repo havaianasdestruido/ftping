@@ -3,11 +3,11 @@
   "url": "ftp://ftp.delorie.com/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-08T09:52:20.110Z",
-  "tcp_latency_ms": 4294.914,
-  "started_at": "2026-12-08T09:55:18.651Z",
-  "listed_at": "2026-12-08T09:55:19.698Z",
-  "duration_ms": 1046.365,
+  "checked_at": "2026-12-09T09:43:41.018Z",
+  "tcp_latency_ms": 6720.94,
+  "started_at": "2026-12-09T09:46:38.497Z",
+  "listed_at": "2026-12-09T09:46:41.527Z",
+  "duration_ms": 3030.358,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,7 +58,7 @@
     "other": 0,
     "file_bytes": 244,
     "oldest_modified_at": "1995-11-02T00:00:00",
-    "latest_modified_at": "2026-12-07T06:07:00"
+    "latest_modified_at": "2026-12-08T13:05:00"
   },
   "entries": [
     {
@@ -121,8 +121,8 @@
     {
       "name": "incoming",
       "type": "directory",
-      "size": 4,
-      "modified_at": "2026-12-07T06:07:00",
+      "size": 3,
+      "modified_at": "2026-12-08T13:05:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

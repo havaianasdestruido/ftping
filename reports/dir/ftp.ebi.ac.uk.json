@@ -3,11 +3,11 @@
   "url": "ftp://ftp.ebi.ac.uk/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-08T09:54:58.061Z",
-  "tcp_latency_ms": 739.501,
-  "started_at": "2026-12-08T09:55:54.966Z",
-  "listed_at": "2026-12-08T09:55:57.445Z",
-  "duration_ms": 2478.608,
+  "checked_at": "2026-12-09T09:46:17.618Z",
+  "tcp_latency_ms": 454.499,
+  "started_at": "2026-12-09T09:47:14.109Z",
+  "listed_at": "2026-12-09T09:47:17.938Z",
+  "duration_ms": 3828.675,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,7 +58,7 @@
     "other": 0,
     "file_bytes": 1242,
     "oldest_modified_at": "2023-08-31T00:00:00",
-    "latest_modified_at": "2026-12-04T05:54:00"
+    "latest_modified_at": "2026-12-08T09:06:00"
   },
   "entries": [
     {
@@ -274,7 +274,7 @@
       "name": "pride-archive",
       "type": "directory",
       "size": 4096,
-      "modified_at": "2026-12-04T05:54:00",
+      "modified_at": "2026-12-08T09:06:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -350,7 +350,7 @@
       "name": "vol1",
       "type": "directory",
       "size": 4096,
-      "modified_at": "2026-12-02T18:42:00",
+      "modified_at": "2026-12-03T05:41:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

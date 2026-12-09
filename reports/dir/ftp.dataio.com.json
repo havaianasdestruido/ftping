@@ -3,11 +3,11 @@
   "url": "ftp://ftp.dataio.com/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-08T09:52:15.603Z",
-  "tcp_latency_ms": 117.32,
-  "started_at": "2026-12-08T09:55:18.481Z",
-  "listed_at": "2026-12-08T09:55:19.443Z",
-  "duration_ms": 962.163,
+  "checked_at": "2026-12-09T09:43:34.067Z",
+  "tcp_latency_ms": 81.031,
+  "started_at": "2026-12-09T09:46:38.394Z",
+  "listed_at": "2026-12-09T09:46:39.462Z",
+  "duration_ms": 1068.185,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -52,7 +52,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2008-07-23T15:17:00",
-    "latest_modified_at": "2026-12-07T21:25:00"
+    "latest_modified_at": "2026-12-08T07:50:00"
   },
   "entries": [
     {
@@ -135,7 +135,7 @@
       "name": "current",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-07T07:50:00",
+      "modified_at": "2026-12-08T07:50:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

@@ -3,11 +3,11 @@
   "url": "ftp://ftp.vernet.lv/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-08T09:53:30.836Z",
-  "tcp_latency_ms": 757.944,
-  "started_at": "2026-12-08T09:55:34.552Z",
-  "listed_at": "2026-12-08T09:55:37.245Z",
-  "duration_ms": 2693.814,
+  "checked_at": "2026-12-09T09:44:48.847Z",
+  "tcp_latency_ms": 769.375,
+  "started_at": "2026-12-09T09:46:53.868Z",
+  "listed_at": "2026-12-09T09:46:56.471Z",
+  "duration_ms": 2602.684,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -49,7 +49,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2002-07-04T00:00:00",
-    "latest_modified_at": "2026-12-06T06:19:00"
+    "latest_modified_at": "2026-12-09T06:26:00"
   },
   "entries": [
     {
@@ -93,8 +93,8 @@
     {
       "name": "incoming",
       "type": "directory",
-      "size": 1536,
-      "modified_at": "2026-12-06T06:19:00",
+      "size": 3584,
+      "modified_at": "2026-12-09T06:26:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
