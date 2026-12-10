@@ -3,11 +3,11 @@
   "url": "ftp://ftp.mplayerhq.hu/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-09T09:44:40.827Z",
-  "tcp_latency_ms": 836.741,
-  "started_at": "2026-12-09T09:46:52.341Z",
-  "listed_at": "2026-12-09T09:46:55.126Z",
-  "duration_ms": 2785.043,
+  "checked_at": "2026-12-10T13:03:13.553Z",
+  "tcp_latency_ms": 1026.753,
+  "started_at": "2026-12-10T13:05:31.466Z",
+  "listed_at": "2026-12-10T13:05:34.642Z",
+  "duration_ms": 3176.468,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,7 +58,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2006-03-08T00:00:00",
-    "latest_modified_at": "2026-12-09T09:38:00"
+    "latest_modified_at": "2026-12-10T12:54:00"
   },
   "entries": [
     {
@@ -198,7 +198,7 @@
       "name": "tmp",
       "type": "directory",
       "size": 4096,
-      "modified_at": "2026-12-09T09:38:00",
+      "modified_at": "2026-12-10T12:54:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

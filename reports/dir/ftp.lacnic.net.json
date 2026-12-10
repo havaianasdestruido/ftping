@@ -3,11 +3,11 @@
   "url": "ftp://ftp.lacnic.net/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-09T09:44:55.145Z",
-  "tcp_latency_ms": 146.429,
-  "started_at": "2026-12-09T09:46:55.278Z",
-  "listed_at": "2026-12-09T09:46:57.875Z",
-  "duration_ms": 2597.492,
+  "checked_at": "2026-12-10T13:03:28.406Z",
+  "tcp_latency_ms": 173.304,
+  "started_at": "2026-12-10T13:05:34.159Z",
+  "listed_at": "2026-12-10T13:05:37.296Z",
+  "duration_ms": 3136.582,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -56,8 +56,8 @@
     "links": 0,
     "other": 0,
     "file_bytes": 0,
-    "oldest_modified_at": "2002-12-12T00:00:00",
-    "latest_modified_at": "2021-06-03T00:00:00"
+    "oldest_modified_at": "2002-12-13T00:00:00",
+    "latest_modified_at": "2026-12-09T17:38:00"
   },
   "entries": [
     {
@@ -121,7 +121,7 @@
       "name": "pub",
       "type": "directory",
       "size": 4096,
-      "modified_at": "2002-12-12T00:00:00",
+      "modified_at": "2026-12-09T17:38:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

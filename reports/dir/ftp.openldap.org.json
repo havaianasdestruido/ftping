@@ -3,11 +3,11 @@
   "url": "ftp://ftp.openldap.org/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-09T09:45:16.029Z",
-  "tcp_latency_ms": 71.149,
-  "started_at": "2026-12-09T09:47:02.263Z",
-  "listed_at": "2026-12-09T09:47:02.618Z",
-  "duration_ms": 355.464,
+  "checked_at": "2026-12-10T13:03:49.922Z",
+  "tcp_latency_ms": 69.693,
+  "started_at": "2026-12-10T13:05:41.538Z",
+  "listed_at": "2026-12-10T13:05:42.161Z",
+  "duration_ms": 623.488,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -17,7 +17,7 @@
   "unparsed_lines": 0,
   "server": {
     "welcome": "220 ProFTPD Server (Debian) [::ffff:45.79.47.170]",
-    "login_response": "Welcome, archive user anonymous@172.149.56.184 !\n \n The local time is: Wed Dec 09 09:47:02 2026\n \n This is the OpenLDAP project FTP server.  If you have any unusual problems,\n please report them via the bug tracker.\n \n Copyright 1998-2018, The OpenLDAP Foundation, All Rights Reserved.\n COPYING RESTRICTIONS APPLY, see:\n         ftp://ftp.openldap.org/COPYRIGHT\n         ftp://ftp.openldap.org/LICENSE\n230 Anonymous access granted, restrictions apply",
+    "login_response": "Welcome, archive user anonymous@13.83.166.245 !\n \n The local time is: Thu Dec 10 13:05:41 2026\n \n This is the OpenLDAP project FTP server.  If you have any unusual problems,\n please report them via the bug tracker.\n \n Copyright 1998-2018, The OpenLDAP Foundation, All Rights Reserved.\n COPYING RESTRICTIONS APPLY, see:\n         ftp://ftp.openldap.org/COPYRIGHT\n         ftp://ftp.openldap.org/LICENSE\n230 Anonymous access granted, restrictions apply",
     "system": "UNIX Type: L8",
     "features": [
       "CLNT",
@@ -66,14 +66,14 @@
     "other": 0,
     "file_bytes": 1042,
     "oldest_modified_at": "2014-07-10T20:43:24Z",
-    "latest_modified_at": "2021-07-09T18:33:34Z"
+    "latest_modified_at": "2026-12-09T10:14:40Z"
   },
   "entries": [
     {
       "name": "incoming",
       "type": "directory",
       "size": null,
-      "modified_at": "2021-07-09T18:33:34Z",
+      "modified_at": "2026-12-09T10:14:40Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

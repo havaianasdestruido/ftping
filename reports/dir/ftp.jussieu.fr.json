@@ -3,11 +3,11 @@
   "url": "ftp://ftp.jussieu.fr/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-09T09:44:36.964Z",
-  "tcp_latency_ms": 335.668,
-  "started_at": "2026-12-09T09:46:50.456Z",
-  "listed_at": "2026-12-09T09:46:52.190Z",
-  "duration_ms": 1734.267,
+  "checked_at": "2026-12-10T13:03:09.935Z",
+  "tcp_latency_ms": 565.745,
+  "started_at": "2026-12-10T13:05:29.187Z",
+  "listed_at": "2026-12-10T13:05:31.677Z",
+  "duration_ms": 2490.19,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -16,8 +16,8 @@
   "timestamps_timezone": "utc",
   "unparsed_lines": 0,
   "server": {
-    "welcome": "220-\n    \n    \tCe service est assure par le Laboratoire LIP6 et la\n    Direction des Systemes d'Information (DSI) de Sorbonne Universite\n    \n    \tQuestions/renseignements sur ce serveur : ftpmaint@lip6.fr. \n    \n    \tL'heure locale est Wed Dec  9 10:46:50 2026.\n    \tTous les transferts sont enregistres pour permettre l'exploitation\n    statistique de l'utilisation du serveur.\n    \n    ----------\n    \tThis service is provided by the ``Laboratoire LIP6'' (LIP6) and the\n    ``Direction des Systeme",
-    "login_response": "Vous etes dans la classe guest, \n    \tVous venez de 172.149.56.184, \n    \tIl y a actuellement 5 autres connexions dans votre classe. \n    \n    ----------\n    \tYour class is guest, \n    \tYou come from 172.149.56.184, \n    \tThere are currently 5 other connections in your class. \n    \n230 Guest login ok, access restrictions apply.",
+    "welcome": "220-\n    \n    \tCe service est assure par le Laboratoire LIP6 et la\n    Direction des Systemes d'Information (DSI) de Sorbonne Universite\n    \n    \tQuestions/renseignements sur ce serveur : ftpmaint@lip6.fr. \n    \n    \tL'heure locale est Thu Dec 10 14:05:29 2026.\n    \tTous les transferts sont enregistres pour permettre l'exploitation\n    statistique de l'utilisation du serveur.\n    \n    ----------\n    \tThis service is provided by the ``Laboratoire LIP6'' (LIP6) and the\n    ``Direction des Systeme",
+    "login_response": "Vous etes dans la classe guest, \n    \tVous venez de 13.83.166.245, \n    \tIl y a actuellement 1 autres connexion dans votre classe. \n    \n    ----------\n    \tYour class is guest, \n    \tYou come from 13.83.166.245, \n    \tThere are currently 1 other connection in your class. \n    \n230 Guest login ok, access restrictions apply.",
     "system": "UNIX Type: L8 Version: NetBSD-ftpd 20230930",
     "features": [
       "MDTM",
@@ -32,7 +32,7 @@
     "name": "/",
     "type": "directory",
     "size": null,
-    "modified_at": "2026-12-09T08:48:59Z",
+    "modified_at": "2026-12-10T08:49:20Z",
     "created_at": null,
     "accessed_at": null,
     "changed_at": null,
@@ -53,9 +53,9 @@
     "directories": 5,
     "links": 0,
     "other": 0,
-    "file_bytes": 171014853,
+    "file_bytes": 171493550,
     "oldest_modified_at": "2008-11-30T13:52:05Z",
-    "latest_modified_at": "2026-12-09T08:48:26Z"
+    "latest_modified_at": "2026-12-10T08:48:45Z"
   },
   "entries": [
     {
@@ -156,8 +156,8 @@
     {
       "name": "ls-lR.gz",
       "type": "file",
-      "size": 171014853,
-      "modified_at": "2026-12-09T08:48:26Z",
+      "size": 171493550,
+      "modified_at": "2026-12-10T08:48:45Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

@@ -3,11 +3,11 @@
   "url": "ftp://ftp.taygeta.com/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-09T09:43:56.317Z",
-  "tcp_latency_ms": 158.695,
-  "started_at": "2026-12-09T09:46:42.979Z",
-  "listed_at": "2026-12-09T09:46:44.311Z",
-  "duration_ms": 1332.826,
+  "checked_at": "2026-12-10T13:02:27.496Z",
+  "tcp_latency_ms": 67.049,
+  "started_at": "2026-12-10T13:05:19.476Z",
+  "listed_at": "2026-12-10T13:05:19.863Z",
+  "duration_ms": 387.296,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -17,10 +17,13 @@
   "unparsed_lines": 0,
   "server": {
     "welcome": "220 ProFTPD 1.3.5 Server (Taygeta Anonymous FTP Service) [10.250.7.157]",
-    "login_response": "Welcome to the Taygeta Scientific Inc anonymous FTP service\n        on ftp.taygeta.com. 172.149.56.184, you are user\n        number 1 of 24 anonymous users allowed.\n     \n \t  Please send any comments, suggestions, or reports of\n \t  problems to ftpadm@taygeta.com.  Problem reports should\n \t  include the time, date and your host name and IP.\n \t  \n \n          INCOMING CONTRIBUTIONS should go to /incoming or /incoming/forth\n \n \n     This archive is now searchable from http://www.taygeta.com/misc/ftp",
+    "login_response": "Welcome to the Taygeta Scientific Inc anonymous FTP service\n        on ftp.taygeta.com. 13.83.166.245, you are user\n        number 1 of 24 anonymous users allowed.\n     \n \t  Please send any comments, suggestions, or reports of\n \t  problems to ftpadm@taygeta.com.  Problem reports should\n \t  include the time, date and your host name and IP.\n \t  \n \n          INCOMING CONTRIBUTIONS should go to /incoming or /incoming/forth\n \n \n     This archive is now searchable from http://www.taygeta.com/misc/ftps",
     "system": "UNIX Type: L8",
     "features": [
+      "UTF8",
+      "EPRT",
       "SITE",
+      "EPSV",
       "MDTM",
       "TVFS",
       "MFMT",
@@ -28,10 +31,7 @@
       "SIZE",
       "MFF",
       "REST",
-      "MLST",
-      "UTF8",
-      "EPRT",
-      "EPSV"
+      "MLST"
     ],
     "encoding": "utf-8"
   },
@@ -62,14 +62,14 @@
     "other": 0,
     "file_bytes": 1051,
     "oldest_modified_at": "2021-07-13T20:00:59Z",
-    "latest_modified_at": "2026-12-09T09:00:02Z"
+    "latest_modified_at": "2026-12-10T13:00:01Z"
   },
   "entries": [
     {
       "name": ".welcome",
       "type": "file",
       "size": 701,
-      "modified_at": "2026-12-09T09:00:02Z",
+      "modified_at": "2026-12-10T13:00:01Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

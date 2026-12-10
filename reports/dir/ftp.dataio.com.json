@@ -3,11 +3,11 @@
   "url": "ftp://ftp.dataio.com/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-09T09:43:34.067Z",
-  "tcp_latency_ms": 81.031,
-  "started_at": "2026-12-09T09:46:38.394Z",
-  "listed_at": "2026-12-09T09:46:39.462Z",
-  "duration_ms": 1068.185,
+  "checked_at": "2026-12-10T13:02:04.778Z",
+  "tcp_latency_ms": 47.564,
+  "started_at": "2026-12-10T13:05:14.698Z",
+  "listed_at": "2026-12-10T13:05:15.303Z",
+  "duration_ms": 605.04,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -52,7 +52,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2008-07-23T15:17:00",
-    "latest_modified_at": "2026-12-08T07:50:00"
+    "latest_modified_at": "2026-12-10T00:18:00"
   },
   "entries": [
     {
@@ -116,7 +116,7 @@
       "name": "betaalgs",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-07T21:25:00",
+      "modified_at": "2026-12-10T00:18:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -173,7 +173,7 @@
       "name": "device_lists",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-02T06:04:00",
+      "modified_at": "2026-12-09T05:57:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
