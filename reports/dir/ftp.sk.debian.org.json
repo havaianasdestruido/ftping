@@ -3,11 +3,11 @@
   "url": "ftp://ftp.sk.debian.org/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-10T13:03:52.766Z",
-  "tcp_latency_ms": 664.448,
-  "started_at": "2026-12-10T13:05:42.213Z",
-  "listed_at": "2026-12-10T13:05:44.956Z",
-  "duration_ms": 2742.651,
+  "checked_at": "2026-12-11T13:46:08.218Z",
+  "tcp_latency_ms": 342.793,
+  "started_at": "2026-12-11T13:47:51.083Z",
+  "listed_at": "2026-12-11T13:47:52.704Z",
+  "duration_ms": 1620.857,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -65,7 +65,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2018-08-21T11:42:22Z",
-    "latest_modified_at": "2026-12-10T11:44:18Z"
+    "latest_modified_at": "2026-12-11T11:43:10Z"
   },
   "entries": [
     {
@@ -91,7 +91,7 @@
       "name": "debian",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-10T09:02:28Z",
+      "modified_at": "2026-12-11T08:56:49Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -110,7 +110,7 @@
       "name": "debian-security",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-10T11:44:18Z",
+      "modified_at": "2026-12-11T11:43:10Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

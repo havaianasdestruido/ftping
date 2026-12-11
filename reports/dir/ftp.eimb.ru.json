@@ -3,11 +3,11 @@
   "url": "ftp://ftp.eimb.ru/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-10T13:04:11.879Z",
-  "tcp_latency_ms": 996.52,
-  "started_at": "2026-12-10T13:05:46.638Z",
-  "listed_at": "2026-12-10T13:05:49.642Z",
-  "duration_ms": 3003.683,
+  "checked_at": "2026-12-11T13:46:26.850Z",
+  "tcp_latency_ms": 730.916,
+  "started_at": "2026-12-11T13:47:55.533Z",
+  "listed_at": "2026-12-11T13:47:57.519Z",
+  "duration_ms": 1985.853,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -17,7 +17,7 @@
   "unparsed_lines": 0,
   "server": {
     "welcome": "220 ProFTPD Server (EIMB Public FTP) [85.89.102.20]",
-    "login_response": "Welcome, archive user anonymous@13.83.166.245 !\n \n The local time is: Thu Dec 10 16:05:47 2026\n \n This is an experimental FTP server.  If you have any unusual problems,\n please report them via e-mail to <root@ueimb>.\n \n230 Anonymous access granted, restrictions apply",
+    "login_response": "Welcome, archive user anonymous@40.76.117.225 !\n \n The local time is: Fri Dec 11 16:47:56 2026\n \n This is an experimental FTP server.  If you have any unusual problems,\n please report them via e-mail to <root@ueimb>.\n \n230 Anonymous access granted, restrictions apply",
     "system": "UNIX Type: L8",
     "features": [
       "AUTH",
@@ -70,7 +70,7 @@
     "other": 0,
     "file_bytes": 98429,
     "oldest_modified_at": "1990-03-02T21:00:00Z",
-    "latest_modified_at": "2026-11-30T08:51:51Z"
+    "latest_modified_at": "2026-12-11T10:27:12Z"
   },
   "entries": [
     {
@@ -229,7 +229,7 @@
       "name": "D_002.235.01",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-11-30T08:51:51Z",
+      "modified_at": "2026-12-11T10:27:12Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

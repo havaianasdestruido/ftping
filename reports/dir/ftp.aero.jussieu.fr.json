@@ -3,11 +3,11 @@
   "url": "ftp://ftp.aero.jussieu.fr/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-10T13:03:07.636Z",
-  "tcp_latency_ms": 440.7,
-  "started_at": "2026-12-10T13:05:28.828Z",
-  "listed_at": "2026-12-10T13:05:31.229Z",
-  "duration_ms": 2400.821,
+  "checked_at": "2026-12-11T13:45:24.344Z",
+  "tcp_latency_ms": 371.688,
+  "started_at": "2026-12-11T13:47:38.775Z",
+  "listed_at": "2026-12-11T13:47:40.257Z",
+  "duration_ms": 1481.525,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -17,7 +17,7 @@
   "unparsed_lines": 0,
   "server": {
     "welcome": "220 134.157.176.97 FTP server ready",
-    "login_response": "230-local time is Thu Dec 10 14:05:29 2026\n230-There are 1 connected users in your class.\n230-All transfers are logged with your host name and e-mail address\n230-to allow us to make statistics on the server use.\n230-\n230-Restricted use for latmos only and invited users  \n230---\n230-free space is 500G of 500G \n230 Anonymous login ok, restrictions apply.",
+    "login_response": "230-local time is Fri Dec 11 14:47:38 2026\n230-There are 1 connected users in your class.\n230-All transfers are logged with your host name and e-mail address\n230-to allow us to make statistics on the server use.\n230-\n230-Restricted use for latmos only and invited users  \n230---\n230-free space is 500G of 500G \n230 Anonymous login ok, restrictions apply.",
     "system": "UNIX Type: L8",
     "features": [
       "MDTM",
@@ -59,7 +59,7 @@
     "other": 0,
     "file_bytes": 164697659,
     "oldest_modified_at": "2011-05-30T15:56:36Z",
-    "latest_modified_at": "2026-12-10T12:51:01Z"
+    "latest_modified_at": "2026-12-11T12:51:01Z"
   },
   "entries": [
     {
@@ -199,7 +199,7 @@
       "name": "welcome.msg",
       "type": "file",
       "size": 259,
-      "modified_at": "2026-12-10T12:51:01Z",
+      "modified_at": "2026-12-11T12:51:01Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

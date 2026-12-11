@@ -3,11 +3,11 @@
   "url": "ftp://ftp.cea.fr/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-10T13:03:07.920Z",
-  "tcp_latency_ms": 664.816,
-  "started_at": "2026-12-10T13:05:28.833Z",
-  "listed_at": "2026-12-10T13:05:31.962Z",
-  "duration_ms": 3128.947,
+  "checked_at": "2026-12-11T13:45:24.448Z",
+  "tcp_latency_ms": 369.184,
+  "started_at": "2026-12-11T13:47:38.795Z",
+  "listed_at": "2026-12-11T13:47:40.808Z",
+  "duration_ms": 2013.568,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,7 +58,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2011-10-07T00:00:00",
-    "latest_modified_at": "2026-12-10T06:29:00"
+    "latest_modified_at": "2026-12-11T06:29:00"
   },
   "entries": [
     {
@@ -84,7 +84,7 @@
       "name": "TRUST",
       "type": "directory",
       "size": 4096,
-      "modified_at": "2026-12-10T06:29:00",
+      "modified_at": "2026-12-11T06:29:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

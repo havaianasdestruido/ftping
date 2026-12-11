@@ -3,11 +3,11 @@
   "url": "ftp://ftp.rz.uni-frankfurt.de/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-10T13:02:47.907Z",
-  "tcp_latency_ms": 637.3,
-  "started_at": "2026-12-10T13:05:24.665Z",
-  "listed_at": "2026-12-10T13:05:26.955Z",
-  "duration_ms": 2289.583,
+  "checked_at": "2026-12-11T13:45:04.798Z",
+  "tcp_latency_ms": 391.592,
+  "started_at": "2026-12-11T13:47:36.088Z",
+  "listed_at": "2026-12-11T13:47:37.550Z",
+  "duration_ms": 1461.68,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -65,7 +65,7 @@
     "other": 0,
     "file_bytes": 43885,
     "oldest_modified_at": "2017-09-27T12:45:11Z",
-    "latest_modified_at": "2026-12-10T11:09:21Z"
+    "latest_modified_at": "2026-12-11T11:09:23Z"
   },
   "entries": [
     {
@@ -205,7 +205,7 @@
       "name": ".esmtp_queue",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-10T11:09:21Z",
+      "modified_at": "2026-12-11T11:09:23Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
