@@ -3,11 +3,11 @@
   "url": "ftp://ftp.dataio.com/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-11T13:44:23.340Z",
-  "tcp_latency_ms": 110.074,
-  "started_at": "2026-12-11T13:47:27.219Z",
-  "listed_at": "2026-12-11T13:47:28.571Z",
-  "duration_ms": 1351.506,
+  "checked_at": "2026-12-12T13:43:11.595Z",
+  "tcp_latency_ms": 86.379,
+  "started_at": "2026-12-12T13:46:21.962Z",
+  "listed_at": "2026-12-12T13:46:22.898Z",
+  "duration_ms": 935.65,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -52,7 +52,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2008-07-23T15:17:00",
-    "latest_modified_at": "2026-12-10T00:18:00"
+    "latest_modified_at": "2026-12-11T19:51:00"
   },
   "entries": [
     {
@@ -116,7 +116,7 @@
       "name": "betaalgs",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-10T00:18:00",
+      "modified_at": "2026-12-11T19:51:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

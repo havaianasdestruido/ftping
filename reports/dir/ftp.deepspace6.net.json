@@ -3,11 +3,11 @@
   "url": "ftp://ftp.deepspace6.net/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-11T13:45:40.502Z",
-  "tcp_latency_ms": 222.513,
-  "started_at": "2026-12-11T13:47:43.146Z",
-  "listed_at": "2026-12-11T13:47:44.480Z",
-  "duration_ms": 1333.733,
+  "checked_at": "2026-12-12T13:44:31.520Z",
+  "tcp_latency_ms": 261.036,
+  "started_at": "2026-12-12T13:46:38.640Z",
+  "listed_at": "2026-12-12T13:46:40.532Z",
+  "duration_ms": 1892.158,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -53,7 +53,7 @@
     "permissions": "drw-r--r--",
     "mode": "0644",
     "perm": "fle",
-    "unique_id": "31UAA2328A1D68F136D",
+    "unique_id": "2FUAA2328A1D68F136D",
     "media_type": null,
     "link_target": null
   },
@@ -83,7 +83,7 @@
       "permissions": "drw-r--r--",
       "mode": "0644",
       "perm": "fle",
-      "unique_id": "31U8FFD568A9258535F",
+      "unique_id": "2FU8FFD568A9258535F",
       "media_type": null,
       "link_target": null
     },
@@ -102,7 +102,7 @@
       "permissions": "-rw-r--r--",
       "mode": "0644",
       "perm": "adfr",
-      "unique_id": "31UBD9A4576468CA865",
+      "unique_id": "2FUBD9A4576468CA865",
       "media_type": null,
       "link_target": null
     },
@@ -121,7 +121,7 @@
       "permissions": "-rw-r--r--",
       "mode": "0644",
       "perm": "adfr",
-      "unique_id": "31U88D1F744BB2A92C4",
+      "unique_id": "2FU88D1F744BB2A92C4",
       "media_type": null,
       "link_target": null
     },
@@ -140,7 +140,7 @@
       "permissions": "drw-r--r--",
       "mode": "0644",
       "perm": "fle",
-      "unique_id": "31UA7A18B3687DD22D9",
+      "unique_id": "2FUA7A18B3687DD22D9",
       "media_type": null,
       "link_target": null
     }

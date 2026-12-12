@@ -3,11 +3,11 @@
   "url": "ftp://ftp.3gpp.org/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-11T13:45:55.807Z",
-  "tcp_latency_ms": 103.203,
-  "started_at": "2026-12-11T13:47:46.701Z",
-  "listed_at": "2026-12-11T13:47:48.328Z",
-  "duration_ms": 1627.729,
+  "checked_at": "2026-12-12T13:44:46.803Z",
+  "tcp_latency_ms": 158.732,
+  "started_at": "2026-12-12T13:46:42.397Z",
+  "listed_at": "2026-12-12T13:46:44.422Z",
+  "duration_ms": 2025.782,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -60,7 +60,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2008-11-04T18:53:00",
-    "latest_modified_at": "2026-12-07T14:28:00"
+    "latest_modified_at": "2026-12-12T13:37:00"
   },
   "entries": [
     {
@@ -295,7 +295,7 @@
       "name": "TdocListDefault",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-07T14:28:00",
+      "modified_at": "2026-12-12T13:37:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

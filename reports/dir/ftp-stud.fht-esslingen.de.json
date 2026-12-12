@@ -3,11 +3,11 @@
   "url": "ftp://ftp-stud.fht-esslingen.de/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-11T13:44:57.417Z",
-  "tcp_latency_ms": 668.498,
-  "started_at": "2026-12-11T13:47:33.441Z",
-  "listed_at": "2026-12-11T13:47:35.349Z",
-  "duration_ms": 1907.339,
+  "checked_at": "2026-12-12T13:43:46.480Z",
+  "tcp_latency_ms": 616.367,
+  "started_at": "2026-12-12T13:46:27.934Z",
+  "listed_at": "2026-12-12T13:46:30.336Z",
+  "duration_ms": 2402.64,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,7 +58,7 @@
     "other": 0,
     "file_bytes": 2688,
     "oldest_modified_at": "2001-09-24T00:00:00",
-    "latest_modified_at": "2026-12-11T14:47:00"
+    "latest_modified_at": "2026-12-12T14:46:00"
   },
   "entries": [
     {
@@ -293,7 +293,7 @@
       "name": "info",
       "type": "directory",
       "size": 4096,
-      "modified_at": "2026-12-11T14:47:00",
+      "modified_at": "2026-12-12T14:46:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
