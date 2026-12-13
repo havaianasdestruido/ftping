@@ -3,17 +3,17 @@
   "url": "ftp://ftp.math.fu-berlin.de/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-12T13:43:53.379Z",
-  "tcp_latency_ms": 754.399,
-  "started_at": "2026-12-12T13:46:30.269Z",
-  "listed_at": "2026-12-12T13:46:31.123Z",
-  "duration_ms": 854.115,
+  "checked_at": "2026-12-13T11:44:46.409Z",
+  "tcp_latency_ms": 1228.941,
+  "started_at": "2026-12-13T11:47:22.027Z",
+  "listed_at": "2026-12-13T11:47:22.859Z",
+  "duration_ms": 831.998,
   "path": "/",
   "login": "anonymous",
   "status": "error",
   "error": {
     "type": "UnicodeDecodeError",
-    "message": "'utf-8' codec can't decode byte 0xe4 in position 105: invalid continuation byte"
+    "message": "'utf-8' codec can't decode byte 0xe4 in position 16: invalid continuation byte"
   },
   "listing_method": null,
   "timestamps_timezone": null,

@@ -3,11 +3,11 @@
   "url": "ftp://ftp.espci.fr/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-12T13:44:15.533Z",
-  "tcp_latency_ms": 252.955,
-  "started_at": "2026-12-12T13:46:33.902Z",
-  "listed_at": "2026-12-12T13:46:35.792Z",
-  "duration_ms": 1889.376,
+  "checked_at": "2026-12-13T11:45:08.081Z",
+  "tcp_latency_ms": 270.164,
+  "started_at": "2026-12-13T11:47:26.088Z",
+  "listed_at": "2026-12-13T11:47:28.033Z",
+  "duration_ms": 1945.104,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -53,9 +53,9 @@
     "directories": 9,
     "links": 0,
     "other": 0,
-    "file_bytes": 46462127783,
+    "file_bytes": 46494546120,
     "oldest_modified_at": "2012-06-21T14:52:03Z",
-    "latest_modified_at": "2026-12-12T09:47:22Z"
+    "latest_modified_at": "2026-12-13T09:47:15Z"
   },
   "entries": [
     {
@@ -251,8 +251,8 @@
     {
       "name": "pub.tgz",
       "type": "file",
-      "size": 46450654817,
-      "modified_at": "2026-12-12T09:47:22Z",
+      "size": 46483073154,
+      "modified_at": "2026-12-13T09:47:15Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
