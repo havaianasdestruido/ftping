@@ -3,11 +3,11 @@
   "url": "ftp://ftp.scene.org/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-13T11:45:51.719Z",
-  "tcp_latency_ms": 368.253,
-  "started_at": "2026-12-13T11:47:38.658Z",
-  "listed_at": "2026-12-13T11:47:41.897Z",
-  "duration_ms": 3238.91,
+  "checked_at": "2026-12-14T12:32:26.484Z",
+  "tcp_latency_ms": 350.05,
+  "started_at": "2026-12-14T12:34:19.008Z",
+  "listed_at": "2026-12-14T12:34:22.520Z",
+  "duration_ms": 3511.62,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -63,9 +63,9 @@
     "directories": 5,
     "links": 0,
     "other": 0,
-    "file_bytes": 35649710,
+    "file_bytes": 35650332,
     "oldest_modified_at": "2013-11-09T12:55:55Z",
-    "latest_modified_at": "2026-12-13T01:19:54Z"
+    "latest_modified_at": "2026-12-14T01:17:35Z"
   },
   "entries": [
     {
@@ -128,8 +128,8 @@
     {
       "name": "ls-lR",
       "type": "file",
-      "size": 30284295,
-      "modified_at": "2026-12-13T01:19:51Z",
+      "size": 30285000,
+      "modified_at": "2026-12-14T01:17:32Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -204,8 +204,8 @@
     {
       "name": "ls-lR.gz",
       "type": "file",
-      "size": 5364868,
-      "modified_at": "2026-12-13T01:19:54Z",
+      "size": 5364785,
+      "modified_at": "2026-12-14T01:17:35Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

@@ -3,11 +3,11 @@
   "url": "ftp://ftp.ripe.net/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-13T11:45:30.426Z",
-  "tcp_latency_ms": 138.612,
-  "started_at": "2026-12-13T11:47:31.789Z",
-  "listed_at": "2026-12-13T11:47:33.463Z",
-  "duration_ms": 1673.431,
+  "checked_at": "2026-12-14T12:32:05.276Z",
+  "tcp_latency_ms": 163.014,
+  "started_at": "2026-12-14T12:34:12.065Z",
+  "listed_at": "2026-12-14T12:34:14.248Z",
+  "duration_ms": 2183.682,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -40,7 +40,7 @@
     "name": "/",
     "type": "directory",
     "size": null,
-    "modified_at": "2026-12-13T11:07:44Z",
+    "modified_at": "2026-12-14T11:08:33Z",
     "created_at": null,
     "accessed_at": null,
     "changed_at": null,
@@ -61,9 +61,9 @@
     "directories": 6,
     "links": 9,
     "other": 0,
-    "file_bytes": 3846412,
+    "file_bytes": 3845106,
     "oldest_modified_at": "2005-02-17T14:22:00Z",
-    "latest_modified_at": "2026-12-13T11:07:44Z"
+    "latest_modified_at": "2026-12-14T11:08:33Z"
   },
   "entries": [
     {
@@ -430,8 +430,8 @@
     {
       "name": "ls-lR.gz",
       "type": "file",
-      "size": 3835680,
-      "modified_at": "2026-12-13T11:07:44Z",
+      "size": 3834374,
+      "modified_at": "2026-12-14T11:08:33Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -442,7 +442,7 @@
       "permissions": "-rw-r--r--",
       "mode": "0644",
       "perm": "adfr",
-      "unique_id": "34U10FAE8",
+      "unique_id": "34U10FFA3",
       "media_type": null,
       "link_target": null
     }

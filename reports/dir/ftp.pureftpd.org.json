@@ -3,11 +3,11 @@
   "url": "ftp://ftp.pureftpd.org/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-13T11:45:51.058Z",
-  "tcp_latency_ms": 284.845,
-  "started_at": "2026-12-13T11:47:38.519Z",
-  "listed_at": "2026-12-13T11:47:40.032Z",
-  "duration_ms": 1513.016,
+  "checked_at": "2026-12-14T12:32:25.818Z",
+  "tcp_latency_ms": 285.141,
+  "started_at": "2026-12-14T12:34:18.905Z",
+  "listed_at": "2026-12-14T12:34:20.730Z",
+  "duration_ms": 1825.306,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -16,7 +16,7 @@
   "timestamps_timezone": "utc",
   "unparsed_lines": 0,
   "server": {
-    "welcome": "220---------- Welcome to Pure-FTPd [privsep] [TLS] ----------\n220-You are user number 1 of 50 allowed.\n220-Local time is now 12:47. Server port: 21.\n220-Only anonymous FTP is allowed here\n220-IPv6 connections are also welcome on this server.\n220 You will be disconnected after 15 minutes of inactivity.",
+    "welcome": "220---------- Welcome to Pure-FTPd [privsep] [TLS] ----------\n220-You are user number 1 of 50 allowed.\n220-Local time is now 13:34. Server port: 21.\n220-Only anonymous FTP is allowed here\n220-IPv6 connections are also welcome on this server.\n220 You will be disconnected after 15 minutes of inactivity.",
     "login_response": "Anonymous user logged in",
     "system": "UNIX Type: L8",
     "features": [
@@ -45,7 +45,7 @@
     "name": "/",
     "type": "directory",
     "size": null,
-    "modified_at": "2026-09-22T22:19:12Z",
+    "modified_at": "2026-12-14T11:10:16Z",
     "created_at": null,
     "accessed_at": null,
     "changed_at": null,
@@ -61,14 +61,14 @@
     "link_target": null
   },
   "summary": {
-    "entries": 38,
+    "entries": 37,
     "files": 1,
     "directories": 16,
-    "links": 21,
+    "links": 20,
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2006-02-01T10:19:16Z",
-    "latest_modified_at": "2026-12-13T00:30:03Z"
+    "latest_modified_at": "2026-12-14T00:30:02Z"
   },
   "entries": [
     {
@@ -279,25 +279,6 @@
       "unique_id": "440gb01ede",
       "media_type": null,
       "link_target": "pure-ftpd/misc/phpbench"
-    },
-    {
-      "name": "pincaster",
-      "type": "link",
-      "size": 24,
-      "modified_at": "2010-05-09T22:32:19Z",
-      "created_at": null,
-      "accessed_at": null,
-      "changed_at": null,
-      "created_by": null,
-      "group": null,
-      "uid": null,
-      "gid": null,
-      "permissions": "lrwxr-xr-x",
-      "mode": "0755",
-      "perm": null,
-      "unique_id": "440gb01edf",
-      "media_type": null,
-      "link_target": "pure-ftpd/misc/pincaster"
     },
     {
       "name": "ping",
@@ -759,7 +740,7 @@
       "name": "tmp",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-13T00:30:03Z",
+      "modified_at": "2026-12-14T00:30:02Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

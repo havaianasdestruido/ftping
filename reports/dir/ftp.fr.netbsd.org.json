@@ -3,11 +3,11 @@
   "url": "ftp://ftp.fr.netbsd.org/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-13T11:45:44.250Z",
-  "tcp_latency_ms": 424.753,
-  "started_at": "2026-12-13T11:47:37.059Z",
-  "listed_at": "2026-12-13T11:47:38.840Z",
-  "duration_ms": 1781.272,
+  "checked_at": "2026-12-14T12:32:19.114Z",
+  "tcp_latency_ms": 411.878,
+  "started_at": "2026-12-14T12:34:17.189Z",
+  "listed_at": "2026-12-14T12:34:19.173Z",
+  "duration_ms": 1983.461,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -55,7 +55,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2004-09-28T21:58:25Z",
-    "latest_modified_at": "2026-12-13T10:15:01Z"
+    "latest_modified_at": "2026-12-14T12:33:41Z"
   },
   "entries": [
     {
@@ -176,7 +176,7 @@
       "name": "tmp",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-13T10:15:01Z",
+      "modified_at": "2026-12-14T12:33:41Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

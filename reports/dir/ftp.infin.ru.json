@@ -3,11 +3,11 @@
   "url": "ftp://ftp.infin.ru/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-13T11:46:15.791Z",
-  "tcp_latency_ms": 790.835,
-  "started_at": "2026-12-13T11:47:44.846Z",
-  "listed_at": "2026-12-13T11:47:47.039Z",
-  "duration_ms": 2193.047,
+  "checked_at": "2026-12-14T12:32:51.321Z",
+  "tcp_latency_ms": 470.754,
+  "started_at": "2026-12-14T12:34:25.581Z",
+  "listed_at": "2026-12-14T12:34:28.052Z",
+  "duration_ms": 2471.3,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -16,7 +16,7 @@
   "timestamps_timezone": "utc",
   "unparsed_lines": 0,
   "server": {
-    "welcome": "220---------- Welcome to Pure-FTPd [privsep] [TLS] ----------\n220-You are user number 1 of 25 allowed.\n220-Local time is now 14:47. Server port: 21.\n220 You will be disconnected after 5 minutes of inactivity.",
+    "welcome": "220---------- Welcome to Pure-FTPd [privsep] [TLS] ----------\n220-You are user number 1 of 25 allowed.\n220-Local time is now 15:34. Server port: 21.\n220 You will be disconnected after 5 minutes of inactivity.",
     "login_response": "Your bandwidth usage is restricted\n230 Anonymous user logged in",
     "system": "UNIX Type: L8",
     "features": [
@@ -67,7 +67,7 @@
     "other": 0,
     "file_bytes": 31912832,
     "oldest_modified_at": "2021-05-02T17:00:06Z",
-    "latest_modified_at": "2026-12-11T07:27:34Z"
+    "latest_modified_at": "2026-12-14T07:05:11Z"
   },
   "entries": [
     {
@@ -150,7 +150,7 @@
       "name": "distrib",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-11T07:27:34Z",
+      "modified_at": "2026-12-14T07:05:11Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

@@ -3,11 +3,11 @@
   "url": "ftp://ftp.nic.ad.jp/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-13T11:45:18.870Z",
-  "tcp_latency_ms": 412.03,
-  "started_at": "2026-12-13T11:47:28.869Z",
-  "listed_at": "2026-12-13T11:47:30.486Z",
-  "duration_ms": 1617.024,
+  "checked_at": "2026-12-14T12:31:53.959Z",
+  "tcp_latency_ms": 594.367,
+  "started_at": "2026-12-14T12:34:09.385Z",
+  "listed_at": "2026-12-14T12:34:10.690Z",
+  "duration_ms": 1305.638,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -16,7 +16,7 @@
   "timestamps_timezone": "utc",
   "unparsed_lines": 0,
   "server": {
-    "welcome": "220---------- Welcome to Pure-FTPd [privsep] [TLS] ----------\n220-You are user number 1 of 50 allowed.\n220-Local time is now 20:47. Server port: 21.\n220-Only anonymous FTP is allowed here\n220-IPv6 connections are also welcome on this server.\n220 You will be disconnected after 15 minutes of inactivity.",
+    "welcome": "220---------- Welcome to Pure-FTPd [privsep] [TLS] ----------\n220-You are user number 1 of 50 allowed.\n220-Local time is now 21:34. Server port: 21.\n220-Only anonymous FTP is allowed here\n220-IPv6 connections are also welcome on this server.\n220 You will be disconnected after 15 minutes of inactivity.",
     "login_response": "230- Use entirely at your own risk - no warranty is expressed or implied.\n230-\n230 Anonymous user logged in",
     "system": "UNIX Type: L8",
     "features": [
@@ -56,7 +56,7 @@
     "permissions": "drwxr-xr-x",
     "mode": "0755",
     "perm": null,
-    "unique_id": "33g1c0001",
+    "unique_id": "2cg1c0001",
     "media_type": null,
     "link_target": null
   },
@@ -86,7 +86,7 @@
       "permissions": "lrwxrwxrwx",
       "mode": "0777",
       "perm": null,
-      "unique_id": "33g1c0007",
+      "unique_id": "2cg1c0007",
       "media_type": null,
       "link_target": "mirror/ftp.rfc-editor.org/in-notes"
     },
@@ -105,7 +105,7 @@
       "permissions": "lrwxrwxrwx",
       "mode": "0777",
       "perm": null,
-      "unique_id": "33g1c0006",
+      "unique_id": "2cg1c0006",
       "media_type": null,
       "link_target": "mirror/rs.internic.net"
     },
@@ -124,7 +124,7 @@
       "permissions": "dr-xr-xr-x",
       "mode": "0555",
       "perm": null,
-      "unique_id": "33g1c0009",
+      "unique_id": "2cg1c0009",
       "media_type": null,
       "link_target": null
     },
@@ -143,7 +143,7 @@
       "permissions": "lrwxrwxrwx",
       "mode": "0777",
       "perm": null,
-      "unique_id": "33g1c0002",
+      "unique_id": "2cg1c0002",
       "media_type": null,
       "link_target": "mirror/ftp.apnic.net/pub/apnic"
     },
@@ -162,7 +162,7 @@
       "permissions": "lrwxrwxrwx",
       "mode": "0777",
       "perm": null,
-      "unique_id": "33g1c0004",
+      "unique_id": "2cg1c0004",
       "media_type": null,
       "link_target": "mirror"
     },
@@ -181,7 +181,7 @@
       "permissions": "-r--r--r--",
       "mode": "0444",
       "perm": null,
-      "unique_id": "33g1c0109",
+      "unique_id": "2cg1c0109",
       "media_type": null,
       "link_target": null
     },
@@ -200,7 +200,7 @@
       "permissions": "lrwxrwxrwx",
       "mode": "0777",
       "perm": null,
-      "unique_id": "33g1c0008",
+      "unique_id": "2cg1c0008",
       "media_type": null,
       "link_target": "mirror/ftp.ripe.net/ripe"
     },
@@ -219,7 +219,7 @@
       "permissions": "lrwxrwxrwx",
       "mode": "0777",
       "perm": null,
-      "unique_id": "33g1c0005",
+      "unique_id": "2cg1c0005",
       "media_type": null,
       "link_target": "mirror/ftp.rfc-editor.org/in-notes/internet-drafts"
     },
@@ -238,7 +238,7 @@
       "permissions": "drwxr-xr-x",
       "mode": "0755",
       "perm": null,
-      "unique_id": "33g1c000c",
+      "unique_id": "2cg1c000c",
       "media_type": null,
       "link_target": null
     },
@@ -257,7 +257,7 @@
       "permissions": "drwxr-xr-x",
       "mode": "0755",
       "perm": null,
-      "unique_id": "33g1c000a",
+      "unique_id": "2cg1c000a",
       "media_type": null,
       "link_target": null
     },
@@ -276,7 +276,7 @@
       "permissions": "dr-xr-xr-x",
       "mode": "0555",
       "perm": null,
-      "unique_id": "33g1c000b",
+      "unique_id": "2cg1c000b",
       "media_type": null,
       "link_target": null
     },
@@ -295,7 +295,7 @@
       "permissions": "lrwxrwxrwx",
       "mode": "0777",
       "perm": null,
-      "unique_id": "33g1c0003",
+      "unique_id": "2cg1c0003",
       "media_type": null,
       "link_target": "mirror/ftp.rfc-editor.org/in-notes"
     }

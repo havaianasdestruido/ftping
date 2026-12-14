@@ -3,11 +3,11 @@
   "url": "ftp://ftp.ct0.com/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-13T11:44:05.169Z",
-  "tcp_latency_ms": 1220.542,
-  "started_at": "2026-12-13T11:47:13.810Z",
-  "listed_at": "2026-12-13T11:47:15.294Z",
-  "duration_ms": 1483.493,
+  "checked_at": "2026-12-14T12:30:39.019Z",
+  "tcp_latency_ms": 1629.895,
+  "started_at": "2026-12-14T12:33:52.469Z",
+  "listed_at": "2026-12-14T12:33:54.550Z",
+  "duration_ms": 2081.186,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -57,14 +57,14 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2024-09-19T00:00:00",
-    "latest_modified_at": "2026-12-11T13:46:00"
+    "latest_modified_at": "2026-12-13T17:05:00"
   },
   "entries": [
     {
       "name": "incoming",
       "type": "directory",
       "size": 4096,
-      "modified_at": "2026-12-11T13:46:00",
+      "modified_at": "2026-12-13T17:05:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
