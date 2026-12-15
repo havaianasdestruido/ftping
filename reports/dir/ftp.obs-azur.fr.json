@@ -3,11 +3,11 @@
   "url": "ftp://ftp.obs-azur.fr/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-14T12:31:44.929Z",
-  "tcp_latency_ms": 585.73,
-  "started_at": "2026-12-14T12:34:06.830Z",
-  "listed_at": "2026-12-14T12:34:09.385Z",
-  "duration_ms": 2554.984,
+  "checked_at": "2026-12-15T18:23:34.245Z",
+  "tcp_latency_ms": 333.09,
+  "started_at": "2026-12-15T18:25:55.164Z",
+  "listed_at": "2026-12-15T18:25:57.226Z",
+  "duration_ms": 2062.264,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -54,7 +54,7 @@
     "permissions": "drwxr-xr-x",
     "mode": "0755",
     "perm": "fle",
-    "unique_id": "1000A0U2",
+    "unique_id": "100037U2",
     "media_type": null,
     "link_target": null
   },
@@ -84,7 +84,7 @@
       "permissions": "-rw-r--r--",
       "mode": "0644",
       "perm": "adfr",
-      "unique_id": "1000A0UC",
+      "unique_id": "100037UC",
       "media_type": null,
       "link_target": null
     },
@@ -103,7 +103,7 @@
       "permissions": "drwxr-xr-x",
       "mode": "0755",
       "perm": "fle",
-      "unique_id": "1000A0U840001",
+      "unique_id": "100037U840001",
       "media_type": null,
       "link_target": null
     },
@@ -122,7 +122,7 @@
       "permissions": "drwx------",
       "mode": "0700",
       "perm": null,
-      "unique_id": "1000A0UB",
+      "unique_id": "100037UB",
       "media_type": null,
       "link_target": null
     }

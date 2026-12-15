@@ -3,11 +3,11 @@
   "url": "ftp://ftp.kentavr.com.ru/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-14T12:32:56.705Z",
-  "tcp_latency_ms": 2360.681,
-  "started_at": "2026-12-14T12:34:26.163Z",
-  "listed_at": "2026-12-14T12:34:29.879Z",
-  "duration_ms": 3716.71,
+  "checked_at": "2026-12-15T18:24:43.607Z",
+  "tcp_latency_ms": 920.869,
+  "started_at": "2026-12-15T18:26:15.780Z",
+  "listed_at": "2026-12-15T18:26:21.103Z",
+  "duration_ms": 5323.408,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -17,12 +17,9 @@
   "unparsed_lines": 0,
   "server": {
     "welcome": "220 FTP Server ready.",
-    "login_response": "*** Welcome to this anonymous ftp server! ***\n \n     You are user 1 out of a maximum of 10 authorized anonymous logins.\n     The current time here is Mon Dec 14 12:34:27 2026.\n     If you experience any problems here, contact : root@localhost\n \n \n230 Anonymous login ok, restrictions apply.",
+    "login_response": "*** Welcome to this anonymous ftp server! ***\n \n     You are user 1 out of a maximum of 10 authorized anonymous logins.\n     The current time here is Tue Dec 15 18:26:18 2026.\n     If you experience any problems here, contact : root@localhost\n \n \n230 Anonymous login ok, restrictions apply.",
     "system": "UNIX Type: L8",
     "features": [
-      "MFF",
-      "REST",
-      "MLST",
       "UTF8",
       "EPRT",
       "EPSV",
@@ -30,7 +27,10 @@
       "TVFS",
       "MFMT",
       "SIZE",
-      "LANG"
+      "LANG",
+      "MFF",
+      "REST",
+      "MLST"
     ],
     "encoding": "utf-8"
   },

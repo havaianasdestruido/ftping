@@ -3,11 +3,11 @@
   "url": "ftp://ftp.dei.uc.pt/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-14T12:32:36.518Z",
-  "tcp_latency_ms": 1050.574,
-  "started_at": "2026-12-14T12:34:22.979Z",
-  "listed_at": "2026-12-14T12:34:26.264Z",
-  "duration_ms": 3285.296,
+  "checked_at": "2026-12-15T18:24:25.487Z",
+  "tcp_latency_ms": 1085.744,
+  "started_at": "2026-12-15T18:26:12.268Z",
+  "listed_at": "2026-12-15T18:26:15.214Z",
+  "duration_ms": 2945.88,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -61,7 +61,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2021-04-16T00:00:00",
-    "latest_modified_at": "2026-12-14T02:10:00"
+    "latest_modified_at": "2026-12-15T02:10:00"
   },
   "entries": [
     {
@@ -125,7 +125,7 @@
       "name": "hirensbootcd",
       "type": "directory",
       "size": 72,
-      "modified_at": "2026-12-14T02:10:00",
+      "modified_at": "2026-12-15T02:10:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

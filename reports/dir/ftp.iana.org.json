@@ -3,11 +3,11 @@
   "url": "ftp://ftp.iana.org/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-14T12:32:20.090Z",
-  "tcp_latency_ms": 123.223,
-  "started_at": "2026-12-14T12:34:17.424Z",
-  "listed_at": "2026-12-14T12:34:17.697Z",
-  "duration_ms": 272.936,
+  "checked_at": "2026-12-15T18:24:08.869Z",
+  "tcp_latency_ms": 253.133,
+  "started_at": "2026-12-15T18:26:06.669Z",
+  "listed_at": "2026-12-15T18:26:08.004Z",
+  "duration_ms": 1335.215,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,14 +58,14 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2009-01-20T00:00:00",
-    "latest_modified_at": "2026-12-10T20:41:00"
+    "latest_modified_at": "2026-12-15T02:37:00"
   },
   "entries": [
     {
       "name": "assignments",
       "type": "directory",
       "size": 32768,
-      "modified_at": "2026-12-10T20:41:00",
+      "modified_at": "2026-12-15T02:37:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

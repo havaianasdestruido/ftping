@@ -3,17 +3,17 @@
   "url": "ftp://ftp.inf.fu-berlin.de/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-14T12:31:19.353Z",
-  "tcp_latency_ms": 1276.182,
-  "started_at": "2026-12-14T12:34:01.454Z",
-  "listed_at": "2026-12-14T12:34:02.388Z",
-  "duration_ms": 933.72,
+  "checked_at": "2026-12-15T18:23:08.491Z",
+  "tcp_latency_ms": 931.12,
+  "started_at": "2026-12-15T18:25:50.465Z",
+  "listed_at": "2026-12-15T18:25:51.430Z",
+  "duration_ms": 964.384,
   "path": "/",
   "login": "anonymous",
   "status": "error",
   "error": {
     "type": "UnicodeDecodeError",
-    "message": "'utf-8' codec can't decode byte 0xe4 in position 57: invalid continuation byte"
+    "message": "'utf-8' codec can't decode byte 0xe4 in position 16: invalid continuation byte"
   },
   "listing_method": null,
   "timestamps_timezone": null,

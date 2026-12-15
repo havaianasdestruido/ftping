@@ -3,11 +3,11 @@
   "url": "ftp://ftp.ensembl.org/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-14T12:32:18.725Z",
-  "tcp_latency_ms": 712.881,
-  "started_at": "2026-12-14T12:34:16.824Z",
-  "listed_at": "2026-12-14T12:34:19.913Z",
-  "duration_ms": 3089.003,
+  "checked_at": "2026-12-15T18:24:07.590Z",
+  "tcp_latency_ms": 732.501,
+  "started_at": "2026-12-15T18:26:05.888Z",
+  "listed_at": "2026-12-15T18:26:08.753Z",
+  "duration_ms": 2864.659,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,7 +58,7 @@
     "other": 0,
     "file_bytes": 1242,
     "oldest_modified_at": "2025-07-02T00:00:00",
-    "latest_modified_at": "2026-06-16T09:52:00"
+    "latest_modified_at": "2026-06-16T00:00:00"
   },
   "entries": [
     {
@@ -103,7 +103,7 @@
       "name": "pub",
       "type": "directory",
       "size": 3364,
-      "modified_at": "2026-06-16T09:52:00",
+      "modified_at": "2026-06-16T00:00:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

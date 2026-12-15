@@ -3,11 +3,11 @@
   "url": "ftp://ftp.ifarchive.org/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-14T12:32:20.167Z",
-  "tcp_latency_ms": 76.819,
-  "started_at": "2026-12-14T12:34:17.591Z",
-  "listed_at": "2026-12-14T12:34:18.287Z",
-  "duration_ms": 695.488,
+  "checked_at": "2026-12-15T18:24:08.804Z",
+  "tcp_latency_ms": 92.813,
+  "started_at": "2026-12-15T18:26:06.878Z",
+  "listed_at": "2026-12-15T18:26:07.481Z",
+  "duration_ms": 602.844,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -16,7 +16,7 @@
   "timestamps_timezone": "utc",
   "unparsed_lines": 0,
   "server": {
-    "welcome": "220---------- Welcome to Pure-FTPd [privsep] [TLS] ----------\n220-You are user number 1 of 50 allowed.\n220-Local time is now 12:34. Server port: 21.\n220-Only anonymous FTP is allowed here\n220-IPv6 connections are also welcome on this server.\n220 You will be disconnected after 15 minutes of inactivity.",
+    "welcome": "220---------- Welcome to Pure-FTPd [privsep] [TLS] ----------\n220-You are user number 1 of 50 allowed.\n220-Local time is now 18:26. Server port: 21.\n220-Only anonymous FTP is allowed here\n220-IPv6 connections are also welcome on this server.\n220 You will be disconnected after 15 minutes of inactivity.",
     "login_response": "Your bandwidth usage is restricted\n230 Anonymous user logged in",
     "system": "UNIX Type: L8",
     "features": [
@@ -66,9 +66,9 @@
     "directories": 26,
     "links": 4,
     "other": 0,
-    "file_bytes": 4260995,
+    "file_bytes": 4261195,
     "oldest_modified_at": "2001-08-03T06:12:02Z",
-    "latest_modified_at": "2026-12-13T21:14:51Z"
+    "latest_modified_at": "2026-12-14T21:23:27Z"
   },
   "entries": [
     {
@@ -170,7 +170,7 @@
       "name": "Master-Index",
       "type": "file",
       "size": 2264978,
-      "modified_at": "2026-12-13T21:14:51Z",
+      "modified_at": "2026-12-14T21:23:27Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -664,7 +664,7 @@
       "name": "unprocessed",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-13T21:14:42Z",
+      "modified_at": "2026-12-14T21:23:24Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -701,8 +701,8 @@
     {
       "name": "ls-lR",
       "type": "file",
-      "size": 1956994,
-      "modified_at": "2026-12-13T21:14:50Z",
+      "size": 1957194,
+      "modified_at": "2026-12-14T21:23:26Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

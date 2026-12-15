@@ -3,11 +3,11 @@
   "url": "ftp://ftp.bieringer.de/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-14T12:31:14.346Z",
-  "tcp_latency_ms": 851.51,
-  "started_at": "2026-12-14T12:33:59.277Z",
-  "listed_at": "2026-12-14T12:34:01.713Z",
-  "duration_ms": 2435.532,
+  "checked_at": "2026-12-15T18:23:03.369Z",
+  "tcp_latency_ms": 411.291,
+  "started_at": "2026-12-15T18:25:48.246Z",
+  "listed_at": "2026-12-15T18:25:50.569Z",
+  "duration_ms": 2322.868,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -53,7 +53,7 @@
     "permissions": "drw-r--r--",
     "mode": "0644",
     "perm": "fle",
-    "unique_id": "2EUAA2328A1D68F136D",
+    "unique_id": "2FUAA2328A1D68F136D",
     "media_type": null,
     "link_target": null
   },
@@ -83,7 +83,7 @@
       "permissions": "drw-r--r--",
       "mode": "0644",
       "perm": "fle",
-      "unique_id": "2EU8FFD568A9258535F",
+      "unique_id": "2FU8FFD568A9258535F",
       "media_type": null,
       "link_target": null
     },
@@ -102,7 +102,7 @@
       "permissions": "-rw-r--r--",
       "mode": "0644",
       "perm": "adfr",
-      "unique_id": "2EUBD9A4576468CA865",
+      "unique_id": "2FUBD9A4576468CA865",
       "media_type": null,
       "link_target": null
     },
@@ -121,7 +121,7 @@
       "permissions": "-rw-r--r--",
       "mode": "0644",
       "perm": "adfr",
-      "unique_id": "2EU88D1F744BB2A92C4",
+      "unique_id": "2FU88D1F744BB2A92C4",
       "media_type": null,
       "link_target": null
     },
@@ -140,7 +140,7 @@
       "permissions": "drw-r--r--",
       "mode": "0644",
       "perm": "fle",
-      "unique_id": "2EUA7A18B3687DD22D9",
+      "unique_id": "2FUA7A18B3687DD22D9",
       "media_type": null,
       "link_target": null
     }
