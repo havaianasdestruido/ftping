@@ -3,17 +3,17 @@
   "url": "ftp://ftp.lim.ru/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-15T18:24:47.100Z",
-  "tcp_latency_ms": 961.962,
-  "started_at": "2026-12-15T18:26:16.392Z",
-  "listed_at": "2026-12-15T18:26:18.991Z",
-  "duration_ms": 2599.125,
+  "checked_at": "2026-12-16T11:03:01.274Z",
+  "tcp_latency_ms": 724.813,
+  "started_at": "2026-12-16T11:04:22.154Z",
+  "listed_at": "2026-12-16T11:04:22.939Z",
+  "duration_ms": 785.356,
   "path": "/",
   "login": "anonymous",
   "status": "error",
   "error": {
     "type": "UnicodeDecodeError",
-    "message": "'utf-8' codec can't decode byte 0xe5 in position 50: invalid continuation byte"
+    "message": "'utf-8' codec can't decode byte 0xe5 in position 126: invalid continuation byte"
   },
   "listing_method": null,
   "timestamps_timezone": null,

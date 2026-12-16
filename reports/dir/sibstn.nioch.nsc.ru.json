@@ -3,11 +3,11 @@
   "url": "ftp://sibstn.nioch.nsc.ru/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-15T18:25:08.467Z",
-  "tcp_latency_ms": 1187.144,
-  "started_at": "2026-12-15T18:26:19.121Z",
-  "listed_at": "2026-12-15T18:26:27.094Z",
-  "duration_ms": 7972.755,
+  "checked_at": "2026-12-16T11:03:19.074Z",
+  "tcp_latency_ms": 484.225,
+  "started_at": "2026-12-16T11:04:24.360Z",
+  "listed_at": "2026-12-16T11:04:30.554Z",
+  "duration_ms": 6193.93,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -61,14 +61,14 @@
     "other": 0,
     "file_bytes": 465,
     "oldest_modified_at": "1993-08-30T18:32:54Z",
-    "latest_modified_at": "2026-12-07T20:10:42Z"
+    "latest_modified_at": "2026-12-15T21:40:04Z"
   },
   "entries": [
     {
       "name": "incoming",
       "type": "directory",
       "size": 4096,
-      "modified_at": "2026-12-07T20:10:42Z",
+      "modified_at": "2026-12-15T21:40:04Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

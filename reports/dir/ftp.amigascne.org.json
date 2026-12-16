@@ -3,11 +3,11 @@
   "url": "ftp://ftp.amigascne.org/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-15T18:24:04.127Z",
-  "tcp_latency_ms": 142.148,
-  "started_at": "2026-12-15T18:26:04.150Z",
-  "listed_at": "2026-12-15T18:26:05.154Z",
-  "duration_ms": 1003.992,
+  "checked_at": "2026-12-16T11:02:21.728Z",
+  "tcp_latency_ms": 55.532,
+  "started_at": "2026-12-16T11:04:11.891Z",
+  "listed_at": "2026-12-16T11:04:12.337Z",
+  "duration_ms": 446.384,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -56,9 +56,9 @@
     "directories": 4,
     "links": 0,
     "other": 0,
-    "file_bytes": 73076,
+    "file_bytes": 73010,
     "oldest_modified_at": "2004-11-05T00:00:00",
-    "latest_modified_at": "2026-12-15T04:07:00"
+    "latest_modified_at": "2026-12-16T04:17:00"
   },
   "entries": [
     {
@@ -197,8 +197,8 @@
     {
       "name": "top_ten.txt",
       "type": "file",
-      "size": 692,
-      "modified_at": "2026-12-15T04:07:00",
+      "size": 626,
+      "modified_at": "2026-12-16T04:17:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
