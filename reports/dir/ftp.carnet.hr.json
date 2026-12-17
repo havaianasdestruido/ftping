@@ -3,11 +3,11 @@
   "url": "ftp://ftp.carnet.hr/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-16T11:01:54.344Z",
-  "tcp_latency_ms": 222.248,
-  "started_at": "2026-12-16T11:04:05.417Z",
-  "listed_at": "2026-12-16T11:04:07.860Z",
-  "duration_ms": 2442.469,
+  "checked_at": "2026-12-17T04:43:21.320Z",
+  "tcp_latency_ms": 492.825,
+  "started_at": "2026-12-17T04:45:40.331Z",
+  "listed_at": "2026-12-17T04:45:44.011Z",
+  "duration_ms": 3679.329,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,7 +58,7 @@
     "other": 0,
     "file_bytes": 883,
     "oldest_modified_at": "2004-10-06T00:00:00",
-    "latest_modified_at": "2026-12-16T00:17:00"
+    "latest_modified_at": "2026-12-17T00:20:00"
   },
   "entries": [
     {
@@ -331,7 +331,7 @@
       "name": "ls-lR",
       "type": "file",
       "size": 0,
-      "modified_at": "2026-12-16T00:17:00",
+      "modified_at": "2026-12-17T00:20:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

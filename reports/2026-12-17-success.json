@@ -1,0 +1,6592 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T04:45:24.607Z",
+  "checked": 5593,
+  "up": 823,
+  "servers": [
+    {
+      "checked_at": "2026-12-17T04:41:57.791Z",
+      "url": "ftp://ftp.robelle3000.ai/",
+      "host": "ftp.robelle3000.ai",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 513.271
+    },
+    {
+      "checked_at": "2026-12-17T04:41:57.777Z",
+      "url": "ftp://ftp.iiasa.ac.at/",
+      "host": "ftp.iiasa.ac.at",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 496.866
+    },
+    {
+      "checked_at": "2026-12-17T04:41:58.059Z",
+      "url": "ftp://ftp.resi.at/",
+      "host": "ftp.resi.at",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 776.559
+    },
+    {
+      "checked_at": "2026-12-17T04:41:57.778Z",
+      "url": "ftp://ftp.risc.uni-linz.ac.at/",
+      "host": "ftp.risc.uni-linz.ac.at",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 495.901
+    },
+    {
+      "checked_at": "2026-12-17T04:41:57.985Z",
+      "url": "ftp://ftp.atnf.csiro.au/",
+      "host": "ftp.atnf.csiro.au",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 698.953
+    },
+    {
+      "checked_at": "2026-12-17T04:41:57.906Z",
+      "url": "ftp://ftp.maestro.com.au/",
+      "host": "ftp.maestro.com.au",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 396.592
+    },
+    {
+      "checked_at": "2026-12-17T04:41:58.499Z",
+      "url": "ftp://ftp.omen.net.au/",
+      "host": "ftp.omen.net.au",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 885.075
+    },
+    {
+      "checked_at": "2026-12-17T04:41:58.070Z",
+      "url": "ftp://ftp.onthenet.com.au/",
+      "host": "ftp.onthenet.com.au",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 447.662
+    },
+    {
+      "checked_at": "2026-12-17T04:41:59.138Z",
+      "url": "ftp://ftp.swin.edu.au/",
+      "host": "ftp.swin.edu.au",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1461.107
+    },
+    {
+      "checked_at": "2026-12-17T04:41:58.954Z",
+      "url": "ftp://ftp.tip.csiro.au/",
+      "host": "ftp.tip.csiro.au",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1271.443
+    },
+    {
+      "checked_at": "2026-12-17T04:41:58.025Z",
+      "url": "ftp://munnari.oz.au/",
+      "host": "munnari.oz.au",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 226.557
+    },
+    {
+      "checked_at": "2026-12-17T04:41:58.101Z",
+      "url": "ftp://ftp.belnet.be/",
+      "host": "ftp.belnet.be",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 292.121
+    },
+    {
+      "checked_at": "2026-12-17T04:41:58.312Z",
+      "url": "ftp://ftp.dds.be/",
+      "host": "ftp.dds.be",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 469.663
+    },
+    {
+      "checked_at": "2026-12-17T04:41:58.517Z",
+      "url": "ftp://ftp.eunet.be/",
+      "host": "ftp.eunet.be",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 623.787
+    },
+    {
+      "checked_at": "2026-12-17T04:41:58.308Z",
+      "url": "ftp://ftp.heppen.be/",
+      "host": "ftp.heppen.be",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 401.082
+    },
+    {
+      "checked_at": "2026-12-17T04:41:59.797Z",
+      "url": "ftp://ftp.orgchm.bas.bg/",
+      "host": "ftp.orgchm.bas.bg",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1501.883
+    },
+    {
+      "checked_at": "2026-12-17T04:41:59.649Z",
+      "url": "ftp://ftp.cmg.com.br/",
+      "host": "ftp.cmg.com.br",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1337.62
+    },
+    {
+      "checked_at": "2026-12-17T04:41:59.530Z",
+      "url": "ftp://ftp.axxent.ca/",
+      "host": "ftp.axxent.ca",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 230.664
+    },
+    {
+      "checked_at": "2026-12-17T04:42:00.964Z",
+      "url": "ftp://ftp.cybertechs.qc.ca/",
+      "host": "ftp.cybertechs.qc.ca",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 281.15
+    },
+    {
+      "checked_at": "2026-12-17T04:42:01.355Z",
+      "url": "ftp://ftp.direct.ca/",
+      "host": "ftp.direct.ca",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 390.651
+    },
+    {
+      "checked_at": "2026-12-17T04:42:02.387Z",
+      "url": "ftp://ftp.mimic.ca/",
+      "host": "ftp.mimic.ca",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 175.308
+    },
+    {
+      "checked_at": "2026-12-17T04:42:02.487Z",
+      "url": "ftp://ftp.nk.ca/",
+      "host": "ftp.nk.ca",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 98.895
+    },
+    {
+      "checked_at": "2026-12-17T04:42:02.534Z",
+      "url": "ftp://ftp.nl2k.ab.ca/",
+      "host": "ftp.nl2k.ab.ca",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 96.377
+    },
+    {
+      "checked_at": "2026-12-17T04:42:02.647Z",
+      "url": "ftp://ftp.phys.ocean.dal.ca/",
+      "host": "ftp.phys.ocean.dal.ca",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 160.679
+    },
+    {
+      "checked_at": "2026-12-17T04:42:02.674Z",
+      "url": "ftp://ftp.ryerson.ca/",
+      "host": "ftp.ryerson.ca",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 120.8
+    },
+    {
+      "checked_at": "2026-12-17T04:42:02.887Z",
+      "url": "ftp://ftp.uniserve.ca/",
+      "host": "ftp.uniserve.ca",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 92.71
+    },
+    {
+      "checked_at": "2026-12-17T04:42:04.511Z",
+      "url": "ftp://ftp.dcc.uchile.cl/",
+      "host": "ftp.dcc.uchile.cl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 487.124
+    },
+    {
+      "checked_at": "2026-12-17T04:42:04.426Z",
+      "url": "ftp://ftp.inf.utfsm.cl/",
+      "host": "ftp.inf.utfsm.cl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 378.124
+    },
+    {
+      "checked_at": "2026-12-17T04:42:04.774Z",
+      "url": "ftp://catcode.com/",
+      "host": "catcode.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 125.628
+    },
+    {
+      "checked_at": "2026-12-17T04:42:05.117Z",
+      "url": "ftp://ftp.2600.com/",
+      "host": "ftp.2600.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 50.177
+    },
+    {
+      "checked_at": "2026-12-17T04:42:07.442Z",
+      "url": "ftp://ftp.accesscom.com/",
+      "host": "ftp.accesscom.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 264.83
+    },
+    {
+      "checked_at": "2026-12-17T04:42:07.821Z",
+      "url": "ftp://ftp.adtran.com/",
+      "host": "ftp.adtran.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 211.546
+    },
+    {
+      "checked_at": "2026-12-17T04:42:07.868Z",
+      "url": "ftp://ftp.aeinc.com/",
+      "host": "ftp.aeinc.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 152.163
+    },
+    {
+      "checked_at": "2026-12-17T04:42:07.871Z",
+      "url": "ftp://ftp.agilent.com/",
+      "host": "ftp.agilent.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 69.367
+    },
+    {
+      "checked_at": "2026-12-17T04:42:08.093Z",
+      "url": "ftp://ftp.alap.com/",
+      "host": "ftp.alap.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 178.164
+    },
+    {
+      "checked_at": "2026-12-17T04:42:08.160Z",
+      "url": "ftp://ftp.alaska-software.com/",
+      "host": "ftp.alaska-software.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 231.231
+    },
+    {
+      "checked_at": "2026-12-17T04:42:08.250Z",
+      "url": "ftp://ftp.alstevens.com/",
+      "host": "ftp.alstevens.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 291.922
+    },
+    {
+      "checked_at": "2026-12-17T04:42:08.810Z",
+      "url": "ftp://ftp.altlinux.com/",
+      "host": "ftp.altlinux.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 843.041
+    },
+    {
+      "checked_at": "2026-12-17T04:42:08.417Z",
+      "url": "ftp://ftp.amnin.com/",
+      "host": "ftp.amnin.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 324.666
+    },
+    {
+      "checked_at": "2026-12-17T04:42:08.286Z",
+      "url": "ftp://ftp.amzi.com/",
+      "host": "ftp.amzi.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 126.435
+    },
+    {
+      "checked_at": "2026-12-17T04:42:08.678Z",
+      "url": "ftp://ftp.aonix.com/",
+      "host": "ftp.aonix.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 302.162
+    },
+    {
+      "checked_at": "2026-12-17T04:42:08.538Z",
+      "url": "ftp://ftp.appmagic.com/",
+      "host": "ftp.appmagic.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 68.912
+    },
+    {
+      "checked_at": "2026-12-17T04:42:08.641Z",
+      "url": "ftp://ftp.aquezada.com/",
+      "host": "ftp.aquezada.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 129.78
+    },
+    {
+      "checked_at": "2026-12-17T04:42:09.703Z",
+      "url": "ftp://ftp.argo-navis.com/",
+      "host": "ftp.argo-navis.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1100.418
+    },
+    {
+      "checked_at": "2026-12-17T04:42:08.864Z",
+      "url": "ftp://ftp.asante.com/",
+      "host": "ftp.asante.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 117.222
+    },
+    {
+      "checked_at": "2026-12-17T04:42:09.067Z",
+      "url": "ftp://ftp.astron.com/",
+      "host": "ftp.astron.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 206.693
+    },
+    {
+      "checked_at": "2026-12-17T04:42:09.022Z",
+      "url": "ftp://ftp.atrex2.com/",
+      "host": "ftp.atrex2.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 157.96
+    },
+    {
+      "checked_at": "2026-12-17T04:42:09.189Z",
+      "url": "ftp://ftp.automatedshops.com/",
+      "host": "ftp.automatedshops.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 248.803
+    },
+    {
+      "checked_at": "2026-12-17T04:42:09.545Z",
+      "url": "ftp://ftp.ayukov.com/",
+      "host": "ftp.ayukov.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 424.185
+    },
+    {
+      "checked_at": "2026-12-17T04:42:09.797Z",
+      "url": "ftp://ftp.blackcatsystems.com/",
+      "host": "ftp.blackcatsystems.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 409.085
+    },
+    {
+      "checked_at": "2026-12-17T04:42:09.892Z",
+      "url": "ftp://ftp.blueneptune.com/",
+      "host": "ftp.blueneptune.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 345.309
+    },
+    {
+      "checked_at": "2026-12-17T04:42:09.828Z",
+      "url": "ftp://ftp.boulder.ibm.com/",
+      "host": "ftp.boulder.ibm.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 64.048
+    },
+    {
+      "checked_at": "2026-12-17T04:42:10.003Z",
+      "url": "ftp://ftp.bunglefever.com/",
+      "host": "ftp.bunglefever.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 65.57
+    },
+    {
+      "checked_at": "2026-12-17T04:42:10.356Z",
+      "url": "ftp://ftp.byterapers.com/",
+      "host": "ftp.byterapers.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 387.308
+    },
+    {
+      "checked_at": "2026-12-17T04:42:10.103Z",
+      "url": "ftp://ftp.ca.com/",
+      "host": "ftp.ca.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 127.741
+    },
+    {
+      "checked_at": "2026-12-17T04:42:10.252Z",
+      "url": "ftp://ftp.calweb.com/",
+      "host": "ftp.calweb.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 216.843
+    },
+    {
+      "checked_at": "2026-12-17T04:42:10.257Z",
+      "url": "ftp://ftp.cam.com/",
+      "host": "ftp.cam.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 202.878
+    },
+    {
+      "checked_at": "2026-12-17T04:42:10.835Z",
+      "url": "ftp://ftp.cdip.com/",
+      "host": "ftp.cdip.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 578.076
+    },
+    {
+      "checked_at": "2026-12-17T04:42:10.536Z",
+      "url": "ftp://ftp.cdrom.com/",
+      "host": "ftp.cdrom.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 255.579
+    },
+    {
+      "checked_at": "2026-12-17T04:42:10.681Z",
+      "url": "ftp://ftp.charlespetzold.com/",
+      "host": "ftp.charlespetzold.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 260.623
+    },
+    {
+      "checked_at": "2026-12-17T04:42:11.075Z",
+      "url": "ftp://ftp.codesourcery.com/",
+      "host": "ftp.codesourcery.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 326.596
+    },
+    {
+      "checked_at": "2026-12-17T04:42:11.024Z",
+      "url": "ftp://ftp.colesoft.com/",
+      "host": "ftp.colesoft.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 188.559
+    },
+    {
+      "checked_at": "2026-12-17T04:42:11.494Z",
+      "url": "ftp://ftp.comco.com/",
+      "host": "ftp.comco.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 470.03
+    },
+    {
+      "checked_at": "2026-12-17T04:42:11.851Z",
+      "url": "ftp://ftp.comfood.com/",
+      "host": "ftp.comfood.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 776.192
+    },
+    {
+      "checked_at": "2026-12-17T04:42:15.457Z",
+      "url": "ftp://ftp.credo-dialogue.com/",
+      "host": "ftp.credo-dialogue.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 2779.487
+    },
+    {
+      "checked_at": "2026-12-17T04:42:14.324Z",
+      "url": "ftp://ftp.ct0.com/",
+      "host": "ftp.ct0.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1363.279
+    },
+    {
+      "checked_at": "2026-12-17T04:42:13.444Z",
+      "url": "ftp://ftp.cyberverse.com/",
+      "host": "ftp.cyberverse.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 180.523
+    },
+    {
+      "checked_at": "2026-12-17T04:42:13.737Z",
+      "url": "ftp://ftp.databeast.com/",
+      "host": "ftp.databeast.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 347.57
+    },
+    {
+      "checked_at": "2026-12-17T04:42:13.502Z",
+      "url": "ftp://ftp.dataio.com/",
+      "host": "ftp.dataio.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 58.244
+    },
+    {
+      "checked_at": "2026-12-17T04:42:13.717Z",
+      "url": "ftp://ftp.datasync.com/",
+      "host": "ftp.datasync.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 260.994
+    },
+    {
+      "checked_at": "2026-12-17T04:42:13.666Z",
+      "url": "ftp://ftp.dbase.com/",
+      "host": "ftp.dbase.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 174.626
+    },
+    {
+      "checked_at": "2026-12-17T04:42:13.634Z",
+      "url": "ftp://ftp.dbit.com/",
+      "host": "ftp.dbit.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 131.735
+    },
+    {
+      "checked_at": "2026-12-17T04:42:14.002Z",
+      "url": "ftp://ftp.dct.com/",
+      "host": "ftp.dct.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 368.111
+    },
+    {
+      "checked_at": "2026-12-17T04:42:14.472Z",
+      "url": "ftp://ftp.diegotek.com/",
+      "host": "ftp.diegotek.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 313.224
+    },
+    {
+      "checked_at": "2026-12-17T04:42:14.625Z",
+      "url": "ftp://ftp.dirtymind.com/",
+      "host": "ftp.dirtymind.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 312.229
+    },
+    {
+      "checked_at": "2026-12-17T04:42:14.697Z",
+      "url": "ftp://ftp.download-center.com/",
+      "host": "ftp.download-center.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 328.826
+    },
+    {
+      "checked_at": "2026-12-17T04:42:14.638Z",
+      "url": "ftp://ftp.draytek.com/",
+      "host": "ftp.draytek.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 226.649
+    },
+    {
+      "checked_at": "2026-12-17T04:42:14.638Z",
+      "url": "ftp://ftp.eiffel.com/",
+      "host": "ftp.eiffel.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 88.4
+    },
+    {
+      "checked_at": "2026-12-17T04:42:16.593Z",
+      "url": "ftp://ftp.ems-hitech.com/",
+      "host": "ftp.ems-hitech.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1955.497
+    },
+    {
+      "checked_at": "2026-12-17T04:42:14.889Z",
+      "url": "ftp://ftp.equation.com/",
+      "host": "ftp.equation.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 181.608
+    },
+    {
+      "checked_at": "2026-12-17T04:42:14.778Z",
+      "url": "ftp://ftp.eskimo.com/",
+      "host": "ftp.eskimo.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 69.304
+    },
+    {
+      "checked_at": "2026-12-17T04:42:15.643Z",
+      "url": "ftp://ftp.etteam.com/",
+      "host": "ftp.etteam.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 830.165
+    },
+    {
+      "checked_at": "2026-12-17T04:42:15.086Z",
+      "url": "ftp://ftp.exactsoftware.com/",
+      "host": "ftp.exactsoftware.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 238.266
+    },
+    {
+      "checked_at": "2026-12-17T04:42:15.234Z",
+      "url": "ftp://ftp.fastgraph.com/",
+      "host": "ftp.fastgraph.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 205.556
+    },
+    {
+      "checked_at": "2026-12-17T04:42:15.740Z",
+      "url": "ftp://ftp.flail.com/",
+      "host": "ftp.flail.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 378.135
+    },
+    {
+      "checked_at": "2026-12-17T04:42:15.704Z",
+      "url": "ftp://ftp.flaminio.com/",
+      "host": "ftp.flaminio.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 247.404
+    },
+    {
+      "checked_at": "2026-12-17T04:42:16.043Z",
+      "url": "ftp://ftp.flexus.com/",
+      "host": "ftp.flexus.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 527.976
+    },
+    {
+      "checked_at": "2026-12-17T04:42:15.748Z",
+      "url": "ftp://ftp.fluidlight.com/",
+      "host": "ftp.fluidlight.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 208.528
+    },
+    {
+      "checked_at": "2026-12-17T04:42:16.172Z",
+      "url": "ftp://ftp.foxchange.com/",
+      "host": "ftp.foxchange.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 469.831
+    },
+    {
+      "checked_at": "2026-12-17T04:42:15.888Z",
+      "url": "ftp://ftp.frii.com/",
+      "host": "ftp.frii.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 171.996
+    },
+    {
+      "checked_at": "2026-12-17T04:42:16.028Z",
+      "url": "ftp://ftp.frontiertech.com/",
+      "host": "ftp.frontiertech.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 279.197
+    },
+    {
+      "checked_at": "2026-12-17T04:42:16.276Z",
+      "url": "ftp://ftp.funcom.com/",
+      "host": "ftp.funcom.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 441.95
+    },
+    {
+      "checked_at": "2026-12-17T04:42:16.020Z",
+      "url": "ftp://ftp.gamani.com/",
+      "host": "ftp.gamani.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 132.303
+    },
+    {
+      "checked_at": "2026-12-17T04:42:16.295Z",
+      "url": "ftp://ftp.gdsoft.com/",
+      "host": "ftp.gdsoft.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 221.45
+    },
+    {
+      "checked_at": "2026-12-17T04:42:17.741Z",
+      "url": "ftp://ftp.handmadesw.com/",
+      "host": "ftp.handmadesw.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 584.064
+    },
+    {
+      "checked_at": "2026-12-17T04:42:17.552Z",
+      "url": "ftp://ftp.hands.com/",
+      "host": "ftp.hands.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 354.505
+    },
+    {
+      "checked_at": "2026-12-17T04:42:17.884Z",
+      "url": "ftp://ftp.hauppauge.com/",
+      "host": "ftp.hauppauge.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 177.135
+    },
+    {
+      "checked_at": "2026-12-17T04:42:18.312Z",
+      "url": "ftp://ftp.highcriteria.com/",
+      "host": "ftp.highcriteria.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 328.354
+    },
+    {
+      "checked_at": "2026-12-17T04:42:18.123Z",
+      "url": "ftp://ftp.hilgraeve.com/",
+      "host": "ftp.hilgraeve.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 106.778
+    },
+    {
+      "checked_at": "2026-12-17T04:42:18.219Z",
+      "url": "ftp://ftp.holistic-design.com/",
+      "host": "ftp.holistic-design.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 126.369
+    },
+    {
+      "checked_at": "2026-12-17T04:42:18.478Z",
+      "url": "ftp://ftp.hte.com/",
+      "host": "ftp.hte.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 220.139
+    },
+    {
+      "checked_at": "2026-12-17T04:42:18.529Z",
+      "url": "ftp://ftp.iacnet.com/",
+      "host": "ftp.iacnet.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 109.976
+    },
+    {
+      "checked_at": "2026-12-17T04:42:19.698Z",
+      "url": "ftp://ftp.intersystems.com/",
+      "host": "ftp.intersystems.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 155.28
+    },
+    {
+      "checked_at": "2026-12-17T04:42:20.074Z",
+      "url": "ftp://ftp.isilo.com/",
+      "host": "ftp.isilo.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 123.285
+    },
+    {
+      "checked_at": "2026-12-17T04:42:21.007Z",
+      "url": "ftp://ftp.jclark.com/",
+      "host": "ftp.jclark.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 626.215
+    },
+    {
+      "checked_at": "2026-12-17T04:42:20.565Z",
+      "url": "ftp://ftp.jetaudio.com/",
+      "host": "ftp.jetaudio.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 177.043
+    },
+    {
+      "checked_at": "2026-12-17T04:42:20.727Z",
+      "url": "ftp://ftp.jpsoft.com/",
+      "host": "ftp.jpsoft.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 115.586
+    },
+    {
+      "checked_at": "2026-12-17T04:42:20.762Z",
+      "url": "ftp://ftp.jriver.com/",
+      "host": "ftp.jriver.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 110.675
+    },
+    {
+      "checked_at": "2026-12-17T04:42:21.040Z",
+      "url": "ftp://ftp.jwwalker.com/",
+      "host": "ftp.jwwalker.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 364.164
+    },
+    {
+      "checked_at": "2026-12-17T04:42:20.855Z",
+      "url": "ftp://ftp.kabsoftware.com/",
+      "host": "ftp.kabsoftware.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 168.416
+    },
+    {
+      "checked_at": "2026-12-17T04:42:21.104Z",
+      "url": "ftp://ftp.kollmorgen.com/",
+      "host": "ftp.kollmorgen.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 64.274
+    },
+    {
+      "checked_at": "2026-12-17T04:42:21.329Z",
+      "url": "ftp://ftp.lexiconn.com/",
+      "host": "ftp.lexiconn.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 107.885
+    },
+    {
+      "checked_at": "2026-12-17T04:42:21.420Z",
+      "url": "ftp://ftp.lightband.com/",
+      "host": "ftp.lightband.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 180.951
+    },
+    {
+      "checked_at": "2026-12-17T04:42:22.047Z",
+      "url": "ftp://ftp.linux-kheops.com/",
+      "host": "ftp.linux-kheops.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 677.667
+    },
+    {
+      "checked_at": "2026-12-17T04:42:21.800Z",
+      "url": "ftp://ftp.linuxrox.com/",
+      "host": "ftp.linuxrox.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 220.896
+    },
+    {
+      "checked_at": "2026-12-17T04:42:21.704Z",
+      "url": "ftp://ftp.liveonthenet.com/",
+      "host": "ftp.liveonthenet.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 118.006
+    },
+    {
+      "checked_at": "2026-12-17T04:42:23.025Z",
+      "url": "ftp://ftp.marshallsoft.com/",
+      "host": "ftp.marshallsoft.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 562.181
+    },
+    {
+      "checked_at": "2026-12-17T04:42:22.906Z",
+      "url": "ftp://ftp.mathcom.com/",
+      "host": "ftp.mathcom.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 421.017
+    },
+    {
+      "checked_at": "2026-12-17T04:42:23.832Z",
+      "url": "ftp://ftp.merl.com/",
+      "host": "ftp.merl.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 692.949
+    },
+    {
+      "checked_at": "2026-12-17T04:42:23.387Z",
+      "url": "ftp://ftp.metacard.com/",
+      "host": "ftp.metacard.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 157.995
+    },
+    {
+      "checked_at": "2026-12-17T04:42:24.547Z",
+      "url": "ftp://ftp.mireth.com/",
+      "host": "ftp.mireth.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 225.15
+    },
+    {
+      "checked_at": "2026-12-17T04:42:25.042Z",
+      "url": "ftp://ftp.monmouth.com/",
+      "host": "ftp.monmouth.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 208.966
+    },
+    {
+      "checked_at": "2026-12-17T04:42:25.266Z",
+      "url": "ftp://ftp.mpegtv.com/",
+      "host": "ftp.mpegtv.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 312.631
+    },
+    {
+      "checked_at": "2026-12-17T04:42:25.464Z",
+      "url": "ftp://ftp.nasdaqtrader.com/",
+      "host": "ftp.nasdaqtrader.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 168.325
+    },
+    {
+      "checked_at": "2026-12-17T04:42:25.709Z",
+      "url": "ftp://ftp.ncftpd.com/",
+      "host": "ftp.ncftpd.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 338.525
+    },
+    {
+      "checked_at": "2026-12-17T04:42:25.484Z",
+      "url": "ftp://ftp.neb.com/",
+      "host": "ftp.neb.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 107.156
+    },
+    {
+      "checked_at": "2026-12-17T04:42:25.587Z",
+      "url": "ftp://ftp.netinst.com/",
+      "host": "ftp.netinst.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 88.697
+    },
+    {
+      "checked_at": "2026-12-17T04:42:25.773Z",
+      "url": "ftp://ftp.netouch.com/",
+      "host": "ftp.netouch.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 192.073
+    },
+    {
+      "checked_at": "2026-12-17T04:42:25.839Z",
+      "url": "ftp://ftp.netstores.com/",
+      "host": "ftp.netstores.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 168.738
+    },
+    {
+      "checked_at": "2026-12-17T04:42:25.940Z",
+      "url": "ftp://ftp.networkinstruments.com/",
+      "host": "ftp.networkinstruments.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 100.771
+    },
+    {
+      "checked_at": "2026-12-17T04:42:26.211Z",
+      "url": "ftp://ftp.ninehells.com/",
+      "host": "ftp.ninehells.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 173.65
+    },
+    {
+      "checked_at": "2026-12-17T04:42:26.589Z",
+      "url": "ftp://ftp.njcc.com/",
+      "host": "ftp.njcc.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 340.346
+    },
+    {
+      "checked_at": "2026-12-17T04:42:26.434Z",
+      "url": "ftp://ftp.nmia.com/",
+      "host": "ftp.nmia.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 115.348
+    },
+    {
+      "checked_at": "2026-12-17T04:42:26.681Z",
+      "url": "ftp://ftp.novalogic.com/",
+      "host": "ftp.novalogic.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 91.922
+    },
+    {
+      "checked_at": "2026-12-17T04:42:27.042Z",
+      "url": "ftp://ftp.novell.com/",
+      "host": "ftp.novell.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 338.525
+    },
+    {
+      "checked_at": "2026-12-17T04:42:27.188Z",
+      "url": "ftp://ftp.nwpsw.com/",
+      "host": "ftp.nwpsw.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 145.96
+    },
+    {
+      "checked_at": "2026-12-17T04:42:28.253Z",
+      "url": "ftp://ftp.orban.com/",
+      "host": "ftp.orban.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 95.884
+    },
+    {
+      "checked_at": "2026-12-17T04:42:28.588Z",
+      "url": "ftp://ftp.owt.com/",
+      "host": "ftp.owt.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 101.996
+    },
+    {
+      "checked_at": "2026-12-17T04:42:29.308Z",
+      "url": "ftp://ftp.panix.com/",
+      "host": "ftp.panix.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 534.848
+    },
+    {
+      "checked_at": "2026-12-17T04:42:28.982Z",
+      "url": "ftp://ftp.pathcom.com/",
+      "host": "ftp.pathcom.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 144.397
+    },
+    {
+      "checked_at": "2026-12-17T04:42:29.652Z",
+      "url": "ftp://ftp.peda.com/",
+      "host": "ftp.peda.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 343.97
+    },
+    {
+      "checked_at": "2026-12-17T04:42:29.649Z",
+      "url": "ftp://ftp.perforce.com/",
+      "host": "ftp.perforce.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 101.208
+    },
+    {
+      "checked_at": "2026-12-17T04:42:31.556Z",
+      "url": "ftp://ftp.phoenixsoftware.com/",
+      "host": "ftp.phoenixsoftware.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1871.889
+    },
+    {
+      "checked_at": "2026-12-17T04:42:30.354Z",
+      "url": "ftp://ftp.phystech.com/",
+      "host": "ftp.phystech.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 651.219
+    },
+    {
+      "checked_at": "2026-12-17T04:42:29.859Z",
+      "url": "ftp://ftp.pixelan.com/",
+      "host": "ftp.pixelan.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 122.528
+    },
+    {
+      "checked_at": "2026-12-17T04:42:30.240Z",
+      "url": "ftp://ftp.planetranch.com/",
+      "host": "ftp.planetranch.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 448.208
+    },
+    {
+      "checked_at": "2026-12-17T04:42:30.077Z",
+      "url": "ftp://ftp.planix.com/",
+      "host": "ftp.planix.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 281.629
+    },
+    {
+      "checked_at": "2026-12-17T04:42:30.556Z",
+      "url": "ftp://ftp.pointdev.com/",
+      "host": "ftp.pointdev.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 612.936
+    },
+    {
+      "checked_at": "2026-12-17T04:42:30.670Z",
+      "url": "ftp://ftp.progeny.com/",
+      "host": "ftp.progeny.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 253.447
+    },
+    {
+      "checked_at": "2026-12-17T04:42:31.102Z",
+      "url": "ftp://ftp.qosient.com/",
+      "host": "ftp.qosient.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 523.117
+    },
+    {
+      "checked_at": "2026-12-17T04:42:30.820Z",
+      "url": "ftp://ftp.quicksilver.com/",
+      "host": "ftp.quicksilver.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 143.973
+    },
+    {
+      "checked_at": "2026-12-17T04:42:31.257Z",
+      "url": "ftp://ftp.rarlab.com/",
+      "host": "ftp.rarlab.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 436.698
+    },
+    {
+      "checked_at": "2026-12-17T04:42:31.567Z",
+      "url": "ftp://ftp.ravantivirus.com/",
+      "host": "ftp.ravantivirus.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 728.946
+    },
+    {
+      "checked_at": "2026-12-17T04:42:31.053Z",
+      "url": "ftp://ftp.rawbw.com/",
+      "host": "ftp.rawbw.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 162.738
+    },
+    {
+      "checked_at": "2026-12-17T04:42:31.381Z",
+      "url": "ftp://ftp.redlinelabs.com/",
+      "host": "ftp.redlinelabs.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 246.038
+    },
+    {
+      "checked_at": "2026-12-17T04:42:31.900Z",
+      "url": "ftp://ftp.robelle.com/",
+      "host": "ftp.robelle.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 209.756
+    },
+    {
+      "checked_at": "2026-12-17T04:42:31.976Z",
+      "url": "ftp://ftp.rockliffe.com/",
+      "host": "ftp.rockliffe.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 106.292
+    },
+    {
+      "checked_at": "2026-12-17T04:42:32.119Z",
+      "url": "ftp://ftp.rsinc.com/",
+      "host": "ftp.rsinc.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 142.282
+    },
+    {
+      "checked_at": "2026-12-17T04:42:34.780Z",
+      "url": "ftp://ftp.rtr.com/",
+      "host": "ftp.rtr.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 2661.067
+    },
+    {
+      "checked_at": "2026-12-17T04:42:32.761Z",
+      "url": "ftp://ftp.santronics.com/",
+      "host": "ftp.santronics.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 288.037
+    },
+    {
+      "checked_at": "2026-12-17T04:42:33.081Z",
+      "url": "ftp://ftp.sas.com/",
+      "host": "ftp.sas.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 544.161
+    },
+    {
+      "checked_at": "2026-12-17T04:42:33.174Z",
+      "url": "ftp://ftp.scandinet.com/",
+      "host": "ftp.scandinet.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 449.912
+    },
+    {
+      "checked_at": "2026-12-17T04:42:34.712Z",
+      "url": "ftp://ftp.scriptics.com/",
+      "host": "ftp.scriptics.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1611.338
+    },
+    {
+      "checked_at": "2026-12-17T04:42:33.302Z",
+      "url": "ftp://ftp.sdtcorp.com/",
+      "host": "ftp.sdtcorp.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 163.221
+    },
+    {
+      "checked_at": "2026-12-17T04:42:33.376Z",
+      "url": "ftp://ftp.seanet.com/",
+      "host": "ftp.seanet.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 129.181
+    },
+    {
+      "checked_at": "2026-12-17T04:42:33.622Z",
+      "url": "ftp://ftp.semware.com/",
+      "host": "ftp.semware.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 196.773
+    },
+    {
+      "checked_at": "2026-12-17T04:42:33.647Z",
+      "url": "ftp://ftp.shensoft.com/",
+      "host": "ftp.shensoft.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 121.18
+    },
+    {
+      "checked_at": "2026-12-17T04:42:33.947Z",
+      "url": "ftp://ftp.shuttle.com/",
+      "host": "ftp.shuttle.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 303.374
+    },
+    {
+      "checked_at": "2026-12-17T04:42:34.193Z",
+      "url": "ftp://ftp.silverrun.com/",
+      "host": "ftp.silverrun.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 364.651
+    },
+    {
+      "checked_at": "2026-12-17T04:42:34.215Z",
+      "url": "ftp://ftp.skypoint.com/",
+      "host": "ftp.skypoint.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 229.688
+    },
+    {
+      "checked_at": "2026-12-17T04:42:34.900Z",
+      "url": "ftp://ftp.snobol4.com/",
+      "host": "ftp.snobol4.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 330.604
+    },
+    {
+      "checked_at": "2026-12-17T04:42:34.717Z",
+      "url": "ftp://ftp.softbytelabs.com/",
+      "host": "ftp.softbytelabs.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 135.598
+    },
+    {
+      "checked_at": "2026-12-17T04:42:34.866Z",
+      "url": "ftp://ftp.software.ibm.com/",
+      "host": "ftp.software.ibm.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 64.625
+    },
+    {
+      "checked_at": "2026-12-17T04:42:37.189Z",
+      "url": "ftp://ftp.solitairegames.com/",
+      "host": "ftp.solitairegames.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 2323.378
+    },
+    {
+      "checked_at": "2026-12-17T04:42:35.124Z",
+      "url": "ftp://ftp.sophists.com/",
+      "host": "ftp.sophists.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 224.266
+    },
+    {
+      "checked_at": "2026-12-17T04:42:35.457Z",
+      "url": "ftp://ftp.speechpro.com/",
+      "host": "ftp.speechpro.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 506.276
+    },
+    {
+      "checked_at": "2026-12-17T04:42:35.205Z",
+      "url": "ftp://ftp.spiderwebsoftware.com/",
+      "host": "ftp.spiderwebsoftware.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 149.301
+    },
+    {
+      "checked_at": "2026-12-17T04:42:35.276Z",
+      "url": "ftp://ftp.spidweb.com/",
+      "host": "ftp.spidweb.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 152.152
+    },
+    {
+      "checked_at": "2026-12-17T04:42:35.274Z",
+      "url": "ftp://ftp.splode.com/",
+      "host": "ftp.splode.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 119.653
+    },
+    {
+      "checked_at": "2026-12-17T04:42:35.412Z",
+      "url": "ftp://ftp.stagecast.com/",
+      "host": "ftp.stagecast.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 138.157
+    },
+    {
+      "checked_at": "2026-12-17T04:42:35.530Z",
+      "url": "ftp://ftp.stclairsoft.com/",
+      "host": "ftp.stclairsoft.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 187.322
+    },
+    {
+      "checked_at": "2026-12-17T04:42:35.512Z",
+      "url": "ftp://ftp.stevenscreek.com/",
+      "host": "ftp.stevenscreek.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 143.676
+    },
+    {
+      "checked_at": "2026-12-17T04:42:35.607Z",
+      "url": "ftp://ftp.stormaster.com/",
+      "host": "ftp.stormaster.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 201.511
+    },
+    {
+      "checked_at": "2026-12-17T04:42:39.751Z",
+      "url": "ftp://ftp.sudleyplace.com/",
+      "host": "ftp.sudleyplace.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 4335.594
+    },
+    {
+      "checked_at": "2026-12-17T04:42:35.795Z",
+      "url": "ftp://ftp.suse.com/",
+      "host": "ftp.suse.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 216.238
+    },
+    {
+      "checked_at": "2026-12-17T04:42:35.659Z",
+      "url": "ftp://ftp.swcp.com/",
+      "host": "ftp.swcp.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 79.859
+    },
+    {
+      "checked_at": "2026-12-17T04:42:35.975Z",
+      "url": "ftp://ftp.taygeta.com/",
+      "host": "ftp.taygeta.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 132.949
+    },
+    {
+      "checked_at": "2026-12-17T04:42:36.028Z",
+      "url": "ftp://ftp.tdl.com/",
+      "host": "ftp.tdl.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 105.451
+    },
+    {
+      "checked_at": "2026-12-17T04:42:36.576Z",
+      "url": "ftp://ftp.thewrittenword.com/",
+      "host": "ftp.thewrittenword.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 228.593
+    },
+    {
+      "checked_at": "2026-12-17T04:42:36.695Z",
+      "url": "ftp://ftp.tibcom.com/",
+      "host": "ftp.tibcom.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 242.765
+    },
+    {
+      "checked_at": "2026-12-17T04:42:36.990Z",
+      "url": "ftp://ftp.trevorrow.com/",
+      "host": "ftp.trevorrow.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 410.896
+    },
+    {
+      "checked_at": "2026-12-17T04:42:36.850Z",
+      "url": "ftp://ftp.trifox.com/",
+      "host": "ftp.trifox.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 183.088
+    },
+    {
+      "checked_at": "2026-12-17T04:42:36.895Z",
+      "url": "ftp://ftp.troi.com/",
+      "host": "ftp.troi.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 200.512
+    },
+    {
+      "checked_at": "2026-12-17T04:42:36.926Z",
+      "url": "ftp://ftp.tsoft.com/",
+      "host": "ftp.tsoft.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 160.448
+    },
+    {
+      "checked_at": "2026-12-17T04:42:37.531Z",
+      "url": "ftp://ftp.varicad.com/",
+      "host": "ftp.varicad.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 207.237
+    },
+    {
+      "checked_at": "2026-12-17T04:42:37.834Z",
+      "url": "ftp://ftp.vaxxine.com/",
+      "host": "ftp.vaxxine.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 372.271
+    },
+    {
+      "checked_at": "2026-12-17T04:42:39.161Z",
+      "url": "ftp://ftp.vigra.com/",
+      "host": "ftp.vigra.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 636.966
+    },
+    {
+      "checked_at": "2026-12-17T04:42:38.847Z",
+      "url": "ftp://ftp.virata.com/",
+      "host": "ftp.virata.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 170.077
+    },
+    {
+      "checked_at": "2026-12-17T04:42:39.064Z",
+      "url": "ftp://ftp.voyetra.com/",
+      "host": "ftp.voyetra.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 143.775
+    },
+    {
+      "checked_at": "2026-12-17T04:42:39.301Z",
+      "url": "ftp://ftp.warped.com/",
+      "host": "ftp.warped.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 146.931
+    },
+    {
+      "checked_at": "2026-12-17T04:42:39.309Z",
+      "url": "ftp://ftp.waynekrantz.com/",
+      "host": "ftp.waynekrantz.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 151.82
+    },
+    {
+      "checked_at": "2026-12-17T04:42:39.564Z",
+      "url": "ftp://ftp.webgenie.com/",
+      "host": "ftp.webgenie.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 255.503
+    },
+    {
+      "checked_at": "2026-12-17T04:42:39.625Z",
+      "url": "ftp://ftp.webopt.com/",
+      "host": "ftp.webopt.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 260.335
+    },
+    {
+      "checked_at": "2026-12-17T04:42:39.619Z",
+      "url": "ftp://ftp.webtrek.com/",
+      "host": "ftp.webtrek.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 253.684
+    },
+    {
+      "checked_at": "2026-12-17T04:42:39.804Z",
+      "url": "ftp://ftp.weird.com/",
+      "host": "ftp.weird.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 323.85
+    },
+    {
+      "checked_at": "2026-12-17T04:42:39.849Z",
+      "url": "ftp://ftp.whocares.com/",
+      "host": "ftp.whocares.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 224.562
+    },
+    {
+      "checked_at": "2026-12-17T04:42:39.921Z",
+      "url": "ftp://ftp.whtech.com/",
+      "host": "ftp.whtech.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 170.22
+    },
+    {
+      "checked_at": "2026-12-17T04:42:40.053Z",
+      "url": "ftp://ftp.wilcopub.com/",
+      "host": "ftp.wilcopub.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 204.066
+    },
+    {
+      "checked_at": "2026-12-17T04:42:40.496Z",
+      "url": "ftp://ftp.xensei.com/",
+      "host": "ftp.xensei.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 110.804
+    },
+    {
+      "checked_at": "2026-12-17T04:42:40.521Z",
+      "url": "ftp://ftp.xmission.com/",
+      "host": "ftp.xmission.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 71.165
+    },
+    {
+      "checked_at": "2026-12-17T04:42:40.805Z",
+      "url": "ftp://ftp.youngchang.com/",
+      "host": "ftp.youngchang.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 258.936
+    },
+    {
+      "checked_at": "2026-12-17T04:42:40.931Z",
+      "url": "ftp://ftp.yourspeed.com/",
+      "host": "ftp.yourspeed.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 367.685
+    },
+    {
+      "checked_at": "2026-12-17T04:42:40.995Z",
+      "url": "ftp://ftp.zillionsofgames.com/",
+      "host": "ftp.zillionsofgames.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 292.675
+    },
+    {
+      "checked_at": "2026-12-17T04:42:41.115Z",
+      "url": "ftp://ftp13.pair.com/",
+      "host": "ftp13.pair.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 231.144
+    },
+    {
+      "checked_at": "2026-12-17T04:42:41.143Z",
+      "url": "ftp://ftp189.pair.com/",
+      "host": "ftp189.pair.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 235.228
+    },
+    {
+      "checked_at": "2026-12-17T04:42:41.206Z",
+      "url": "ftp://ftp2.bvrp.com/",
+      "host": "ftp2.bvrp.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 264.241
+    },
+    {
+      "checked_at": "2026-12-17T04:42:41.211Z",
+      "url": "ftp://ftp2.microsys.com/",
+      "host": "ftp2.microsys.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 129.838
+    },
+    {
+      "checked_at": "2026-12-17T04:42:41.458Z",
+      "url": "ftp://ironycentral.com/",
+      "host": "ironycentral.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 147.689
+    },
+    {
+      "checked_at": "2026-12-17T04:42:41.480Z",
+      "url": "ftp://kmrconsulting.com/",
+      "host": "kmrconsulting.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 139.789
+    },
+    {
+      "checked_at": "2026-12-17T04:42:41.827Z",
+      "url": "ftp://maxlevel.com/",
+      "host": "maxlevel.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 347.57
+    },
+    {
+      "checked_at": "2026-12-17T04:42:41.704Z",
+      "url": "ftp://milum.com/",
+      "host": "milum.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 208.035
+    },
+    {
+      "checked_at": "2026-12-17T04:42:42.222Z",
+      "url": "ftp://qosient.com/",
+      "host": "qosient.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 273.906
+    },
+    {
+      "checked_at": "2026-12-17T04:42:42.317Z",
+      "url": "ftp://starre.com/",
+      "host": "starre.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 154.698
+    },
+    {
+      "checked_at": "2026-12-17T04:42:42.494Z",
+      "url": "ftp://sustworks.com/",
+      "host": "sustworks.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 271.605
+    },
+    {
+      "checked_at": "2026-12-17T04:42:44.117Z",
+      "url": "ftp://www.emulators.com/",
+      "host": "www.emulators.com",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 96.897
+    },
+    {
+      "checked_at": "2026-12-17T04:42:46.224Z",
+      "url": "ftp://ftp.clnet.cz/",
+      "host": "ftp.clnet.cz",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 511.533
+    },
+    {
+      "checked_at": "2026-12-17T04:42:47.116Z",
+      "url": "ftp://ftp.cstug.cz/",
+      "host": "ftp.cstug.cz",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1306.904
+    },
+    {
+      "checked_at": "2026-12-17T04:42:46.298Z",
+      "url": "ftp://ftp.fsid.cvut.cz/",
+      "host": "ftp.fsid.cvut.cz",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 335.015
+    },
+    {
+      "checked_at": "2026-12-17T04:42:46.901Z",
+      "url": "ftp://ftp.mikroservis.cz/",
+      "host": "ftp.mikroservis.cz",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 506.657
+    },
+    {
+      "checked_at": "2026-12-17T04:42:47.264Z",
+      "url": "ftp://ftp.pf.jcu.cz/",
+      "host": "ftp.pf.jcu.cz",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 788.101
+    },
+    {
+      "checked_at": "2026-12-17T04:42:47.121Z",
+      "url": "ftp://ftp.pslib.cz/",
+      "host": "ftp.pslib.cz",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 605.958
+    },
+    {
+      "checked_at": "2026-12-17T04:42:47.416Z",
+      "url": "ftp://ftp.vabo.cz/",
+      "host": "ftp.vabo.cz",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 514.553
+    },
+    {
+      "checked_at": "2026-12-17T04:42:47.398Z",
+      "url": "ftp://ftp.zcu.cz/",
+      "host": "ftp.zcu.cz",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 326.375
+    },
+    {
+      "checked_at": "2026-12-17T04:42:47.921Z",
+      "url": "ftp://ftp-stud.fht-esslingen.de/",
+      "host": "ftp-stud.fht-esslingen.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 505.264
+    },
+    {
+      "checked_at": "2026-12-17T04:42:48.228Z",
+      "url": "ftp://ftp.abas.de/",
+      "host": "ftp.abas.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 777.849
+    },
+    {
+      "checked_at": "2026-12-17T04:42:48.840Z",
+      "url": "ftp://ftp.bieringer.de/",
+      "host": "ftp.bieringer.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 463.038
+    },
+    {
+      "checked_at": "2026-12-17T04:42:48.854Z",
+      "url": "ftp://ftp.bintec.de/",
+      "host": "ftp.bintec.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 459.199
+    },
+    {
+      "checked_at": "2026-12-17T04:42:49.147Z",
+      "url": "ftp://ftp.bndlg.de/",
+      "host": "ftp.bndlg.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 626.738
+    },
+    {
+      "checked_at": "2026-12-17T04:42:49.257Z",
+      "url": "ftp://ftp.boerde.de/",
+      "host": "ftp.boerde.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 625.701
+    },
+    {
+      "checked_at": "2026-12-17T04:42:49.219Z",
+      "url": "ftp://ftp.brandstetter.de/",
+      "host": "ftp.brandstetter.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 506.973
+    },
+    {
+      "checked_at": "2026-12-17T04:42:49.409Z",
+      "url": "ftp://ftp.cadsoft.de/",
+      "host": "ftp.cadsoft.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 349.811
+    },
+    {
+      "checked_at": "2026-12-17T04:42:49.838Z",
+      "url": "ftp://ftp.ce-markt.de/",
+      "host": "ftp.ce-markt.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 691.204
+    },
+    {
+      "checked_at": "2026-12-17T04:42:50.207Z",
+      "url": "ftp://ftp.consoft.de/",
+      "host": "ftp.consoft.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 673.791
+    },
+    {
+      "checked_at": "2026-12-17T04:42:50.428Z",
+      "url": "ftp://ftp.degnet.de/",
+      "host": "ftp.degnet.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 332.435
+    },
+    {
+      "checked_at": "2026-12-17T04:42:51.144Z",
+      "url": "ftp://ftp.dfki.uni-kl.de/",
+      "host": "ftp.dfki.uni-kl.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 936.881
+    },
+    {
+      "checked_at": "2026-12-17T04:42:52.087Z",
+      "url": "ftp://ftp.fido.de/",
+      "host": "ftp.fido.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 529.786
+    },
+    {
+      "checked_at": "2026-12-17T04:42:52.308Z",
+      "url": "ftp://ftp.fiz-technik.de/",
+      "host": "ftp.fiz-technik.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 698.259
+    },
+    {
+      "checked_at": "2026-12-17T04:42:52.320Z",
+      "url": "ftp://ftp.furry.de/",
+      "host": "ftp.furry.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 469.918
+    },
+    {
+      "checked_at": "2026-12-17T04:42:52.211Z",
+      "url": "ftp://ftp.gaby.de/",
+      "host": "ftp.gaby.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 322.828
+    },
+    {
+      "checked_at": "2026-12-17T04:42:52.577Z",
+      "url": "ftp://ftp.gekko-software.de/",
+      "host": "ftp.gekko-software.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 682.636
+    },
+    {
+      "checked_at": "2026-12-17T04:42:53.571Z",
+      "url": "ftp://ftp.gnet.de/",
+      "host": "ftp.gnet.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1573.394
+    },
+    {
+      "checked_at": "2026-12-17T04:42:52.232Z",
+      "url": "ftp://ftp.gsn.de/",
+      "host": "ftp.gsn.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 191.823
+    },
+    {
+      "checked_at": "2026-12-17T04:42:52.352Z",
+      "url": "ftp://ftp.gsoc.dlr.de/",
+      "host": "ftp.gsoc.dlr.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 311.135
+    },
+    {
+      "checked_at": "2026-12-17T04:42:53.024Z",
+      "url": "ftp://ftp.gwdg.de/",
+      "host": "ftp.gwdg.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 914.504
+    },
+    {
+      "checked_at": "2026-12-17T04:42:53.132Z",
+      "url": "ftp://ftp.heise.de/",
+      "host": "ftp.heise.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 951.379
+    },
+    {
+      "checked_at": "2026-12-17T04:42:53.537Z",
+      "url": "ftp://ftp.hs.uni-hamburg.de/",
+      "host": "ftp.hs.uni-hamburg.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1242.021
+    },
+    {
+      "checked_at": "2026-12-17T04:42:53.136Z",
+      "url": "ftp://ftp.iks-jena.de/",
+      "host": "ftp.iks-jena.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 415.088
+    },
+    {
+      "checked_at": "2026-12-17T04:42:53.706Z",
+      "url": "ftp://ftp.ims.uni-stuttgart.de/",
+      "host": "ftp.ims.uni-stuttgart.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 947.94
+    },
+    {
+      "checked_at": "2026-12-17T04:42:53.243Z",
+      "url": "ftp://ftp.in-berlin.de/",
+      "host": "ftp.in-berlin.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 474.283
+    },
+    {
+      "checked_at": "2026-12-17T04:42:54.248Z",
+      "url": "ftp://ftp.inf.fu-berlin.de/",
+      "host": "ftp.inf.fu-berlin.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1370.339
+    },
+    {
+      "checked_at": "2026-12-17T04:42:53.268Z",
+      "url": "ftp://ftp.inf.tu-dresden.de/",
+      "host": "ftp.inf.tu-dresden.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 340.83
+    },
+    {
+      "checked_at": "2026-12-17T04:42:53.791Z",
+      "url": "ftp://ftp.informatik.uni-oldenburg.de/",
+      "host": "ftp.informatik.uni-oldenburg.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 653.96
+    },
+    {
+      "checked_at": "2026-12-17T04:42:53.733Z",
+      "url": "ftp://ftp.isdn4linux.de/",
+      "host": "ftp.isdn4linux.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 200.326
+    },
+    {
+      "checked_at": "2026-12-17T04:42:54.331Z",
+      "url": "ftp://ftp.ix.de/",
+      "host": "ftp.ix.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 647.643
+    },
+    {
+      "checked_at": "2026-12-17T04:42:54.638Z",
+      "url": "ftp://ftp.kodiak.de/",
+      "host": "ftp.kodiak.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 857.47
+    },
+    {
+      "checked_at": "2026-12-17T04:42:54.474Z",
+      "url": "ftp://ftp.lancom.de/",
+      "host": "ftp.lancom.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 671.628
+    },
+    {
+      "checked_at": "2026-12-17T04:42:55.101Z",
+      "url": "ftp://ftp.links2linux.de/",
+      "host": "ftp.links2linux.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1204.793
+    },
+    {
+      "checked_at": "2026-12-17T04:42:54.652Z",
+      "url": "ftp://ftp.lrz-muenchen.de/",
+      "host": "ftp.lrz-muenchen.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 668.664
+    },
+    {
+      "checked_at": "2026-12-17T04:42:55.100Z",
+      "url": "ftp://ftp.math.fu-berlin.de/",
+      "host": "ftp.math.fu-berlin.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1057.573
+    },
+    {
+      "checked_at": "2026-12-17T04:42:54.661Z",
+      "url": "ftp://ftp.math.tu-berlin.de/",
+      "host": "ftp.math.tu-berlin.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 587.682
+    },
+    {
+      "checked_at": "2026-12-17T04:42:55.355Z",
+      "url": "ftp://ftp.mathematik.uni-muenchen.de/",
+      "host": "ftp.mathematik.uni-muenchen.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1068.186
+    },
+    {
+      "checked_at": "2026-12-17T04:42:55.314Z",
+      "url": "ftp://ftp.mayn.de/",
+      "host": "ftp.mayn.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 995.926
+    },
+    {
+      "checked_at": "2026-12-17T04:42:55.016Z",
+      "url": "ftp://ftp.newyorker.de/",
+      "host": "ftp.newyorker.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 377.985
+    },
+    {
+      "checked_at": "2026-12-17T04:42:55.016Z",
+      "url": "ftp://ftp.nordwerk.de/",
+      "host": "ftp.nordwerk.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 367.175
+    },
+    {
+      "checked_at": "2026-12-17T04:42:55.090Z",
+      "url": "ftp://ftp.oo-software.de/",
+      "host": "ftp.oo-software.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 321.479
+    },
+    {
+      "checked_at": "2026-12-17T04:42:55.869Z",
+      "url": "ftp://ftp.oreilly.de/",
+      "host": "ftp.oreilly.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1054.773
+    },
+    {
+      "checked_at": "2026-12-17T04:42:55.551Z",
+      "url": "ftp://ftp.prs.de/",
+      "host": "ftp.prs.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 534.637
+    },
+    {
+      "checked_at": "2026-12-17T04:42:56.466Z",
+      "url": "ftp://ftp.rrzn.uni-hannover.de/",
+      "host": "ftp.rrzn.uni-hannover.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1327.517
+    },
+    {
+      "checked_at": "2026-12-17T04:42:55.746Z",
+      "url": "ftp://ftp.rz.tu-bs.de/",
+      "host": "ftp.rz.tu-bs.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 451.913
+    },
+    {
+      "checked_at": "2026-12-17T04:42:56.071Z",
+      "url": "ftp://ftp.rz.uni-frankfurt.de/",
+      "host": "ftp.rz.uni-frankfurt.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 772.182
+    },
+    {
+      "checked_at": "2026-12-17T04:42:56.195Z",
+      "url": "ftp://ftp.rz.uni-wuerzburg.de/",
+      "host": "ftp.rz.uni-wuerzburg.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 747.313
+    },
+    {
+      "checked_at": "2026-12-17T04:42:56.276Z",
+      "url": "ftp://ftp.stw-bonn.de/",
+      "host": "ftp.stw-bonn.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 447.239
+    },
+    {
+      "checked_at": "2026-12-17T04:42:56.251Z",
+      "url": "ftp://ftp.suse.de/",
+      "host": "ftp.suse.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 387.811
+    },
+    {
+      "checked_at": "2026-12-17T04:42:56.147Z",
+      "url": "ftp://ftp.take2.de/",
+      "host": "ftp.take2.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 232.013
+    },
+    {
+      "checked_at": "2026-12-17T04:42:56.175Z",
+      "url": "ftp://ftp.telnet98.de/",
+      "host": "ftp.telnet98.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 238.446
+    },
+    {
+      "checked_at": "2026-12-17T04:42:56.312Z",
+      "url": "ftp://ftp.tic.de/",
+      "host": "ftp.tic.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 240.465
+    },
+    {
+      "checked_at": "2026-12-17T04:42:56.737Z",
+      "url": "ftp://ftp.tu-chemnitz.de/",
+      "host": "ftp.tu-chemnitz.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 461.045
+    },
+    {
+      "checked_at": "2026-12-17T04:42:56.673Z",
+      "url": "ftp://ftp.tu-ilmenau.de/",
+      "host": "ftp.tu-ilmenau.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 315.071
+    },
+    {
+      "checked_at": "2026-12-17T04:42:56.865Z",
+      "url": "ftp://ftp.uni-bayreuth.de/",
+      "host": "ftp.uni-bayreuth.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 343.196
+    },
+    {
+      "checked_at": "2026-12-17T04:42:57.309Z",
+      "url": "ftp://ftp.uni-freiburg.de/",
+      "host": "ftp.uni-freiburg.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 635.964
+    },
+    {
+      "checked_at": "2026-12-17T04:42:57.079Z",
+      "url": "ftp://ftp.uni-hannover.de/",
+      "host": "ftp.uni-hannover.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 307.187
+    },
+    {
+      "checked_at": "2026-12-17T04:42:57.311Z",
+      "url": "ftp://ftp.uni-kl.de/",
+      "host": "ftp.uni-kl.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 368.759
+    },
+    {
+      "checked_at": "2026-12-17T04:42:57.327Z",
+      "url": "ftp://ftp.uni-mainz.de/",
+      "host": "ftp.uni-mainz.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 204.273
+    },
+    {
+      "checked_at": "2026-12-17T04:42:57.742Z",
+      "url": "ftp://ftp.uni-oldenburg.de/",
+      "host": "ftp.uni-oldenburg.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 501.116
+    },
+    {
+      "checked_at": "2026-12-17T04:42:57.901Z",
+      "url": "ftp://ftp.uni-potsdam.de/",
+      "host": "ftp.uni-potsdam.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 593.191
+    },
+    {
+      "checked_at": "2026-12-17T04:42:58.047Z",
+      "url": "ftp://ftp.uni-rostock.de/",
+      "host": "ftp.uni-rostock.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 739.395
+    },
+    {
+      "checked_at": "2026-12-17T04:42:58.601Z",
+      "url": "ftp://ftp.unibuch.de/",
+      "host": "ftp.unibuch.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1211.852
+    },
+    {
+      "checked_at": "2026-12-17T04:42:58.072Z",
+      "url": "ftp://ftp.unitopia.de/",
+      "host": "ftp.unitopia.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 620.673
+    },
+    {
+      "checked_at": "2026-12-17T04:42:58.177Z",
+      "url": "ftp://ftp.wbk.de/",
+      "host": "ftp.wbk.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 496.589
+    },
+    {
+      "checked_at": "2026-12-17T04:42:59.207Z",
+      "url": "ftp://vim.ftp.fu-berlin.de/",
+      "host": "vim.ftp.fu-berlin.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 605.556
+    },
+    {
+      "checked_at": "2026-12-17T04:42:59.247Z",
+      "url": "ftp://www.radtke.de/",
+      "host": "www.radtke.de",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 509.597
+    },
+    {
+      "checked_at": "2026-12-17T04:42:59.833Z",
+      "url": "ftp://ftp.ecomstation.dk/",
+      "host": "ftp.ecomstation.dk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 599.028
+    },
+    {
+      "checked_at": "2026-12-17T04:43:00.701Z",
+      "url": "ftp://ftp.sslug.dk/",
+      "host": "ftp.sslug.dk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 776.482
+    },
+    {
+      "checked_at": "2026-12-17T04:43:00.329Z",
+      "url": "ftp://aeneas.mit.edu/",
+      "host": "aeneas.mit.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 150.76
+    },
+    {
+      "checked_at": "2026-12-17T04:43:00.530Z",
+      "url": "ftp://athena-dist.mit.edu/",
+      "host": "athena-dist.mit.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 146.475
+    },
+    {
+      "checked_at": "2026-12-17T04:43:00.610Z",
+      "url": "ftp://ccrma-ftp.stanford.edu/",
+      "host": "ccrma-ftp.stanford.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 79.7
+    },
+    {
+      "checked_at": "2026-12-17T04:43:02.265Z",
+      "url": "ftp://ftp.ai.mit.edu/",
+      "host": "ftp.ai.mit.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 317.168
+    },
+    {
+      "checked_at": "2026-12-17T04:43:02.902Z",
+      "url": "ftp://ftp.astro.umd.edu/",
+      "host": "ftp.astro.umd.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 823.063
+    },
+    {
+      "checked_at": "2026-12-17T04:43:03.423Z",
+      "url": "ftp://ftp.cfar.umd.edu/",
+      "host": "ftp.cfar.umd.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 564.229
+    },
+    {
+      "checked_at": "2026-12-17T04:43:03.413Z",
+      "url": "ftp://ftp.club.cc.cmu.edu/",
+      "host": "ftp.club.cc.cmu.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 217.308
+    },
+    {
+      "checked_at": "2026-12-17T04:43:03.663Z",
+      "url": "ftp://ftp.coda.cs.cmu.edu/",
+      "host": "ftp.coda.cs.cmu.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 351.767
+    },
+    {
+      "checked_at": "2026-12-17T04:43:03.535Z",
+      "url": "ftp://ftp.columbia.edu/",
+      "host": "ftp.columbia.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 198.49
+    },
+    {
+      "checked_at": "2026-12-17T04:43:04.766Z",
+      "url": "ftp://ftp.cs.orst.edu/",
+      "host": "ftp.cs.orst.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 615.029
+    },
+    {
+      "checked_at": "2026-12-17T04:43:04.527Z",
+      "url": "ftp://ftp.cs.purdue.edu/",
+      "host": "ftp.cs.purdue.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 247.528
+    },
+    {
+      "checked_at": "2026-12-17T04:43:04.849Z",
+      "url": "ftp://ftp.cs.toronto.edu/",
+      "host": "ftp.cs.toronto.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 243.348
+    },
+    {
+      "checked_at": "2026-12-17T04:43:04.829Z",
+      "url": "ftp://ftp.cs.ucla.edu/",
+      "host": "ftp.cs.ucla.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 164.98
+    },
+    {
+      "checked_at": "2026-12-17T04:43:05.186Z",
+      "url": "ftp://ftp.cs.umd.edu/",
+      "host": "ftp.cs.umd.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 427.054
+    },
+    {
+      "checked_at": "2026-12-17T04:43:05.219Z",
+      "url": "ftp://ftp.cs.utexas.edu/",
+      "host": "ftp.cs.utexas.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 390.182
+    },
+    {
+      "checked_at": "2026-12-17T04:43:05.143Z",
+      "url": "ftp://ftp.cs.wisc.edu/",
+      "host": "ftp.cs.wisc.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 231.093
+    },
+    {
+      "checked_at": "2026-12-17T04:43:05.294Z",
+      "url": "ftp://ftp.cs.wpi.edu/",
+      "host": "ftp.cs.wpi.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 372.641
+    },
+    {
+      "checked_at": "2026-12-17T04:43:05.438Z",
+      "url": "ftp://ftp.csri.toronto.edu/",
+      "host": "ftp.csri.toronto.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 305.542
+    },
+    {
+      "checked_at": "2026-12-17T04:43:05.445Z",
+      "url": "ftp://ftp.cv.nrao.edu/",
+      "host": "ftp.cv.nrao.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 265.924
+    },
+    {
+      "checked_at": "2026-12-17T04:43:05.366Z",
+      "url": "ftp://ftp.cwru.edu/",
+      "host": "ftp.cwru.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 177.845
+    },
+    {
+      "checked_at": "2026-12-17T04:43:05.646Z",
+      "url": "ftp://ftp.ecn.purdue.edu/",
+      "host": "ftp.ecn.purdue.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 243.891
+    },
+    {
+      "checked_at": "2026-12-17T04:43:05.866Z",
+      "url": "ftp://ftp.gps.caltech.edu/",
+      "host": "ftp.gps.caltech.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 87.744
+    },
+    {
+      "checked_at": "2026-12-17T04:43:06.474Z",
+      "url": "ftp://ftp.lcs.mit.edu/",
+      "host": "ftp.lcs.mit.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 323.634
+    },
+    {
+      "checked_at": "2026-12-17T04:43:06.380Z",
+      "url": "ftp://ftp.lowell.edu/",
+      "host": "ftp.lowell.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 110.853
+    },
+    {
+      "checked_at": "2026-12-17T04:43:06.672Z",
+      "url": "ftp://ftp.math.utah.edu/",
+      "host": "ftp.math.utah.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 67.907
+    },
+    {
+      "checked_at": "2026-12-17T04:43:07.521Z",
+      "url": "ftp://ftp.net.usf.edu/",
+      "host": "ftp.net.usf.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 246.327
+    },
+    {
+      "checked_at": "2026-12-17T04:43:08.456Z",
+      "url": "ftp://ftp.nodak.edu/",
+      "host": "ftp.nodak.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 935.312
+    },
+    {
+      "checked_at": "2026-12-17T04:43:07.695Z",
+      "url": "ftp://ftp.oce.orst.edu/",
+      "host": "ftp.oce.orst.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 97.83
+    },
+    {
+      "checked_at": "2026-12-17T04:43:08.759Z",
+      "url": "ftp://ftp.sys.toronto.edu/",
+      "host": "ftp.sys.toronto.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 425.009
+    },
+    {
+      "checked_at": "2026-12-17T04:43:08.767Z",
+      "url": "ftp://ftp.tamu.edu/",
+      "host": "ftp.tamu.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 417.781
+    },
+    {
+      "checked_at": "2026-12-17T04:43:09.352Z",
+      "url": "ftp://ftp.umiacs.umd.edu/",
+      "host": "ftp.umiacs.umd.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 509.425
+    },
+    {
+      "checked_at": "2026-12-17T04:43:09.414Z",
+      "url": "ftp://ftp.wayne.edu/",
+      "host": "ftp.wayne.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 62.35
+    },
+    {
+      "checked_at": "2026-12-17T04:43:09.807Z",
+      "url": "ftp://ftp.white.toronto.edu/",
+      "host": "ftp.white.toronto.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 384.686
+    },
+    {
+      "checked_at": "2026-12-17T04:43:10.400Z",
+      "url": "ftp://mirror.pa.msu.edu/",
+      "host": "mirror.pa.msu.edu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 172.366
+    },
+    {
+      "checked_at": "2026-12-17T04:43:12.165Z",
+      "url": "ftp://ftp.aai.ee/",
+      "host": "ftp.aai.ee",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1026.477
+    },
+    {
+      "checked_at": "2026-12-17T04:43:12.389Z",
+      "url": "ftp://ftp.argrov.ee/",
+      "host": "ftp.argrov.ee",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1015.01
+    },
+    {
+      "checked_at": "2026-12-17T04:43:11.669Z",
+      "url": "ftp://ftp.aspiron.ee/",
+      "host": "ftp.aspiron.ee",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 167.189
+    },
+    {
+      "checked_at": "2026-12-17T04:43:12.962Z",
+      "url": "ftp://ftp.autobaas.ee/",
+      "host": "ftp.autobaas.ee",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1408.569
+    },
+    {
+      "checked_at": "2026-12-17T04:43:12.800Z",
+      "url": "ftp://ftp.esgaap.ee/",
+      "host": "ftp.esgaap.ee",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 781.958
+    },
+    {
+      "checked_at": "2026-12-17T04:43:12.824Z",
+      "url": "ftp://ftp.eve.ee/",
+      "host": "ftp.eve.ee",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 669.15
+    },
+    {
+      "checked_at": "2026-12-17T04:43:12.998Z",
+      "url": "ftp://ftp.feliks.ee/",
+      "host": "ftp.feliks.ee",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 833.183
+    },
+    {
+      "checked_at": "2026-12-17T04:43:13.163Z",
+      "url": "ftp://ftp.koolibri.ee/",
+      "host": "ftp.koolibri.ee",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 344.469
+    },
+    {
+      "checked_at": "2026-12-17T04:43:14.836Z",
+      "url": "ftp://ftp.movement.ee/",
+      "host": "ftp.movement.ee",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1672.523
+    },
+    {
+      "checked_at": "2026-12-17T04:43:13.927Z",
+      "url": "ftp://ftp.mt.ee/",
+      "host": "ftp.mt.ee",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 739.001
+    },
+    {
+      "checked_at": "2026-12-17T04:43:14.666Z",
+      "url": "ftp://ftp.oststeel.ee/",
+      "host": "ftp.oststeel.ee",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1447.345
+    },
+    {
+      "checked_at": "2026-12-17T04:43:14.504Z",
+      "url": "ftp://ftp.upgrade.ee/",
+      "host": "ftp.upgrade.ee",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 373.547
+    },
+    {
+      "checked_at": "2026-12-17T04:43:15.050Z",
+      "url": "ftp://ftp.villardi.ee/",
+      "host": "ftp.villardi.ee",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 775.566
+    },
+    {
+      "checked_at": "2026-12-17T04:43:15.031Z",
+      "url": "ftp://matti.ee/",
+      "host": "matti.ee",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 685.843
+    },
+    {
+      "checked_at": "2026-12-17T04:43:15.738Z",
+      "url": "ftp://ftp.cesca.es/",
+      "host": "ftp.cesca.es",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1266.725
+    },
+    {
+      "checked_at": "2026-12-17T04:43:14.745Z",
+      "url": "ftp://ftp.cica.es/",
+      "host": "ftp.cica.es",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 205.837
+    },
+    {
+      "checked_at": "2026-12-17T04:43:15.045Z",
+      "url": "ftp://ftp.rediris.es/",
+      "host": "ftp.rediris.es",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 208.625
+    },
+    {
+      "checked_at": "2026-12-17T04:43:15.267Z",
+      "url": "ftp://ftp.uvigo.es/",
+      "host": "ftp.uvigo.es",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 207.576
+    },
+    {
+      "checked_at": "2026-12-17T04:43:15.464Z",
+      "url": "ftp://ftp.funet.fi/",
+      "host": "ftp.funet.fi",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 197.862
+    },
+    {
+      "checked_at": "2026-12-17T04:43:15.978Z",
+      "url": "ftp://ftp.qnet.fi/",
+      "host": "ftp.qnet.fi",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 377.378
+    },
+    {
+      "checked_at": "2026-12-17T04:43:15.939Z",
+      "url": "ftp://nic.funet.fi/",
+      "host": "nic.funet.fi",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 200.727
+    },
+    {
+      "checked_at": "2026-12-17T04:43:16.301Z",
+      "url": "ftp://ftp.acri.fr/",
+      "host": "ftp.acri.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 362.16
+    },
+    {
+      "checked_at": "2026-12-17T04:43:16.386Z",
+      "url": "ftp://ftp.aero.jussieu.fr/",
+      "host": "ftp.aero.jussieu.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 420.341
+    },
+    {
+      "checked_at": "2026-12-17T04:43:16.832Z",
+      "url": "ftp://ftp.cea.fr/",
+      "host": "ftp.cea.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 749.486
+    },
+    {
+      "checked_at": "2026-12-17T04:43:16.662Z",
+      "url": "ftp://ftp.crihan.fr/",
+      "host": "ftp.crihan.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 359.518
+    },
+    {
+      "checked_at": "2026-12-17T04:43:17.426Z",
+      "url": "ftp://ftp.ec-lyon.fr/",
+      "host": "ftp.ec-lyon.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 971.818
+    },
+    {
+      "checked_at": "2026-12-17T04:43:17.096Z",
+      "url": "ftp://ftp.espci.fr/",
+      "host": "ftp.espci.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 362.027
+    },
+    {
+      "checked_at": "2026-12-17T04:43:20.595Z",
+      "url": "ftp://ftp.ias.fr/",
+      "host": "ftp.ias.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 3603.698
+    },
+    {
+      "checked_at": "2026-12-17T04:43:18.301Z",
+      "url": "ftp://ftp.ias.u-psud.fr/",
+      "host": "ftp.ias.u-psud.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1267.521
+    },
+    {
+      "checked_at": "2026-12-17T04:43:18.154Z",
+      "url": "ftp://ftp.id-net.fr/",
+      "host": "ftp.id-net.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1053.212
+    },
+    {
+      "checked_at": "2026-12-17T04:43:17.698Z",
+      "url": "ftp://ftp.in2p3.fr/",
+      "host": "ftp.in2p3.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 434.964
+    },
+    {
+      "checked_at": "2026-12-17T04:43:18.671Z",
+      "url": "ftp://ftp.inetech.fr/",
+      "host": "ftp.inetech.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1339.39
+    },
+    {
+      "checked_at": "2026-12-17T04:43:17.891Z",
+      "url": "ftp://ftp.inrets.fr/",
+      "host": "ftp.inrets.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 465.081
+    },
+    {
+      "checked_at": "2026-12-17T04:43:18.435Z",
+      "url": "ftp://ftp.inrialpes.fr/",
+      "host": "ftp.inrialpes.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 749.801
+    },
+    {
+      "checked_at": "2026-12-17T04:43:18.254Z",
+      "url": "ftp://ftp.irisa.fr/",
+      "host": "ftp.irisa.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 363.062
+    },
+    {
+      "checked_at": "2026-12-17T04:43:18.492Z",
+      "url": "ftp://ftp.irit.fr/",
+      "host": "ftp.irit.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 391.47
+    },
+    {
+      "checked_at": "2026-12-17T04:43:18.780Z",
+      "url": "ftp://ftp.jussieu.fr/",
+      "host": "ftp.jussieu.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 601.929
+    },
+    {
+      "checked_at": "2026-12-17T04:43:19.192Z",
+      "url": "ftp://ftp.lignerouge.fr/",
+      "host": "ftp.lignerouge.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 801.711
+    },
+    {
+      "checked_at": "2026-12-17T04:43:18.752Z",
+      "url": "ftp://ftp.lip6.fr/",
+      "host": "ftp.lip6.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 362.035
+    },
+    {
+      "checked_at": "2026-12-17T04:43:18.752Z",
+      "url": "ftp://ftp.lmd.jussieu.fr/",
+      "host": "ftp.lmd.jussieu.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 301.634
+    },
+    {
+      "checked_at": "2026-12-17T04:43:19.201Z",
+      "url": "ftp://ftp.obs-azur.fr/",
+      "host": "ftp.obs-azur.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 448.535
+    },
+    {
+      "checked_at": "2026-12-17T04:43:19.325Z",
+      "url": "ftp://ftp.obs-nice.fr/",
+      "host": "ftp.obs-nice.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 490.458
+    },
+    {
+      "checked_at": "2026-12-17T04:43:19.296Z",
+      "url": "ftp://ftp.pcsoft.fr/",
+      "host": "ftp.pcsoft.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 377.613
+    },
+    {
+      "checked_at": "2026-12-17T04:43:19.415Z",
+      "url": "ftp://ftp.planetb.fr/",
+      "host": "ftp.planetb.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 408.472
+    },
+    {
+      "checked_at": "2026-12-17T04:43:20.034Z",
+      "url": "ftp://ftp.sdv.fr/",
+      "host": "ftp.sdv.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 777.191
+    },
+    {
+      "checked_at": "2026-12-17T04:43:19.741Z",
+      "url": "ftp://ftp.shom.fr/",
+      "host": "ftp.shom.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 444.713
+    },
+    {
+      "checked_at": "2026-12-17T04:43:20.641Z",
+      "url": "ftp://ftp.univ-tlse1.fr/",
+      "host": "ftp.univ-tlse1.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 718.523
+    },
+    {
+      "checked_at": "2026-12-17T04:43:30.537Z",
+      "url": "ftp://megrez.math.u-bordeaux.fr/",
+      "host": "megrez.math.u-bordeaux.fr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 10526.027
+    },
+    {
+      "checked_at": "2026-12-17T04:43:20.248Z",
+      "url": "ftp://ftp.cdc.gov/",
+      "host": "ftp.cdc.gov",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 122.468
+    },
+    {
+      "checked_at": "2026-12-17T04:43:20.249Z",
+      "url": "ftp://ftp.ee.lbl.gov/",
+      "host": "ftp.ee.lbl.gov",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 107.592
+    },
+    {
+      "checked_at": "2026-12-17T04:43:20.266Z",
+      "url": "ftp://ftp.fcc.gov/",
+      "host": "ftp.fcc.gov",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 112.522
+    },
+    {
+      "checked_at": "2026-12-17T04:43:20.427Z",
+      "url": "ftp://ftp.ncdc.noaa.gov/",
+      "host": "ftp.ncdc.noaa.gov",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 160.982
+    },
+    {
+      "checked_at": "2026-12-17T04:43:20.450Z",
+      "url": "ftp://ftp.ngdc.noaa.gov/",
+      "host": "ftp.ngdc.noaa.gov",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 164.477
+    },
+    {
+      "checked_at": "2026-12-17T04:43:20.498Z",
+      "url": "ftp://ftp.nhc.noaa.gov/",
+      "host": "ftp.nhc.noaa.gov",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 211.634
+    },
+    {
+      "checked_at": "2026-12-17T04:43:20.584Z",
+      "url": "ftp://ftp.nlm.nih.gov/",
+      "host": "ftp.nlm.nih.gov",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 275.331
+    },
+    {
+      "checked_at": "2026-12-17T04:43:20.543Z",
+      "url": "ftp://ftp.nodc.noaa.gov/",
+      "host": "ftp.nodc.noaa.gov",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 174.779
+    },
+    {
+      "checked_at": "2026-12-17T04:43:20.520Z",
+      "url": "ftp://ftp.ornl.gov/",
+      "host": "ftp.ornl.gov",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 128.362
+    },
+    {
+      "checked_at": "2026-12-17T04:43:20.470Z",
+      "url": "ftp://ftp.pmel.noaa.gov/",
+      "host": "ftp.pmel.noaa.gov",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 59.707
+    },
+    {
+      "checked_at": "2026-12-17T04:43:20.564Z",
+      "url": "ftp://ftp.pnl.gov/",
+      "host": "ftp.pnl.gov",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 137.211
+    },
+    {
+      "checked_at": "2026-12-17T04:43:20.809Z",
+      "url": "ftp://nlmpubs.nlm.nih.gov/",
+      "host": "nlmpubs.nlm.nih.gov",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 291.176
+    },
+    {
+      "checked_at": "2026-12-17T04:43:21.129Z",
+      "url": "ftp://ftp.forthnet.gr/",
+      "host": "ftp.forthnet.gr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 553.394
+    },
+    {
+      "checked_at": "2026-12-17T04:43:21.664Z",
+      "url": "ftp://ftp.hellug.gr/",
+      "host": "ftp.hellug.gr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1088.061
+    },
+    {
+      "checked_at": "2026-12-17T04:43:21.130Z",
+      "url": "ftp://ftp.internet.gr/",
+      "host": "ftp.internet.gr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 543.248
+    },
+    {
+      "checked_at": "2026-12-17T04:43:21.113Z",
+      "url": "ftp://ftp.linux.gr/",
+      "host": "ftp.linux.gr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 517.927
+    },
+    {
+      "checked_at": "2026-12-17T04:43:21.513Z",
+      "url": "ftp://ftp.otenet.gr/",
+      "host": "ftp.otenet.gr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 898.516
+    },
+    {
+      "checked_at": "2026-12-17T04:43:21.320Z",
+      "url": "ftp://ftp.carnet.hr/",
+      "host": "ftp.carnet.hr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 492.825
+    },
+    {
+      "checked_at": "2026-12-17T04:43:21.530Z",
+      "url": "ftp://ftp.linux.hr/",
+      "host": "ftp.linux.hr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 672.309
+    },
+    {
+      "checked_at": "2026-12-17T04:43:21.934Z",
+      "url": "ftp://ftp.bme.hu/",
+      "host": "ftp.bme.hu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 804.278
+    },
+    {
+      "checked_at": "2026-12-17T04:43:21.898Z",
+      "url": "ftp://ftp.externet.hu/",
+      "host": "ftp.externet.hu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 501.565
+    },
+    {
+      "checked_at": "2026-12-17T04:43:22.499Z",
+      "url": "ftp://ftp.iit.bme.hu/",
+      "host": "ftp.iit.bme.hu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 999.202
+    },
+    {
+      "checked_at": "2026-12-17T04:43:21.992Z",
+      "url": "ftp://ftp.linuxforum.hu/",
+      "host": "ftp.linuxforum.hu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 328.042
+    },
+    {
+      "checked_at": "2026-12-17T04:43:23.190Z",
+      "url": "ftp://ftp.mplayerhq.hu/",
+      "host": "ftp.mplayerhq.hu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1478.481
+    },
+    {
+      "checked_at": "2026-12-17T04:43:22.198Z",
+      "url": "ftp://ftp.osb.hu/",
+      "host": "ftp.osb.hu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 484.953
+    },
+    {
+      "checked_at": "2026-12-17T04:43:23.567Z",
+      "url": "ftp://ftp.mbl.is/",
+      "host": "ftp.mbl.is",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 376.367
+    },
+    {
+      "checked_at": "2026-12-17T04:43:23.946Z",
+      "url": "ftp://ftp.mmedia.is/",
+      "host": "ftp.mmedia.is",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 674.826
+    },
+    {
+      "checked_at": "2026-12-17T04:43:24.822Z",
+      "url": "ftp://ftp.brain.it/",
+      "host": "ftp.brain.it",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 652.684
+    },
+    {
+      "checked_at": "2026-12-17T04:43:25.282Z",
+      "url": "ftp://ftp.coritel.it/",
+      "host": "ftp.coritel.it",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 948.378
+    },
+    {
+      "checked_at": "2026-12-17T04:43:25.503Z",
+      "url": "ftp://ftp.flashnet.it/",
+      "host": "ftp.flashnet.it",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 500.374
+    },
+    {
+      "checked_at": "2026-12-17T04:43:26.533Z",
+      "url": "ftp://ftp.polito.it/",
+      "host": "ftp.polito.it",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1010.658
+    },
+    {
+      "checked_at": "2026-12-17T04:43:26.392Z",
+      "url": "ftp://ftp.rgn.it/",
+      "host": "ftp.rgn.it",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 789.617
+    },
+    {
+      "checked_at": "2026-12-17T04:43:26.119Z",
+      "url": "ftp://ftp.sad.it/",
+      "host": "ftp.sad.it",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 515.859
+    },
+    {
+      "checked_at": "2026-12-17T04:43:28.757Z",
+      "url": "ftp://ftp.unife.it/",
+      "host": "ftp.unife.it",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 2689.778
+    },
+    {
+      "checked_at": "2026-12-17T04:43:26.579Z",
+      "url": "ftp://ftp.windnet.it/",
+      "host": "ftp.windnet.it",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 487.091
+    },
+    {
+      "checked_at": "2026-12-17T04:43:26.622Z",
+      "url": "ftp://ftp2.itb.it/",
+      "host": "ftp2.itb.it",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 503.353
+    },
+    {
+      "checked_at": "2026-12-17T04:43:26.943Z",
+      "url": "ftp://ftp.ai.kyutech.ac.jp/",
+      "host": "ftp.ai.kyutech.ac.jp",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 436.819
+    },
+    {
+      "checked_at": "2026-12-17T04:43:27.513Z",
+      "url": "ftp://ftp.iij.ad.jp/",
+      "host": "ftp.iij.ad.jp",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 118.692
+    },
+    {
+      "checked_at": "2026-12-17T04:43:27.756Z",
+      "url": "ftp://ftp.jepro.co.jp/",
+      "host": "ftp.jepro.co.jp",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 315.976
+    },
+    {
+      "checked_at": "2026-12-17T04:43:28.392Z",
+      "url": "ftp://ftp.math.s.chiba-u.ac.jp/",
+      "host": "ftp.math.s.chiba-u.ac.jp",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 799.782
+    },
+    {
+      "checked_at": "2026-12-17T04:43:28.231Z",
+      "url": "ftp://ftp.nic.ad.jp/",
+      "host": "ftp.nic.ad.jp",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 432.137
+    },
+    {
+      "checked_at": "2026-12-17T04:43:28.498Z",
+      "url": "ftp://ftp.north.ad.jp/",
+      "host": "ftp.north.ad.jp",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 641.093
+    },
+    {
+      "checked_at": "2026-12-17T04:43:28.532Z",
+      "url": "ftp://ftp.se.hiroshima-u.ac.jp/",
+      "host": "ftp.se.hiroshima-u.ac.jp",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 442.716
+    },
+    {
+      "checked_at": "2026-12-17T04:43:28.591Z",
+      "url": "ftp://ftp.sra.co.jp/",
+      "host": "ftp.sra.co.jp",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 392.751
+    },
+    {
+      "checked_at": "2026-12-17T04:43:28.842Z",
+      "url": "ftp://ftp.teac.co.jp/",
+      "host": "ftp.teac.co.jp",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 566.394
+    },
+    {
+      "checked_at": "2026-12-17T04:43:29.030Z",
+      "url": "ftp://ftp.tomo.gr.jp/",
+      "host": "ftp.tomo.gr.jp",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 532.331
+    },
+    {
+      "checked_at": "2026-12-17T04:43:28.842Z",
+      "url": "ftp://ftp.vacs.co.jp/",
+      "host": "ftp.vacs.co.jp",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 309.696
+    },
+    {
+      "checked_at": "2026-12-17T04:43:29.205Z",
+      "url": "ftp://sh.wide.ad.jp/",
+      "host": "sh.wide.ad.jp",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 448.216
+    },
+    {
+      "checked_at": "2026-12-17T04:43:31.503Z",
+      "url": "ftp://ftp.lanet.lv/",
+      "host": "ftp.lanet.lv",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1381.115
+    },
+    {
+      "checked_at": "2026-12-17T04:43:31.582Z",
+      "url": "ftp://ftp.vernet.lv/",
+      "host": "ftp.vernet.lv",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1303.061
+    },
+    {
+      "checked_at": "2026-12-17T04:43:31.236Z",
+      "url": "ftp://alpha.greenie.net/",
+      "host": "alpha.greenie.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 640.154
+    },
+    {
+      "checked_at": "2026-12-17T04:43:30.892Z",
+      "url": "ftp://candc1.golden.net/",
+      "host": "candc1.golden.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 284.703
+    },
+    {
+      "checked_at": "2026-12-17T04:43:30.917Z",
+      "url": "ftp://ftp.ablecom.net/",
+      "host": "ftp.ablecom.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 128.962
+    },
+    {
+      "checked_at": "2026-12-17T04:43:31.467Z",
+      "url": "ftp://ftp.acronet.net/",
+      "host": "ftp.acronet.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 632.502
+    },
+    {
+      "checked_at": "2026-12-17T04:43:31.463Z",
+      "url": "ftp://ftp.adcis.net/",
+      "host": "ftp.adcis.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 592.432
+    },
+    {
+      "checked_at": "2026-12-17T04:43:31.814Z",
+      "url": "ftp://ftp.ao.net/",
+      "host": "ftp.ao.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 578.28
+    },
+    {
+      "checked_at": "2026-12-17T04:43:31.581Z",
+      "url": "ftp://ftp.apnic.net/",
+      "host": "ftp.apnic.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 278.15
+    },
+    {
+      "checked_at": "2026-12-17T04:43:31.471Z",
+      "url": "ftp://ftp.apple.asimov.net/",
+      "host": "ftp.apple.asimov.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 161.256
+    },
+    {
+      "checked_at": "2026-12-17T04:43:31.996Z",
+      "url": "ftp://ftp.bbbs.net/",
+      "host": "ftp.bbbs.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 299.926
+    },
+    {
+      "checked_at": "2026-12-17T04:43:32.024Z",
+      "url": "ftp://ftp.blarg.net/",
+      "host": "ftp.blarg.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 196.163
+    },
+    {
+      "checked_at": "2026-12-17T04:43:32.776Z",
+      "url": "ftp://ftp.clari.net/",
+      "host": "ftp.clari.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 220.328
+    },
+    {
+      "checked_at": "2026-12-17T04:43:33.608Z",
+      "url": "ftp://ftp.croco.net/",
+      "host": "ftp.croco.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 654.306
+    },
+    {
+      "checked_at": "2026-12-17T04:43:33.149Z",
+      "url": "ftp://ftp.croftj.net/",
+      "host": "ftp.croftj.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 159.683
+    },
+    {
+      "checked_at": "2026-12-17T04:43:33.466Z",
+      "url": "ftp://ftp.cyberglobe.net/",
+      "host": "ftp.cyberglobe.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 317.319
+    },
+    {
+      "checked_at": "2026-12-17T04:43:34.508Z",
+      "url": "ftp://ftp.dataforce.net/",
+      "host": "ftp.dataforce.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1059.901
+    },
+    {
+      "checked_at": "2026-12-17T04:43:33.811Z",
+      "url": "ftp://ftp.deepspace6.net/",
+      "host": "ftp.deepspace6.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 342.445
+    },
+    {
+      "checked_at": "2026-12-17T04:43:33.686Z",
+      "url": "ftp://ftp.distributed.net/",
+      "host": "ftp.distributed.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 113.185
+    },
+    {
+      "checked_at": "2026-12-17T04:43:33.958Z",
+      "url": "ftp://ftp.djuga.net/",
+      "host": "ftp.djuga.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 375.01
+    },
+    {
+      "checked_at": "2026-12-17T04:43:34.166Z",
+      "url": "ftp://ftp.earthnet.net/",
+      "host": "ftp.earthnet.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 208.145
+    },
+    {
+      "checked_at": "2026-12-17T04:43:34.648Z",
+      "url": "ftp://ftp.easynet.net/",
+      "host": "ftp.easynet.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 688.5
+    },
+    {
+      "checked_at": "2026-12-17T04:43:34.249Z",
+      "url": "ftp://ftp.ebtech.net/",
+      "host": "ftp.ebtech.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 211.529
+    },
+    {
+      "checked_at": "2026-12-17T04:43:34.436Z",
+      "url": "ftp://ftp.elkhart.net/",
+      "host": "ftp.elkhart.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 284.248
+    },
+    {
+      "checked_at": "2026-12-17T04:43:34.375Z",
+      "url": "ftp://ftp.eng.oar.net/",
+      "host": "ftp.eng.oar.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 190.432
+    },
+    {
+      "checked_at": "2026-12-17T04:43:34.667Z",
+      "url": "ftp://ftp.epix.net/",
+      "host": "ftp.epix.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 437.481
+    },
+    {
+      "checked_at": "2026-12-17T04:43:35.004Z",
+      "url": "ftp://ftp.got.net/",
+      "host": "ftp.got.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 50.131
+    },
+    {
+      "checked_at": "2026-12-17T04:43:36.173Z",
+      "url": "ftp://ftp.infogrames.net/",
+      "host": "ftp.infogrames.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 205.987
+    },
+    {
+      "checked_at": "2026-12-17T04:43:36.500Z",
+      "url": "ftp://ftp.inklineglobal.net/",
+      "host": "ftp.inklineglobal.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 489.488
+    },
+    {
+      "checked_at": "2026-12-17T04:43:36.438Z",
+      "url": "ftp://ftp.internic.net/",
+      "host": "ftp.internic.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 265.004
+    },
+    {
+      "checked_at": "2026-12-17T04:43:38.681Z",
+      "url": "ftp://ftp.itl.net/",
+      "host": "ftp.itl.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 2401.409
+    },
+    {
+      "checked_at": "2026-12-17T04:43:36.969Z",
+      "url": "ftp://ftp.johngaughan.net/",
+      "host": "ftp.johngaughan.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 379.599
+    },
+    {
+      "checked_at": "2026-12-17T04:43:37.630Z",
+      "url": "ftp://ftp.karoo.net/",
+      "host": "ftp.karoo.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 628.937
+    },
+    {
+      "checked_at": "2026-12-17T04:43:37.538Z",
+      "url": "ftp://ftp.keyway.net/",
+      "host": "ftp.keyway.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 379.021
+    },
+    {
+      "checked_at": "2026-12-17T04:43:38.249Z",
+      "url": "ftp://ftp.ksc.net/",
+      "host": "ftp.ksc.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 998.004
+    },
+    {
+      "checked_at": "2026-12-17T04:43:37.599Z",
+      "url": "ftp://ftp.lacnic.net/",
+      "host": "ftp.lacnic.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 282.218
+    },
+    {
+      "checked_at": "2026-12-17T04:43:38.139Z",
+      "url": "ftp://ftp.marko.net/",
+      "host": "ftp.marko.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 539.632
+    },
+    {
+      "checked_at": "2026-12-17T04:43:38.261Z",
+      "url": "ftp://ftp.meer.net/",
+      "host": "ftp.meer.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 580.732
+    },
+    {
+      "checked_at": "2026-12-17T04:43:38.132Z",
+      "url": "ftp://ftp.mirt.net/",
+      "host": "ftp.mirt.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 376.235
+    },
+    {
+      "checked_at": "2026-12-17T04:43:38.344Z",
+      "url": "ftp://ftp.netwizards.net/",
+      "host": "ftp.netwizards.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 212.034
+    },
+    {
+      "checked_at": "2026-12-17T04:43:38.594Z",
+      "url": "ftp://ftp.nordu.net/",
+      "host": "ftp.nordu.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 345.619
+    },
+    {
+      "checked_at": "2026-12-17T04:43:38.716Z",
+      "url": "ftp://ftp.ntplx.net/",
+      "host": "ftp.ntplx.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 169.443
+    },
+    {
+      "checked_at": "2026-12-17T04:43:38.771Z",
+      "url": "ftp://ftp.nyct.net/",
+      "host": "ftp.nyct.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 176.331
+    },
+    {
+      "checked_at": "2026-12-17T04:43:38.870Z",
+      "url": "ftp://ftp.onecall.net/",
+      "host": "ftp.onecall.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 99.046
+    },
+    {
+      "checked_at": "2026-12-17T04:43:39.310Z",
+      "url": "ftp://ftp.plig.net/",
+      "host": "ftp.plig.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 243.664
+    },
+    {
+      "checked_at": "2026-12-17T04:43:39.900Z",
+      "url": "ftp://ftp.pnm.net/",
+      "host": "ftp.pnm.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 829.503
+    },
+    {
+      "checked_at": "2026-12-17T04:43:39.542Z",
+      "url": "ftp://ftp.pubnix.net/",
+      "host": "ftp.pubnix.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 253.294
+    },
+    {
+      "checked_at": "2026-12-17T04:43:39.704Z",
+      "url": "ftp://ftp.ripe.net/",
+      "host": "ftp.ripe.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 161.981
+    },
+    {
+      "checked_at": "2026-12-17T04:43:40.024Z",
+      "url": "ftp://ftp.rpmfind.net/",
+      "host": "ftp.rpmfind.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 362.96
+    },
+    {
+      "checked_at": "2026-12-17T04:43:40.062Z",
+      "url": "ftp://ftp.saix.net/",
+      "host": "ftp.saix.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 357.618
+    },
+    {
+      "checked_at": "2026-12-17T04:43:40.296Z",
+      "url": "ftp://ftp.scs-trc.net/",
+      "host": "ftp.scs-trc.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 536.011
+    },
+    {
+      "checked_at": "2026-12-17T04:43:40.340Z",
+      "url": "ftp://ftp.sj.ablecom.net/",
+      "host": "ftp.sj.ablecom.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 382.624
+    },
+    {
+      "checked_at": "2026-12-17T04:43:40.329Z",
+      "url": "ftp://ftp.skypoint.net/",
+      "host": "ftp.skypoint.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 308.243
+    },
+    {
+      "checked_at": "2026-12-17T04:43:40.208Z",
+      "url": "ftp://ftp.snowcrest.net/",
+      "host": "ftp.snowcrest.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 184.493
+    },
+    {
+      "checked_at": "2026-12-17T04:43:40.521Z",
+      "url": "ftp://ftp.sol.net/",
+      "host": "ftp.sol.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 445.854
+    },
+    {
+      "checked_at": "2026-12-17T04:43:40.566Z",
+      "url": "ftp://ftp.stben.net/",
+      "host": "ftp.stben.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 385.199
+    },
+    {
+      "checked_at": "2026-12-17T04:43:40.434Z",
+      "url": "ftp://ftp.steinberg.net/",
+      "host": "ftp.steinberg.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 225.585
+    },
+    {
+      "checked_at": "2026-12-17T04:43:41.285Z",
+      "url": "ftp://ftp.styx.cabel.net/",
+      "host": "ftp.styx.cabel.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 955.759
+    },
+    {
+      "checked_at": "2026-12-17T04:43:40.564Z",
+      "url": "ftp://ftp.surakware.net/",
+      "host": "ftp.surakware.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 166.927
+    },
+    {
+      "checked_at": "2026-12-17T04:43:40.925Z",
+      "url": "ftp://ftp.synchro.net/",
+      "host": "ftp.synchro.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 426.913
+    },
+    {
+      "checked_at": "2026-12-17T04:43:40.750Z",
+      "url": "ftp://ftp.szkola.net/",
+      "host": "ftp.szkola.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 228.226
+    },
+    {
+      "checked_at": "2026-12-17T04:43:41.002Z",
+      "url": "ftp://ftp.teol.net/",
+      "host": "ftp.teol.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 384.252
+    },
+    {
+      "checked_at": "2026-12-17T04:43:41.046Z",
+      "url": "ftp://ftp.torque.net/",
+      "host": "ftp.torque.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 119.641
+    },
+    {
+      "checked_at": "2026-12-17T04:43:41.170Z",
+      "url": "ftp://ftp.tti.net/",
+      "host": "ftp.tti.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 228.411
+    },
+    {
+      "checked_at": "2026-12-17T04:43:41.667Z",
+      "url": "ftp://ftp.welmers.net/",
+      "host": "ftp.welmers.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 346.345
+    },
+    {
+      "checked_at": "2026-12-17T04:43:41.575Z",
+      "url": "ftp://ftp.whidbey.net/",
+      "host": "ftp.whidbey.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 70.306
+    },
+    {
+      "checked_at": "2026-12-17T04:43:41.828Z",
+      "url": "ftp://ftp.win.net/",
+      "host": "ftp.win.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 289.828
+    },
+    {
+      "checked_at": "2026-12-17T04:43:42.339Z",
+      "url": "ftp://ftp.zedz.net/",
+      "host": "ftp.zedz.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 564.265
+    },
+    {
+      "checked_at": "2026-12-17T04:43:41.920Z",
+      "url": "ftp://ftp.zipcon.net/",
+      "host": "ftp.zipcon.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 119.906
+    },
+    {
+      "checked_at": "2026-12-17T04:43:42.728Z",
+      "url": "ftp://inklineglobal.net/",
+      "host": "inklineglobal.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 517.274
+    },
+    {
+      "checked_at": "2026-12-17T04:43:42.995Z",
+      "url": "ftp://puck.nether.net/",
+      "host": "puck.nether.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 81.572
+    },
+    {
+      "checked_at": "2026-12-17T04:43:43.288Z",
+      "url": "ftp://starship.python.net/",
+      "host": "starship.python.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 341.332
+    },
+    {
+      "checked_at": "2026-12-17T04:43:43.200Z",
+      "url": "ftp://stunnel.mirt.net/",
+      "host": "stunnel.mirt.net",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 245.289
+    },
+    {
+      "checked_at": "2026-12-17T04:43:45.373Z",
+      "url": "ftp://ftp.cs.uu.nl/",
+      "host": "ftp.cs.uu.nl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1035.075
+    },
+    {
+      "checked_at": "2026-12-17T04:43:44.993Z",
+      "url": "ftp://ftp.draytek.nl/",
+      "host": "ftp.draytek.nl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 351.187
+    },
+    {
+      "checked_at": "2026-12-17T04:43:45.986Z",
+      "url": "ftp://ftp.graaf.nl/",
+      "host": "ftp.graaf.nl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 527.369
+    },
+    {
+      "checked_at": "2026-12-17T04:43:46.260Z",
+      "url": "ftp://ftp.hacktic.nl/",
+      "host": "ftp.hacktic.nl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 800.069
+    },
+    {
+      "checked_at": "2026-12-17T04:43:46.078Z",
+      "url": "ftp://ftp.hzeeland.nl/",
+      "host": "ftp.hzeeland.nl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 479.445
+    },
+    {
+      "checked_at": "2026-12-17T04:43:46.758Z",
+      "url": "ftp://ftp.nfra.nl/",
+      "host": "ftp.nfra.nl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 644.591
+    },
+    {
+      "checked_at": "2026-12-17T04:43:46.754Z",
+      "url": "ftp://ftp.snt.utwente.nl/",
+      "host": "ftp.snt.utwente.nl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 333.573
+    },
+    {
+      "checked_at": "2026-12-17T04:43:47.047Z",
+      "url": "ftp://ftp.student.utwente.nl/",
+      "host": "ftp.student.utwente.nl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 558.088
+    },
+    {
+      "checked_at": "2026-12-17T04:43:47.017Z",
+      "url": "ftp://ftp.vu.nl/",
+      "host": "ftp.vu.nl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 293.951
+    },
+    {
+      "checked_at": "2026-12-17T04:43:47.117Z",
+      "url": "ftp://wzv.win.tue.nl/",
+      "host": "wzv.win.tue.nl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 299.977
+    },
+    {
+      "checked_at": "2026-12-17T04:43:47.707Z",
+      "url": "ftp://ftp.inet.no/",
+      "host": "ftp.inet.no",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 323.77
+    },
+    {
+      "checked_at": "2026-12-17T04:43:48.840Z",
+      "url": "ftp://ftp.itservice.no/",
+      "host": "ftp.itservice.no",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1385.42
+    },
+    {
+      "checked_at": "2026-12-17T04:43:47.985Z",
+      "url": "ftp://ftp.nersc.no/",
+      "host": "ftp.nersc.no",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 337.873
+    },
+    {
+      "checked_at": "2026-12-17T04:43:47.827Z",
+      "url": "ftp://ftp.nr.no/",
+      "host": "ftp.nr.no",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 159.463
+    },
+    {
+      "checked_at": "2026-12-17T04:43:48.289Z",
+      "url": "ftp://ftp.ntnu.no/",
+      "host": "ftp.ntnu.no",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 607.983
+    },
+    {
+      "checked_at": "2026-12-17T04:43:48.259Z",
+      "url": "ftp://ftp.slackware.no/",
+      "host": "ftp.slackware.no",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 332.678
+    },
+    {
+      "checked_at": "2026-12-17T04:43:48.826Z",
+      "url": "ftp://ftp.cm.nu/",
+      "host": "ftp.cm.nu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 762.342
+    },
+    {
+      "checked_at": "2026-12-17T04:43:48.816Z",
+      "url": "ftp://ftp.manet.nu/",
+      "host": "ftp.manet.nu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 666.275
+    },
+    {
+      "checked_at": "2026-12-17T04:43:48.696Z",
+      "url": "ftp://ftp.siag.nu/",
+      "host": "ftp.siag.nu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 526.617
+    },
+    {
+      "checked_at": "2026-12-17T04:43:48.817Z",
+      "url": "ftp://ftp.steffo.nu/",
+      "host": "ftp.steffo.nu",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 569.797
+    },
+    {
+      "checked_at": "2026-12-17T04:43:48.844Z",
+      "url": "ftp://ftp.actrix.gen.nz/",
+      "host": "ftp.actrix.gen.nz",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 584.695
+    },
+    {
+      "checked_at": "2026-12-17T04:43:49.304Z",
+      "url": "ftp://www.golden.co.nz/",
+      "host": "www.golden.co.nz",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 463.9
+    },
+    {
+      "checked_at": "2026-12-17T04:43:49.575Z",
+      "url": "ftp://c64.rulez.org/",
+      "host": "c64.rulez.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 670.759
+    },
+    {
+      "checked_at": "2026-12-17T04:43:49.475Z",
+      "url": "ftp://ftp.3gpp.org/",
+      "host": "ftp.3gpp.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 175.389
+    },
+    {
+      "checked_at": "2026-12-17T04:43:50.921Z",
+      "url": "ftp://ftp.allgaeu.org/",
+      "host": "ftp.allgaeu.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1346.129
+    },
+    {
+      "checked_at": "2026-12-17T04:43:49.898Z",
+      "url": "ftp://ftp.alsa-project.org/",
+      "host": "ftp.alsa-project.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 319.011
+    },
+    {
+      "checked_at": "2026-12-17T04:43:49.836Z",
+      "url": "ftp://ftp.amigascne.org/",
+      "host": "ftp.amigascne.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 141.819
+    },
+    {
+      "checked_at": "2026-12-17T04:43:49.961Z",
+      "url": "ftp://ftp.amug.org/",
+      "host": "ftp.amug.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 214.073
+    },
+    {
+      "checked_at": "2026-12-17T04:43:50.513Z",
+      "url": "ftp://ftp.angrenost.org/",
+      "host": "ftp.angrenost.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 615.43
+    },
+    {
+      "checked_at": "2026-12-17T04:43:50.407Z",
+      "url": "ftp://ftp.asir.org/",
+      "host": "ftp.asir.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 213.69
+    },
+    {
+      "checked_at": "2026-12-17T04:43:50.580Z",
+      "url": "ftp://ftp.at.freebsd.org/",
+      "host": "ftp.at.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 228.481
+    },
+    {
+      "checked_at": "2026-12-17T04:43:50.662Z",
+      "url": "ftp://ftp.bbpro.org/",
+      "host": "ftp.bbpro.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 149.116
+    },
+    {
+      "checked_at": "2026-12-17T04:43:51.047Z",
+      "url": "ftp://ftp.bg.freebsd.org/",
+      "host": "ftp.bg.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 384.502
+    },
+    {
+      "checked_at": "2026-12-17T04:43:51.199Z",
+      "url": "ftp://ftp.bocian.org/",
+      "host": "ftp.bocian.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 513.425
+    },
+    {
+      "checked_at": "2026-12-17T04:43:51.117Z",
+      "url": "ftp://ftp.ca.debian.org/",
+      "host": "ftp.ca.debian.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 123.464
+    },
+    {
+      "checked_at": "2026-12-17T04:43:52.464Z",
+      "url": "ftp://ftp.ch.freebsd.org/",
+      "host": "ftp.ch.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1417.754
+    },
+    {
+      "checked_at": "2026-12-17T04:43:52.116Z",
+      "url": "ftp://ftp.cubic.org/",
+      "host": "ftp.cubic.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 478.005
+    },
+    {
+      "checked_at": "2026-12-17T04:43:52.390Z",
+      "url": "ftp://ftp.cz.debian.org/",
+      "host": "ftp.cz.debian.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 687.308
+    },
+    {
+      "checked_at": "2026-12-17T04:43:53.192Z",
+      "url": "ftp://ftp.cz.freebsd.org/",
+      "host": "ftp.cz.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1473.769
+    },
+    {
+      "checked_at": "2026-12-17T04:43:51.995Z",
+      "url": "ftp://ftp.de.debian.org/",
+      "host": "ftp.de.debian.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 156.329
+    },
+    {
+      "checked_at": "2026-12-17T04:43:52.964Z",
+      "url": "ftp://ftp.de.freebsd.org/",
+      "host": "ftp.de.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1108.218
+    },
+    {
+      "checked_at": "2026-12-17T04:43:52.254Z",
+      "url": "ftp://ftp.delegate.org/",
+      "host": "ftp.delegate.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 167.493
+    },
+    {
+      "checked_at": "2026-12-17T04:43:52.559Z",
+      "url": "ftp://ftp.dhis.org/",
+      "host": "ftp.dhis.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 439.821
+    },
+    {
+      "checked_at": "2026-12-17T04:43:52.667Z",
+      "url": "ftp://ftp.dinoex.org/",
+      "host": "ftp.dinoex.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 498.829
+    },
+    {
+      "checked_at": "2026-12-17T04:43:52.617Z",
+      "url": "ftp://ftp.dk.debian.org/",
+      "host": "ftp.dk.debian.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 369.761
+    },
+    {
+      "checked_at": "2026-12-17T04:43:53.463Z",
+      "url": "ftp://ftp.dk.freebsd.org/",
+      "host": "ftp.dk.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1208.962
+    },
+    {
+      "checked_at": "2026-12-17T04:43:52.481Z",
+      "url": "ftp://ftp.dk.netbsd.org/",
+      "host": "ftp.dk.netbsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 209.656
+    },
+    {
+      "checked_at": "2026-12-17T04:43:52.682Z",
+      "url": "ftp://ftp.dreams.org/",
+      "host": "ftp.dreams.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 217.808
+    },
+    {
+      "checked_at": "2026-12-17T04:43:52.798Z",
+      "url": "ftp://ftp.dungeoncrawl.org/",
+      "host": "ftp.dungeoncrawl.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 278.395
+    },
+    {
+      "checked_at": "2026-12-17T04:43:52.795Z",
+      "url": "ftp://ftp.eggheads.org/",
+      "host": "ftp.eggheads.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 166.985
+    },
+    {
+      "checked_at": "2026-12-17T04:43:53.621Z",
+      "url": "ftp://ftp.ensembl.org/",
+      "host": "ftp.ensembl.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 945.497
+    },
+    {
+      "checked_at": "2026-12-17T04:43:53.260Z",
+      "url": "ftp://ftp.exim.org/",
+      "host": "ftp.exim.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 323.76
+    },
+    {
+      "checked_at": "2026-12-17T04:43:53.131Z",
+      "url": "ftp://ftp.exolab.org/",
+      "host": "ftp.exolab.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 193.597
+    },
+    {
+      "checked_at": "2026-12-17T04:43:53.392Z",
+      "url": "ftp://ftp.ffii.org/",
+      "host": "ftp.ffii.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 326.901
+    },
+    {
+      "checked_at": "2026-12-17T04:43:53.334Z",
+      "url": "ftp://ftp.fftw.org/",
+      "host": "ftp.fftw.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 256.152
+    },
+    {
+      "checked_at": "2026-12-17T04:43:53.458Z",
+      "url": "ftp://ftp.fi.debian.org/",
+      "host": "ftp.fi.debian.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 373.657
+    },
+    {
+      "checked_at": "2026-12-17T04:43:53.332Z",
+      "url": "ftp://ftp.fi.netbsd.org/",
+      "host": "ftp.fi.netbsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 226.465
+    },
+    {
+      "checked_at": "2026-12-17T04:43:53.541Z",
+      "url": "ftp://ftp.forth.org/",
+      "host": "ftp.forth.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 297.263
+    },
+    {
+      "checked_at": "2026-12-17T04:43:53.864Z",
+      "url": "ftp://ftp.fr.debian.org/",
+      "host": "ftp.fr.debian.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 533.304
+    },
+    {
+      "checked_at": "2026-12-17T04:43:53.812Z",
+      "url": "ftp://ftp.fr.netbsd.org/",
+      "host": "ftp.fr.netbsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 479.888
+    },
+    {
+      "checked_at": "2026-12-17T04:43:53.351Z",
+      "url": "ftp://ftp.freebsd.org/",
+      "host": "ftp.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 5.841
+    },
+    {
+      "checked_at": "2026-12-17T04:43:53.635Z",
+      "url": "ftp://ftp.freefriends.org/",
+      "host": "ftp.freefriends.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 171.827
+    },
+    {
+      "checked_at": "2026-12-17T04:43:53.889Z",
+      "url": "ftp://ftp.gamers.org/",
+      "host": "ftp.gamers.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 254.592
+    },
+    {
+      "checked_at": "2026-12-17T04:43:54.021Z",
+      "url": "ftp://ftp.gnustep.org/",
+      "host": "ftp.gnustep.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 175.666
+    },
+    {
+      "checked_at": "2026-12-17T04:43:54.258Z",
+      "url": "ftp://ftp.gordol.org/",
+      "host": "ftp.gordol.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 369.145
+    },
+    {
+      "checked_at": "2026-12-17T04:43:54.774Z",
+      "url": "ftp://ftp.groessler.org/",
+      "host": "ftp.groessler.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 772.978
+    },
+    {
+      "checked_at": "2026-12-17T04:43:54.399Z",
+      "url": "ftp://ftp.harbour-project.org/",
+      "host": "ftp.harbour-project.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 184.071
+    },
+    {
+      "checked_at": "2026-12-17T04:43:54.704Z",
+      "url": "ftp://ftp.hornet.org/",
+      "host": "ftp.hornet.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 364.877
+    },
+    {
+      "checked_at": "2026-12-17T04:43:54.846Z",
+      "url": "ftp://ftp.hylafax.org/",
+      "host": "ftp.hylafax.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 278.198
+    },
+    {
+      "checked_at": "2026-12-17T04:43:54.918Z",
+      "url": "ftp://ftp.iana.org/",
+      "host": "ftp.iana.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 248.796
+    },
+    {
+      "checked_at": "2026-12-17T04:43:57.210Z",
+      "url": "ftp://ftp.ie.freebsd.org/",
+      "host": "ftp.ie.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 2463.437
+    },
+    {
+      "checked_at": "2026-12-17T04:43:54.881Z",
+      "url": "ftp://ftp.ietf.org/",
+      "host": "ftp.ietf.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 106.689
+    },
+    {
+      "checked_at": "2026-12-17T04:43:54.865Z",
+      "url": "ftp://ftp.ifarchive.org/",
+      "host": "ftp.ifarchive.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 90.129
+    },
+    {
+      "checked_at": "2026-12-17T04:43:55.099Z",
+      "url": "ftp://ftp.ihpva.org/",
+      "host": "ftp.ihpva.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 312.758
+    },
+    {
+      "checked_at": "2026-12-17T04:43:55.527Z",
+      "url": "ftp://ftp.internat.freebsd.org/",
+      "host": "ftp.internat.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 588.408
+    },
+    {
+      "checked_at": "2026-12-17T04:43:55.397Z",
+      "url": "ftp://ftp.isc.org/",
+      "host": "ftp.isc.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 248.701
+    },
+    {
+      "checked_at": "2026-12-17T04:43:55.651Z",
+      "url": "ftp://ftp.j3-fortran.org/",
+      "host": "ftp.j3-fortran.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 222.26
+    },
+    {
+      "checked_at": "2026-12-17T04:43:55.966Z",
+      "url": "ftp://ftp.jpl.org/",
+      "host": "ftp.jpl.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 138.137
+    },
+    {
+      "checked_at": "2026-12-17T04:43:56.840Z",
+      "url": "ftp://ftp.karlsruhe.org/",
+      "host": "ftp.karlsruhe.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 934.781
+    },
+    {
+      "checked_at": "2026-12-17T04:43:56.045Z",
+      "url": "ftp://ftp.keystealth.org/",
+      "host": "ftp.keystealth.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 61.023
+    },
+    {
+      "checked_at": "2026-12-17T04:43:56.173Z",
+      "url": "ftp://ftp.komkon.org/",
+      "host": "ftp.komkon.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 159.005
+    },
+    {
+      "checked_at": "2026-12-17T04:43:56.312Z",
+      "url": "ftp://ftp.kr.freebsd.org/",
+      "host": "ftp.kr.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 289.455
+    },
+    {
+      "checked_at": "2026-12-17T04:43:56.767Z",
+      "url": "ftp://ftp.kruemel.org/",
+      "host": "ftp.kruemel.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 721.77
+    },
+    {
+      "checked_at": "2026-12-17T04:43:56.427Z",
+      "url": "ftp://ftp.krunk.org/",
+      "host": "ftp.krunk.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 378.54
+    },
+    {
+      "checked_at": "2026-12-17T04:43:56.922Z",
+      "url": "ftp://ftp.lyx.org/",
+      "host": "ftp.lyx.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 327.415
+    },
+    {
+      "checked_at": "2026-12-17T04:43:56.947Z",
+      "url": "ftp://ftp.mars.org/",
+      "host": "ftp.mars.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 179.811
+    },
+    {
+      "checked_at": "2026-12-17T04:43:56.944Z",
+      "url": "ftp://ftp.mcn.org/",
+      "host": "ftp.mcn.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 127.439
+    },
+    {
+      "checked_at": "2026-12-17T04:43:57.512Z",
+      "url": "ftp://ftp.mktemp.org/",
+      "host": "ftp.mktemp.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 362.763
+    },
+    {
+      "checked_at": "2026-12-17T04:43:58.042Z",
+      "url": "ftp://ftp.musicbrainz.org/",
+      "host": "ftp.musicbrainz.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 486.755
+    },
+    {
+      "checked_at": "2026-12-17T04:43:58.506Z",
+      "url": "ftp://ftp.netlabs.org/",
+      "host": "ftp.netlabs.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 463.863
+    },
+    {
+      "checked_at": "2026-12-17T04:43:58.364Z",
+      "url": "ftp://ftp.netsw.org/",
+      "host": "ftp.netsw.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 218.086
+    },
+    {
+      "checked_at": "2026-12-17T04:43:58.629Z",
+      "url": "ftp://ftp.nl.debian.org/",
+      "host": "ftp.nl.debian.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 210.491
+    },
+    {
+      "checked_at": "2026-12-17T04:43:59.283Z",
+      "url": "ftp://ftp.northnet.org/",
+      "host": "ftp.northnet.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 746.946
+    },
+    {
+      "checked_at": "2026-12-17T04:43:58.942Z",
+      "url": "ftp://ftp.nova.org/",
+      "host": "ftp.nova.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 313.024
+    },
+    {
+      "checked_at": "2026-12-17T04:43:59.287Z",
+      "url": "ftp://ftp.oops.org/",
+      "host": "ftp.oops.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 345.122
+    },
+    {
+      "checked_at": "2026-12-17T04:43:59.157Z",
+      "url": "ftp://ftp.openldap.org/",
+      "host": "ftp.openldap.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 85.954
+    },
+    {
+      "checked_at": "2026-12-17T04:43:59.864Z",
+      "url": "ftp://ftp.oric.org/",
+      "host": "ftp.oric.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 655.924
+    },
+    {
+      "checked_at": "2026-12-17T04:43:59.837Z",
+      "url": "ftp://ftp.padua.org/",
+      "host": "ftp.padua.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 491.725
+    },
+    {
+      "checked_at": "2026-12-17T04:44:00.184Z",
+      "url": "ftp://ftp.pld-linux.org/",
+      "host": "ftp.pld-linux.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 317.495
+    },
+    {
+      "checked_at": "2026-12-17T04:44:00.020Z",
+      "url": "ftp://ftp.porcupine.org/",
+      "host": "ftp.porcupine.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 143.371
+    },
+    {
+      "checked_at": "2026-12-17T04:44:00.016Z",
+      "url": "ftp://ftp.povray.org/",
+      "host": "ftp.povray.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 104.413
+    },
+    {
+      "checked_at": "2026-12-17T04:44:00.365Z",
+      "url": "ftp://ftp.prisonministry.org/",
+      "host": "ftp.prisonministry.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 345.091
+    },
+    {
+      "checked_at": "2026-12-17T04:44:00.789Z",
+      "url": "ftp://ftp.proftpd.org/",
+      "host": "ftp.proftpd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 657.621
+    },
+    {
+      "checked_at": "2026-12-17T04:44:00.929Z",
+      "url": "ftp://ftp.pureftpd.org/",
+      "host": "ftp.pureftpd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 617.78
+    },
+    {
+      "checked_at": "2026-12-17T04:44:01.389Z",
+      "url": "ftp://ftp.sandpile.org/",
+      "host": "ftp.sandpile.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 401.676
+    },
+    {
+      "checked_at": "2026-12-17T04:44:01.788Z",
+      "url": "ftp://ftp.scene.org/",
+      "host": "ftp.scene.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 700.624
+    },
+    {
+      "checked_at": "2026-12-17T04:44:01.874Z",
+      "url": "ftp://ftp.shub-internet.org/",
+      "host": "ftp.shub-internet.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 523.046
+    },
+    {
+      "checked_at": "2026-12-17T04:44:01.497Z",
+      "url": "ftp://ftp.siam.org/",
+      "host": "ftp.siam.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 108.009
+    },
+    {
+      "checked_at": "2026-12-17T04:44:01.613Z",
+      "url": "ftp://ftp.sillydog.org/",
+      "host": "ftp.sillydog.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 188.684
+    },
+    {
+      "checked_at": "2026-12-17T04:44:02.158Z",
+      "url": "ftp://ftp.sk.debian.org/",
+      "host": "ftp.sk.debian.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 658.127
+    },
+    {
+      "checked_at": "2026-12-17T04:44:01.960Z",
+      "url": "ftp://ftp.snapgear.org/",
+      "host": "ftp.snapgear.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 208.559
+    },
+    {
+      "checked_at": "2026-12-17T04:44:02.228Z",
+      "url": "ftp://ftp.squid-cache.org/",
+      "host": "ftp.squid-cache.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 301.956
+    },
+    {
+      "checked_at": "2026-12-17T04:44:02.487Z",
+      "url": "ftp://ftp.t10.org/",
+      "host": "ftp.t10.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 258.978
+    },
+    {
+      "checked_at": "2026-12-17T04:44:02.462Z",
+      "url": "ftp://ftp.tapr.org/",
+      "host": "ftp.tapr.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 67.304
+    },
+    {
+      "checked_at": "2026-12-17T04:44:03.010Z",
+      "url": "ftp://ftp.texmacs.org/",
+      "host": "ftp.texmacs.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 484.583
+    },
+    {
+      "checked_at": "2026-12-17T04:44:02.851Z",
+      "url": "ftp://ftp.thom.org/",
+      "host": "ftp.thom.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 277.158
+    },
+    {
+      "checked_at": "2026-12-17T04:44:03.263Z",
+      "url": "ftp://ftp.tigr.org/",
+      "host": "ftp.tigr.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 625.542
+    },
+    {
+      "checked_at": "2026-12-17T04:44:03.290Z",
+      "url": "ftp://ftp.tin.org/",
+      "host": "ftp.tin.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 537.394
+    },
+    {
+      "checked_at": "2026-12-17T04:44:03.056Z",
+      "url": "ftp://ftp.toontown.org/",
+      "host": "ftp.toontown.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 205.219
+    },
+    {
+      "checked_at": "2026-12-17T04:44:03.620Z",
+      "url": "ftp://ftp.tuxfamily.org/",
+      "host": "ftp.tuxfamily.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 504.17
+    },
+    {
+      "checked_at": "2026-12-17T04:44:03.637Z",
+      "url": "ftp://ftp.uen.org/",
+      "host": "ftp.uen.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 416.959
+    },
+    {
+      "checked_at": "2026-12-17T04:44:03.600Z",
+      "url": "ftp://ftp.uk.debian.org/",
+      "host": "ftp.uk.debian.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 345.165
+    },
+    {
+      "checked_at": "2026-12-17T04:44:03.507Z",
+      "url": "ftp://ftp.unicode.org/",
+      "host": "ftp.unicode.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 216.472
+    },
+    {
+      "checked_at": "2026-12-17T04:44:03.483Z",
+      "url": "ftp://ftp.unicycling.org/",
+      "host": "ftp.unicycling.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 184.432
+    },
+    {
+      "checked_at": "2026-12-17T04:44:03.545Z",
+      "url": "ftp://ftp.us-census.org/",
+      "host": "ftp.us-census.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 68.351
+    },
+    {
+      "checked_at": "2026-12-17T04:44:04.059Z",
+      "url": "ftp://ftp.us.scene.org/",
+      "host": "ftp.us.scene.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 497.977
+    },
+    {
+      "checked_at": "2026-12-17T04:44:03.722Z",
+      "url": "ftp://ftp.village.org/",
+      "host": "ftp.village.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 121.852
+    },
+    {
+      "checked_at": "2026-12-17T04:44:04.309Z",
+      "url": "ftp://ftp.weihenstephan.org/",
+      "host": "ftp.weihenstephan.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 658.185
+    },
+    {
+      "checked_at": "2026-12-17T04:44:03.958Z",
+      "url": "ftp://ftp.worldofspectrum.org/",
+      "host": "ftp.worldofspectrum.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 212.075
+    },
+    {
+      "checked_at": "2026-12-17T04:44:04.233Z",
+      "url": "ftp://ftp.wos.org/",
+      "host": "ftp.wos.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 472.43
+    },
+    {
+      "checked_at": "2026-12-17T04:44:04.100Z",
+      "url": "ftp://ftp.xbill.org/",
+      "host": "ftp.xbill.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 192.3
+    },
+    {
+      "checked_at": "2026-12-17T04:44:04.223Z",
+      "url": "ftp://ftp.xeper.org/",
+      "host": "ftp.xeper.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 264.855
+    },
+    {
+      "checked_at": "2026-12-17T04:44:04.198Z",
+      "url": "ftp://ftp.xfree86.org/",
+      "host": "ftp.xfree86.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 123.691
+    },
+    {
+      "checked_at": "2026-12-17T04:44:04.687Z",
+      "url": "ftp://ftp.za.freebsd.org/",
+      "host": "ftp.za.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 475.124
+    },
+    {
+      "checked_at": "2026-12-17T04:44:04.664Z",
+      "url": "ftp://ftp.zebra.org/",
+      "host": "ftp.zebra.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 441.059
+    },
+    {
+      "checked_at": "2026-12-17T04:44:04.669Z",
+      "url": "ftp://ftp.zoy.org/",
+      "host": "ftp.zoy.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 445.591
+    },
+    {
+      "checked_at": "2026-12-17T04:44:04.395Z",
+      "url": "ftp://ftp.zsh.org/",
+      "host": "ftp.zsh.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 167.931
+    },
+    {
+      "checked_at": "2026-12-17T04:44:04.593Z",
+      "url": "ftp://ftp4.freebsd.org/",
+      "host": "ftp4.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 147.303
+    },
+    {
+      "checked_at": "2026-12-17T04:44:06.240Z",
+      "url": "ftp://ftp4.jp.freebsd.org/",
+      "host": "ftp4.jp.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1647.282
+    },
+    {
+      "checked_at": "2026-12-17T04:44:05.002Z",
+      "url": "ftp://ftp5.fr.freebsd.org/",
+      "host": "ftp5.fr.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 337.787
+    },
+    {
+      "checked_at": "2026-12-17T04:44:04.979Z",
+      "url": "ftp://ftp5.uk.freebsd.org/",
+      "host": "ftp5.uk.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 309.777
+    },
+    {
+      "checked_at": "2026-12-17T04:44:05.267Z",
+      "url": "ftp://ftp6.ua.freebsd.org/",
+      "host": "ftp6.ua.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 580.498
+    },
+    {
+      "checked_at": "2026-12-17T04:44:05.189Z",
+      "url": "ftp://ftp8.fr.freebsd.org/",
+      "host": "ftp8.fr.freebsd.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 395.657
+    },
+    {
+      "checked_at": "2026-12-17T04:44:05.099Z",
+      "url": "ftp://gcc.gnu.org/",
+      "host": "gcc.gnu.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 158.45
+    },
+    {
+      "checked_at": "2026-12-17T04:44:05.080Z",
+      "url": "ftp://grand.central.org/",
+      "host": "grand.central.org",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 109.047
+    },
+    {
+      "checked_at": "2026-12-17T04:44:06.993Z",
+      "url": "ftp://ep09.kernel.pl/",
+      "host": "ep09.kernel.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 364.207
+    },
+    {
+      "checked_at": "2026-12-17T04:44:06.878Z",
+      "url": "ftp://filez.home.net.pl/",
+      "host": "filez.home.net.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 247.692
+    },
+    {
+      "checked_at": "2026-12-17T04:44:07.431Z",
+      "url": "ftp://ftp.agh.edu.pl/",
+      "host": "ftp.agh.edu.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 644.244
+    },
+    {
+      "checked_at": "2026-12-17T04:44:07.768Z",
+      "url": "ftp://ftp.control.slupsk.pl/",
+      "host": "ftp.control.slupsk.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 657.401
+    },
+    {
+      "checked_at": "2026-12-17T04:44:07.623Z",
+      "url": "ftp://ftp.controlling.pl/",
+      "host": "ftp.controlling.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 504.624
+    },
+    {
+      "checked_at": "2026-12-17T04:44:07.529Z",
+      "url": "ftp://ftp.cs.net.pl/",
+      "host": "ftp.cs.net.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 326.861
+    },
+    {
+      "checked_at": "2026-12-17T04:44:07.670Z",
+      "url": "ftp://ftp.extis.com.pl/",
+      "host": "ftp.extis.com.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 293.325
+    },
+    {
+      "checked_at": "2026-12-17T04:44:07.778Z",
+      "url": "ftp://ftp.gust.org.pl/",
+      "host": "ftp.gust.org.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 339.412
+    },
+    {
+      "checked_at": "2026-12-17T04:44:07.624Z",
+      "url": "ftp://ftp.helion.pl/",
+      "host": "ftp.helion.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 174.587
+    },
+    {
+      "checked_at": "2026-12-17T04:44:07.759Z",
+      "url": "ftp://ftp.home.pl/",
+      "host": "ftp.home.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 229.355
+    },
+    {
+      "checked_at": "2026-12-17T04:44:08.475Z",
+      "url": "ftp://ftp.ikb.poznan.pl/",
+      "host": "ftp.ikb.poznan.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 804.974
+    },
+    {
+      "checked_at": "2026-12-17T04:44:08.103Z",
+      "url": "ftp://ftp.introl.pl/",
+      "host": "ftp.introl.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 335.613
+    },
+    {
+      "checked_at": "2026-12-17T04:44:08.554Z",
+      "url": "ftp://ftp.kernel.pl/",
+      "host": "ftp.kernel.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 470.371
+    },
+    {
+      "checked_at": "2026-12-17T04:44:10.029Z",
+      "url": "ftp://ftp.man.lodz.pl/",
+      "host": "ftp.man.lodz.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1664.889
+    },
+    {
+      "checked_at": "2026-12-17T04:44:09.685Z",
+      "url": "ftp://ftp.pld.kernel.pl/",
+      "host": "ftp.pld.kernel.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 628.338
+    },
+    {
+      "checked_at": "2026-12-17T04:44:09.430Z",
+      "url": "ftp://ftp.pld.org.pl/",
+      "host": "ftp.pld.org.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 325.18
+    },
+    {
+      "checked_at": "2026-12-17T04:44:09.926Z",
+      "url": "ftp://ftp.pomorska.net.pl/",
+      "host": "ftp.pomorska.net.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 496.293
+    },
+    {
+      "checked_at": "2026-12-17T04:44:10.635Z",
+      "url": "ftp://ftp.ps.pl/",
+      "host": "ftp.ps.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1172.078
+    },
+    {
+      "checked_at": "2026-12-17T04:44:10.066Z",
+      "url": "ftp://ftp.slackware.pl/",
+      "host": "ftp.slackware.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 318.525
+    },
+    {
+      "checked_at": "2026-12-17T04:44:10.697Z",
+      "url": "ftp://ftp.sys.net.pl/",
+      "host": "ftp.sys.net.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 874.485
+    },
+    {
+      "checked_at": "2026-12-17T04:44:10.510Z",
+      "url": "ftp://ftp.twojepc.pl/",
+      "host": "ftp.twojepc.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 523.396
+    },
+    {
+      "checked_at": "2026-12-17T04:44:10.390Z",
+      "url": "ftp://ftp.vlan.pl/",
+      "host": "ftp.vlan.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 361.005
+    },
+    {
+      "checked_at": "2026-12-17T04:44:10.538Z",
+      "url": "ftp://ftp.wsisiz.edu.pl/",
+      "host": "ftp.wsisiz.edu.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 476.346
+    },
+    {
+      "checked_at": "2026-12-17T04:44:10.538Z",
+      "url": "ftp://mask.wsisiz.edu.pl/",
+      "host": "mask.wsisiz.edu.pl",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 342.836
+    },
+    {
+      "checked_at": "2026-12-17T04:44:11.922Z",
+      "url": "ftp://ftp.dei.uc.pt/",
+      "host": "ftp.dei.uc.pt",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1262.925
+    },
+    {
+      "checked_at": "2026-12-17T04:44:11.162Z",
+      "url": "ftp://ftp.di.uminho.pt/",
+      "host": "ftp.di.uminho.pt",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 466.95
+    },
+    {
+      "checked_at": "2026-12-17T04:44:11.169Z",
+      "url": "ftp://ftp.eq.uc.pt/",
+      "host": "ftp.eq.uc.pt",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 471.554
+    },
+    {
+      "checked_at": "2026-12-17T04:44:12.028Z",
+      "url": "ftp://ftp.up.pt/",
+      "host": "ftp.up.pt",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 840.302
+    },
+    {
+      "checked_at": "2026-12-17T04:44:12.468Z",
+      "url": "ftp://ftp.rav.ro/",
+      "host": "ftp.rav.ro",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 984.648
+    },
+    {
+      "checked_at": "2026-12-17T04:44:12.291Z",
+      "url": "ftp://crydee.sai.msu.ru/",
+      "host": "crydee.sai.msu.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 540.978
+    },
+    {
+      "checked_at": "2026-12-17T04:44:12.737Z",
+      "url": "ftp://diamech.ru/",
+      "host": "diamech.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 632.38
+    },
+    {
+      "checked_at": "2026-12-17T04:44:13.590Z",
+      "url": "ftp://ftp.320-8080.ru/",
+      "host": "ftp.320-8080.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1274.361
+    },
+    {
+      "checked_at": "2026-12-17T04:44:15.258Z",
+      "url": "ftp://ftp.alesta.ru/",
+      "host": "ftp.alesta.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1569.802
+    },
+    {
+      "checked_at": "2026-12-17T04:44:14.699Z",
+      "url": "ftp://ftp.altlinux.ru/",
+      "host": "ftp.altlinux.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 733.189
+    },
+    {
+      "checked_at": "2026-12-17T04:44:15.287Z",
+      "url": "ftp://ftp.amfodent.ru/",
+      "host": "ftp.amfodent.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1294.268
+    },
+    {
+      "checked_at": "2026-12-17T04:44:16.207Z",
+      "url": "ftp://ftp.askona.ru/",
+      "host": "ftp.askona.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 892.403
+    },
+    {
+      "checked_at": "2026-12-17T04:44:16.970Z",
+      "url": "ftp://ftp.bms.ru/",
+      "host": "ftp.bms.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 740.756
+    },
+    {
+      "checked_at": "2026-12-17T04:44:17.842Z",
+      "url": "ftp://ftp.caemc.ru/",
+      "host": "ftp.caemc.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 811.577
+    },
+    {
+      "checked_at": "2026-12-17T04:44:18.194Z",
+      "url": "ftp://ftp.cafeparty.org.ru/",
+      "host": "ftp.cafeparty.org.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1059.979
+    },
+    {
+      "checked_at": "2026-12-17T04:44:19.038Z",
+      "url": "ftp://ftp.city.yar.ru/",
+      "host": "ftp.city.yar.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 979.12
+    },
+    {
+      "checked_at": "2026-12-17T04:44:21.466Z",
+      "url": "ftp://ftp.citycat.ru/",
+      "host": "ftp.citycat.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 3279.102
+    },
+    {
+      "checked_at": "2026-12-17T04:44:19.136Z",
+      "url": "ftp://ftp.com2com.ru/",
+      "host": "ftp.com2com.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 759.156
+    },
+    {
+      "checked_at": "2026-12-17T04:44:19.077Z",
+      "url": "ftp://ftp.comdiv.ru/",
+      "host": "ftp.comdiv.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 666.627
+    },
+    {
+      "checked_at": "2026-12-17T04:44:19.309Z",
+      "url": "ftp://ftp.cons.ru/",
+      "host": "ftp.cons.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 526.706
+    },
+    {
+      "checked_at": "2026-12-17T04:44:20.072Z",
+      "url": "ftp://ftp.consultant.ru/",
+      "host": "ftp.consultant.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1277.91
+    },
+    {
+      "checked_at": "2026-12-17T04:44:19.588Z",
+      "url": "ftp://ftp.ctm.ru/",
+      "host": "ftp.ctm.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 452.74
+    },
+    {
+      "checked_at": "2026-12-17T04:44:19.928Z",
+      "url": "ftp://ftp.d-link.ru/",
+      "host": "ftp.d-link.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 671.981
+    },
+    {
+      "checked_at": "2026-12-17T04:44:20.605Z",
+      "url": "ftp://ftp.diplom2.ru/",
+      "host": "ftp.diplom2.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 670.409
+    },
+    {
+      "checked_at": "2026-12-17T04:44:21.554Z",
+      "url": "ftp://ftp.eimb.ru/",
+      "host": "ftp.eimb.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 960.143
+    },
+    {
+      "checked_at": "2026-12-17T04:44:21.695Z",
+      "url": "ftp://ftp.elcom.spb.ru/",
+      "host": "ftp.elcom.spb.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1090.02
+    },
+    {
+      "checked_at": "2026-12-17T04:44:21.874Z",
+      "url": "ftp://ftp.elekam.ru/",
+      "host": "ftp.elekam.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1218.129
+    },
+    {
+      "checked_at": "2026-12-17T04:44:21.360Z",
+      "url": "ftp://ftp.elin.ru/",
+      "host": "ftp.elin.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 684.515
+    },
+    {
+      "checked_at": "2026-12-17T04:44:22.367Z",
+      "url": "ftp://ftp.eniko.ru/",
+      "host": "ftp.eniko.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1368.76
+    },
+    {
+      "checked_at": "2026-12-17T04:44:21.648Z",
+      "url": "ftp://ftp.epc.ru/",
+      "host": "ftp.epc.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 581.771
+    },
+    {
+      "checked_at": "2026-12-17T04:44:22.481Z",
+      "url": "ftp://ftp.etes.da.ru/",
+      "host": "ftp.etes.da.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1120.675
+    },
+    {
+      "checked_at": "2026-12-17T04:44:22.047Z",
+      "url": "ftp://ftp.europaplus.ru/",
+      "host": "ftp.europaplus.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 632.086
+    },
+    {
+      "checked_at": "2026-12-17T04:44:22.814Z",
+      "url": "ftp://ftp.galaktika.ru/",
+      "host": "ftp.galaktika.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 649.21
+    },
+    {
+      "checked_at": "2026-12-17T04:44:23.612Z",
+      "url": "ftp://ftp.geol.msu.ru/",
+      "host": "ftp.geol.msu.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1168.046
+    },
+    {
+      "checked_at": "2026-12-17T04:44:24.179Z",
+      "url": "ftp://ftp.gnome.ru/",
+      "host": "ftp.gnome.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1560.746
+    },
+    {
+      "checked_at": "2026-12-17T04:44:23.723Z",
+      "url": "ftp://ftp.gosniias.msk.ru/",
+      "host": "ftp.gosniias.msk.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1004.875
+    },
+    {
+      "checked_at": "2026-12-17T04:44:23.574Z",
+      "url": "ftp://ftp.gpad.ac.ru/",
+      "host": "ftp.gpad.ac.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 752.931
+    },
+    {
+      "checked_at": "2026-12-17T04:44:23.479Z",
+      "url": "ftp://ftp.gpntb.ru/",
+      "host": "ftp.gpntb.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 542.642
+    },
+    {
+      "checked_at": "2026-12-17T04:44:24.443Z",
+      "url": "ftp://ftp.ibs.ru/",
+      "host": "ftp.ibs.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 818.74
+    },
+    {
+      "checked_at": "2026-12-17T04:44:25.941Z",
+      "url": "ftp://ftp.iface.ru/",
+      "host": "ftp.iface.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1797.697
+    },
+    {
+      "checked_at": "2026-12-17T04:44:29.051Z",
+      "url": "ftp://ftp.inasan.rssi.ru/",
+      "host": "ftp.inasan.rssi.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 4140.004
+    },
+    {
+      "checked_at": "2026-12-17T04:44:25.710Z",
+      "url": "ftp://ftp.inec.ru/",
+      "host": "ftp.inec.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 543.167
+    },
+    {
+      "checked_at": "2026-12-17T04:44:25.902Z",
+      "url": "ftp://ftp.infin.ru/",
+      "host": "ftp.infin.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 726.399
+    },
+    {
+      "checked_at": "2026-12-17T04:44:26.001Z",
+      "url": "ftp://ftp.inotec.ru/",
+      "host": "ftp.inotec.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 419.849
+    },
+    {
+      "checked_at": "2026-12-17T04:44:27.610Z",
+      "url": "ftp://ftp.ipt.ru/",
+      "host": "ftp.ipt.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1530.462
+    },
+    {
+      "checked_at": "2026-12-17T04:44:27.921Z",
+      "url": "ftp://ftp.irkutskgiprodor.ru/",
+      "host": "ftp.irkutskgiprodor.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1528.435
+    },
+    {
+      "checked_at": "2026-12-17T04:44:27.218Z",
+      "url": "ftp://ftp.ist.ru/",
+      "host": "ftp.ist.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 600.404
+    },
+    {
+      "checked_at": "2026-12-17T04:44:27.710Z",
+      "url": "ftp://ftp.iszf.irk.ru/",
+      "host": "ftp.iszf.irk.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1066.133
+    },
+    {
+      "checked_at": "2026-12-17T04:44:28.122Z",
+      "url": "ftp://ftp.k-systems.ru/",
+      "host": "ftp.k-systems.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 512.555
+    },
+    {
+      "checked_at": "2026-12-17T04:44:28.312Z",
+      "url": "ftp://ftp.kaluga.ru/",
+      "host": "ftp.kaluga.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 601.598
+    },
+    {
+      "checked_at": "2026-12-17T04:44:29.744Z",
+      "url": "ftp://ftp.keldysh.ru/",
+      "host": "ftp.keldysh.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1669.333
+    },
+    {
+      "checked_at": "2026-12-17T04:44:29.513Z",
+      "url": "ftp://ftp.kentavr.com.ru/",
+      "host": "ftp.kentavr.com.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1343.661
+    },
+    {
+      "checked_at": "2026-12-17T04:44:29.076Z",
+      "url": "ftp://ftp.kiam.ru/",
+      "host": "ftp.kiam.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 569.894
+    },
+    {
+      "checked_at": "2026-12-17T04:44:29.927Z",
+      "url": "ftp://ftp.kiam1.rssi.ru/",
+      "host": "ftp.kiam1.rssi.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1411.943
+    },
+    {
+      "checked_at": "2026-12-17T04:44:29.691Z",
+      "url": "ftp://ftp.kmtn.ru/",
+      "host": "ftp.kmtn.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 640.634
+    },
+    {
+      "checked_at": "2026-12-17T04:44:30.616Z",
+      "url": "ftp://ftp.kot.spb.ru/",
+      "host": "ftp.kot.spb.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1153.049
+    },
+    {
+      "checked_at": "2026-12-17T04:44:30.532Z",
+      "url": "ftp://ftp.kraft-s.ru/",
+      "host": "ftp.kraft-s.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1021.084
+    },
+    {
+      "checked_at": "2026-12-17T04:44:31.400Z",
+      "url": "ftp://ftp.lcard.ru/",
+      "host": "ftp.lcard.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1046.867
+    },
+    {
+      "checked_at": "2026-12-17T04:44:31.148Z",
+      "url": "ftp://ftp.lebedev.ru/",
+      "host": "ftp.lebedev.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 689.399
+    },
+    {
+      "checked_at": "2026-12-17T04:44:31.882Z",
+      "url": "ftp://ftp.lim.ru/",
+      "host": "ftp.lim.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 961.241
+    },
+    {
+      "checked_at": "2026-12-17T04:44:31.965Z",
+      "url": "ftp://ftp.ltc.ru/",
+      "host": "ftp.ltc.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 564.763
+    },
+    {
+      "checked_at": "2026-12-17T04:44:33.974Z",
+      "url": "ftp://ftp.mccme.ru/",
+      "host": "ftp.mccme.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1733.353
+    },
+    {
+      "checked_at": "2026-12-17T04:44:33.177Z",
+      "url": "ftp://ftp.meteo.ru/",
+      "host": "ftp.meteo.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 565.12
+    },
+    {
+      "checked_at": "2026-12-17T04:44:33.708Z",
+      "url": "ftp://ftp.metropol.ru/",
+      "host": "ftp.metropol.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 741.651
+    },
+    {
+      "checked_at": "2026-12-17T04:44:34.059Z",
+      "url": "ftp://ftp.mlesna.ru/",
+      "host": "ftp.mlesna.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 624.956
+    },
+    {
+      "checked_at": "2026-12-17T04:44:35.313Z",
+      "url": "ftp://ftp.nedra.ru/",
+      "host": "ftp.nedra.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 864.235
+    },
+    {
+      "checked_at": "2026-12-17T04:44:36.598Z",
+      "url": "ftp://ftp.nioch.nsc.ru/",
+      "host": "ftp.nioch.nsc.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1507.632
+    },
+    {
+      "checked_at": "2026-12-17T04:44:36.365Z",
+      "url": "ftp://ftp.nsu.ru/",
+      "host": "ftp.nsu.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 563.408
+    },
+    {
+      "checked_at": "2026-12-17T04:44:37.231Z",
+      "url": "ftp://ftp.omega.ru/",
+      "host": "ftp.omega.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 619.814
+    },
+    {
+      "checked_at": "2026-12-17T04:44:39.665Z",
+      "url": "ftp://ftp.pdmi.ras.ru/",
+      "host": "ftp.pdmi.ras.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 2260.631
+    },
+    {
+      "checked_at": "2026-12-17T04:44:38.831Z",
+      "url": "ftp://ftp.plst.ru/",
+      "host": "ftp.plst.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 863.994
+    },
+    {
+      "checked_at": "2026-12-17T04:44:39.076Z",
+      "url": "ftp://ftp.prbank.ru/",
+      "host": "ftp.prbank.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 623.83
+    },
+    {
+      "checked_at": "2026-12-17T04:44:39.376Z",
+      "url": "ftp://ftp.prosoft.ru/",
+      "host": "ftp.prosoft.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 691.073
+    },
+    {
+      "checked_at": "2026-12-17T04:44:39.861Z",
+      "url": "ftp://ftp.qt.ru/",
+      "host": "ftp.qt.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 687.99
+    },
+    {
+      "checked_at": "2026-12-17T04:44:40.110Z",
+      "url": "ftp://ftp.radio.ru/",
+      "host": "ftp.radio.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 886.206
+    },
+    {
+      "checked_at": "2026-12-17T04:44:40.582Z",
+      "url": "ftp://ftp.robertsonblums.ru/",
+      "host": "ftp.robertsonblums.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 479.008
+    },
+    {
+      "checked_at": "2026-12-17T04:44:42.038Z",
+      "url": "ftp://ftp.rubtsovsk.ru/",
+      "host": "ftp.rubtsovsk.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1527.986
+    },
+    {
+      "checked_at": "2026-12-17T04:44:41.267Z",
+      "url": "ftp://ftp.ruslan-com.ru/",
+      "host": "ftp.ruslan-com.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 628.933
+    },
+    {
+      "checked_at": "2026-12-17T04:44:41.147Z",
+      "url": "ftp://ftp.russianet.ru/",
+      "host": "ftp.russianet.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 476.562
+    },
+    {
+      "checked_at": "2026-12-17T04:44:43.359Z",
+      "url": "ftp://ftp.science.tver.ru/",
+      "host": "ftp.science.tver.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 2093.458
+    },
+    {
+      "checked_at": "2026-12-17T04:44:43.070Z",
+      "url": "ftp://ftp.snpa.ru/",
+      "host": "ftp.snpa.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 526.296
+    },
+    {
+      "checked_at": "2026-12-17T04:44:45.562Z",
+      "url": "ftp://ftp.soft-tronik.ru/",
+      "host": "ftp.soft-tronik.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 2883.96
+    },
+    {
+      "checked_at": "2026-12-17T04:44:43.712Z",
+      "url": "ftp://ftp.speechpro.ru/",
+      "host": "ftp.speechpro.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 665.276
+    },
+    {
+      "checked_at": "2026-12-17T04:44:44.055Z",
+      "url": "ftp://ftp.star.spb.ru/",
+      "host": "ftp.star.spb.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 898.409
+    },
+    {
+      "checked_at": "2026-12-17T04:44:43.789Z",
+      "url": "ftp://ftp.steepler.ru/",
+      "host": "ftp.steepler.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 550.858
+    },
+    {
+      "checked_at": "2026-12-17T04:44:44.679Z",
+      "url": "ftp://ftp.techsuz.ru/",
+      "host": "ftp.techsuz.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 758.706
+    },
+    {
+      "checked_at": "2026-12-17T04:44:46.544Z",
+      "url": "ftp://ftp.teleserv.ru/",
+      "host": "ftp.teleserv.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 2453.252
+    },
+    {
+      "checked_at": "2026-12-17T04:44:45.275Z",
+      "url": "ftp://ftp.tonna.ru/",
+      "host": "ftp.tonna.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 568.007
+    },
+    {
+      "checked_at": "2026-12-17T04:44:45.853Z",
+      "url": "ftp://ftp.toz.khv.ru/",
+      "host": "ftp.toz.khv.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1023.637
+    },
+    {
+      "checked_at": "2026-12-17T04:44:46.230Z",
+      "url": "ftp://ftp.tsk.ru/",
+      "host": "ftp.tsk.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1037.707
+    },
+    {
+      "checked_at": "2026-12-17T04:44:46.099Z",
+      "url": "ftp://ftp.tz.ru/",
+      "host": "ftp.tz.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 536.457
+    },
+    {
+      "checked_at": "2026-12-17T04:44:48.391Z",
+      "url": "ftp://ftp.vsu.ru/",
+      "host": "ftp.vsu.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1087.286
+    },
+    {
+      "checked_at": "2026-12-17T04:44:48.426Z",
+      "url": "ftp://ftp.vtelecom.ru/",
+      "host": "ftp.vtelecom.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1105.639
+    },
+    {
+      "checked_at": "2026-12-17T04:44:48.016Z",
+      "url": "ftp://ftp.wadim.ru/",
+      "host": "ftp.wadim.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 649.221
+    },
+    {
+      "checked_at": "2026-12-17T04:44:47.987Z",
+      "url": "ftp://ftp.wave.ru/",
+      "host": "ftp.wave.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 572.287
+    },
+    {
+      "checked_at": "2026-12-17T04:44:48.405Z",
+      "url": "ftp://ftp.webapteka.ru/",
+      "host": "ftp.webapteka.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 954.504
+    },
+    {
+      "checked_at": "2026-12-17T04:44:48.775Z",
+      "url": "ftp://ftp.yurkevich.ru/",
+      "host": "ftp.yurkevich.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 889.928
+    },
+    {
+      "checked_at": "2026-12-17T04:44:49.367Z",
+      "url": "ftp://infoteka.nsk.ru/",
+      "host": "infoteka.nsk.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 972.916
+    },
+    {
+      "checked_at": "2026-12-17T04:44:49.840Z",
+      "url": "ftp://library.tomsk.ru/",
+      "host": "library.tomsk.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1014.254
+    },
+    {
+      "checked_at": "2026-12-17T04:44:50.226Z",
+      "url": "ftp://nauka.relis.ru/",
+      "host": "nauka.relis.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 748.659
+    },
+    {
+      "checked_at": "2026-12-17T04:44:51.248Z",
+      "url": "ftp://sibstn.nioch.nsc.ru/",
+      "host": "sibstn.nioch.nsc.ru",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 456.917
+    },
+    {
+      "checked_at": "2026-12-17T04:44:52.552Z",
+      "url": "ftp://ftp.acc.umu.se/",
+      "host": "ftp.acc.umu.se",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 537.085
+    },
+    {
+      "checked_at": "2026-12-17T04:44:53.076Z",
+      "url": "ftp://ftp.allweb.se/",
+      "host": "ftp.allweb.se",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 964.287
+    },
+    {
+      "checked_at": "2026-12-17T04:44:53.041Z",
+      "url": "ftp://ftp.artech.se/",
+      "host": "ftp.artech.se",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 682.336
+    },
+    {
+      "checked_at": "2026-12-17T04:44:52.991Z",
+      "url": "ftp://ftp.bahnhof.se/",
+      "host": "ftp.bahnhof.se",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 501.853
+    },
+    {
+      "checked_at": "2026-12-17T04:44:54.900Z",
+      "url": "ftp://ftp.mech.kth.se/",
+      "host": "ftp.mech.kth.se",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 889.566
+    },
+    {
+      "checked_at": "2026-12-17T04:44:54.844Z",
+      "url": "ftp://ftp.sunet.se/",
+      "host": "ftp.sunet.se",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 531.697
+    },
+    {
+      "checked_at": "2026-12-17T04:44:57.424Z",
+      "url": "ftp://ftp.update.uu.se/",
+      "host": "ftp.update.uu.se",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 3029.888
+    },
+    {
+      "checked_at": "2026-12-17T04:44:55.239Z",
+      "url": "ftp://ftp.arnes.si/",
+      "host": "ftp.arnes.si",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 332.625
+    },
+    {
+      "checked_at": "2026-12-17T04:44:56.071Z",
+      "url": "ftp://ftp.sac.sk/",
+      "host": "ftp.sac.sk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 766.396
+    },
+    {
+      "checked_at": "2026-12-17T04:44:59.437Z",
+      "url": "ftp://ftp.jet.msk.su/",
+      "host": "ftp.jet.msk.su",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 2863.281
+    },
+    {
+      "checked_at": "2026-12-17T04:44:57.410Z",
+      "url": "ftp://ftp.sai.msu.su/",
+      "host": "ftp.sai.msu.su",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 595.436
+    },
+    {
+      "checked_at": "2026-12-17T04:44:57.726Z",
+      "url": "ftp://ftp.tubank.msk.su/",
+      "host": "ftp.tubank.msk.su",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 814.407
+    },
+    {
+      "checked_at": "2026-12-17T04:44:57.715Z",
+      "url": "ftp://ftp.bnc.co.th/",
+      "host": "ftp.bnc.co.th",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 541.077
+    },
+    {
+      "checked_at": "2026-12-17T04:44:58.340Z",
+      "url": "ftp://ftp.iac.co.th/",
+      "host": "ftp.iac.co.th",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 991.054
+    },
+    {
+      "checked_at": "2026-12-17T04:44:58.057Z",
+      "url": "ftp://ftp.ksc.co.th/",
+      "host": "ftp.ksc.co.th",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 636.211
+    },
+    {
+      "checked_at": "2026-12-17T04:44:58.121Z",
+      "url": "ftp://ftp.linux.org.tr/",
+      "host": "ftp.linux.org.tr",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 395.639
+    },
+    {
+      "checked_at": "2026-12-17T04:44:58.657Z",
+      "url": "ftp://ftp.planet.com.tw/",
+      "host": "ftp.planet.com.tw",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 440.704
+    },
+    {
+      "checked_at": "2026-12-17T04:44:58.632Z",
+      "url": "ftp://ftp.upmost.com.tw/",
+      "host": "ftp.upmost.com.tw",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 320.028
+    },
+    {
+      "checked_at": "2026-12-17T04:44:59.057Z",
+      "url": "ftp://ftp.elvisti.kiev.ua/",
+      "host": "ftp.elvisti.kiev.ua",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 343.943
+    },
+    {
+      "checked_at": "2026-12-17T04:44:59.409Z",
+      "url": "ftp://ftp.freebsd.org.ua/",
+      "host": "ftp.freebsd.org.ua",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 653.824
+    },
+    {
+      "checked_at": "2026-12-17T04:44:59.630Z",
+      "url": "ftp://ftp.happy.kiev.ua/",
+      "host": "ftp.happy.kiev.ua",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 572.834
+    },
+    {
+      "checked_at": "2026-12-17T04:45:00.466Z",
+      "url": "ftp://ftp.mao.kiev.ua/",
+      "host": "ftp.mao.kiev.ua",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 870.51
+    },
+    {
+      "checked_at": "2026-12-17T04:45:00.422Z",
+      "url": "ftp://ftp.pmg17.vstu.vinnica.ua/",
+      "host": "ftp.pmg17.vstu.vinnica.ua",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 686.137
+    },
+    {
+      "checked_at": "2026-12-17T04:45:00.631Z",
+      "url": "ftp://ftp.stat.lviv.ua/",
+      "host": "ftp.stat.lviv.ua",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 735.946
+    },
+    {
+      "checked_at": "2026-12-17T04:45:00.632Z",
+      "url": "ftp://ftp.utel.net.ua/",
+      "host": "ftp.utel.net.ua",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 571.551
+    },
+    {
+      "checked_at": "2026-12-17T04:45:00.709Z",
+      "url": "ftp://vvv.kiev.ua/",
+      "host": "vvv.kiev.ua",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 536.5
+    },
+    {
+      "checked_at": "2026-12-17T04:45:01.537Z",
+      "url": "ftp://ftp.amulation.co.uk/",
+      "host": "ftp.amulation.co.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 905.24
+    },
+    {
+      "checked_at": "2026-12-17T04:45:01.121Z",
+      "url": "ftp://ftp.bbc.co.uk/",
+      "host": "ftp.bbc.co.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 295.447
+    },
+    {
+      "checked_at": "2026-12-17T04:45:02.068Z",
+      "url": "ftp://ftp.cix.co.uk/",
+      "host": "ftp.cix.co.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 343.604
+    },
+    {
+      "checked_at": "2026-12-17T04:45:04.413Z",
+      "url": "ftp://ftp.ebi.ac.uk/",
+      "host": "ftp.ebi.ac.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 811.632
+    },
+    {
+      "checked_at": "2026-12-17T04:45:04.335Z",
+      "url": "ftp://ftp.eye2eyesoft.co.uk/",
+      "host": "ftp.eye2eyesoft.co.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 578.128
+    },
+    {
+      "checked_at": "2026-12-17T04:45:04.298Z",
+      "url": "ftp://ftp.fast.net.uk/",
+      "host": "ftp.fast.net.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 451.396
+    },
+    {
+      "checked_at": "2026-12-17T04:45:05.179Z",
+      "url": "ftp://ftp.hgu.mrc.ac.uk/",
+      "host": "ftp.hgu.mrc.ac.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 1079.853
+    },
+    {
+      "checked_at": "2026-12-17T04:45:05.596Z",
+      "url": "ftp://ftp.mrc-lmb.cam.ac.uk/",
+      "host": "ftp.mrc-lmb.cam.ac.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 541.718
+    },
+    {
+      "checked_at": "2026-12-17T04:45:05.661Z",
+      "url": "ftp://ftp.mssl.ucl.ac.uk/",
+      "host": "ftp.mssl.ucl.ac.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 597.423
+    },
+    {
+      "checked_at": "2026-12-17T04:45:05.815Z",
+      "url": "ftp://ftp.pellcomp.co.uk/",
+      "host": "ftp.pellcomp.co.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 187.941
+    },
+    {
+      "checked_at": "2026-12-17T04:45:05.857Z",
+      "url": "ftp://ftp.plsys.co.uk/",
+      "host": "ftp.plsys.co.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 112.419
+    },
+    {
+      "checked_at": "2026-12-17T04:45:06.320Z",
+      "url": "ftp://ftp.robots.ox.ac.uk/",
+      "host": "ftp.robots.ox.ac.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 437.752
+    },
+    {
+      "checked_at": "2026-12-17T04:45:06.602Z",
+      "url": "ftp://ftp.sanger.ac.uk/",
+      "host": "ftp.sanger.ac.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 668.455
+    },
+    {
+      "checked_at": "2026-12-17T04:45:06.680Z",
+      "url": "ftp://ftp.shef.ac.uk/",
+      "host": "ftp.shef.ac.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 454.472
+    },
+    {
+      "checked_at": "2026-12-17T04:45:06.767Z",
+      "url": "ftp://ftp.solis.co.uk/",
+      "host": "ftp.solis.co.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 447.155
+    },
+    {
+      "checked_at": "2026-12-17T04:45:06.820Z",
+      "url": "ftp://ftp.stats.ox.ac.uk/",
+      "host": "ftp.stats.ox.ac.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 289.436
+    },
+    {
+      "checked_at": "2026-12-17T04:45:07.328Z",
+      "url": "ftp://ftp.susx.ac.uk/",
+      "host": "ftp.susx.ac.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 652.176
+    },
+    {
+      "checked_at": "2026-12-17T04:45:07.027Z",
+      "url": "ftp://ftp.tcp.co.uk/",
+      "host": "ftp.tcp.co.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 347.201
+    },
+    {
+      "checked_at": "2026-12-17T04:45:07.395Z",
+      "url": "ftp://ftp.zetnet.co.uk/",
+      "host": "ftp.zetnet.co.uk",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 282.828
+    },
+    {
+      "checked_at": "2026-12-17T04:45:07.621Z",
+      "url": "ftp://ftp.sudo.ws/",
+      "host": "ftp.sudo.ws",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 264.076
+    },
+    {
+      "checked_at": "2026-12-17T04:45:07.726Z",
+      "url": "ftp://ftp.is.co.za/",
+      "host": "ftp.is.co.za",
+      "port": 21,
+      "status": "up",
+      "latency_ms": 290.456
+    }
+  ]
+}

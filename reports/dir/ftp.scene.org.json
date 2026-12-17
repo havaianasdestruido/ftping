@@ -3,11 +3,11 @@
   "url": "ftp://ftp.scene.org/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-16T11:02:33.496Z",
-  "tcp_latency_ms": 594.656,
-  "started_at": "2026-12-16T11:04:15.537Z",
-  "listed_at": "2026-12-16T11:04:18.506Z",
-  "duration_ms": 2969.142,
+  "checked_at": "2026-12-17T04:44:01.788Z",
+  "tcp_latency_ms": 700.624,
+  "started_at": "2026-12-17T04:45:51.776Z",
+  "listed_at": "2026-12-17T04:45:55.880Z",
+  "duration_ms": 4103.766,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -53,7 +53,7 @@
     "permissions": null,
     "mode": null,
     "perm": "flcdmpe",
-    "unique_id": "36U22",
+    "unique_id": "34U22",
     "media_type": null,
     "link_target": null
   },
@@ -63,9 +63,9 @@
     "directories": 5,
     "links": 0,
     "other": 0,
-    "file_bytes": 35651977,
+    "file_bytes": 35652608,
     "oldest_modified_at": "2013-11-09T12:55:55Z",
-    "latest_modified_at": "2026-12-16T01:17:29Z"
+    "latest_modified_at": "2026-12-17T01:17:32Z"
   },
   "entries": [
     {
@@ -83,7 +83,7 @@
       "permissions": "drwxr-xr-x",
       "mode": "0755",
       "perm": "fle",
-      "unique_id": "36U10A3A8",
+      "unique_id": "34U10A3A8",
       "media_type": null,
       "link_target": null
     },
@@ -102,7 +102,7 @@
       "permissions": null,
       "mode": null,
       "perm": "flcdmpe",
-      "unique_id": "36U4",
+      "unique_id": "34U4",
       "media_type": null,
       "link_target": null
     },
@@ -121,15 +121,15 @@
       "permissions": "-rw-r--r--",
       "mode": "0644",
       "perm": "adfr",
-      "unique_id": "36U200",
+      "unique_id": "34U200",
       "media_type": null,
       "link_target": null
     },
     {
       "name": "ls-lR",
       "type": "file",
-      "size": 30286506,
-      "modified_at": "2026-12-16T01:17:26Z",
+      "size": 30287116,
+      "modified_at": "2026-12-17T01:17:29Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -140,7 +140,7 @@
       "permissions": "-rw-r--r--",
       "mode": "0644",
       "perm": "adfr",
-      "unique_id": "36U109604",
+      "unique_id": "34U109604",
       "media_type": null,
       "link_target": null
     },
@@ -159,7 +159,7 @@
       "permissions": null,
       "mode": null,
       "perm": "flcdmpe",
-      "unique_id": "36U2",
+      "unique_id": "34U2",
       "media_type": null,
       "link_target": null
     },
@@ -178,7 +178,7 @@
       "permissions": "drwx------",
       "mode": "0700",
       "perm": null,
-      "unique_id": "36U3",
+      "unique_id": "34U3",
       "media_type": null,
       "link_target": null
     },
@@ -197,15 +197,15 @@
       "permissions": null,
       "mode": null,
       "perm": "flcdmpe",
-      "unique_id": "36U6",
+      "unique_id": "34U6",
       "media_type": null,
       "link_target": null
     },
     {
       "name": "ls-lR.gz",
       "type": "file",
-      "size": 5364924,
-      "modified_at": "2026-12-16T01:17:29Z",
+      "size": 5364945,
+      "modified_at": "2026-12-17T01:17:32Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -216,7 +216,7 @@
       "permissions": "-rw-r--r--",
       "mode": "0644",
       "perm": "adfr",
-      "unique_id": "36U108E9E",
+      "unique_id": "34U108E9E",
       "media_type": null,
       "link_target": null
     }

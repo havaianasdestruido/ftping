@@ -3,11 +3,11 @@
   "url": "ftp://ftp.tu-chemnitz.de/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-16T11:01:31.154Z",
-  "tcp_latency_ms": 199.099,
-  "started_at": "2026-12-16T11:04:01.008Z",
-  "listed_at": "2026-12-16T11:04:02.931Z",
-  "duration_ms": 1923.456,
+  "checked_at": "2026-12-17T04:42:56.737Z",
+  "tcp_latency_ms": 461.045,
+  "started_at": "2026-12-17T04:45:34.182Z",
+  "listed_at": "2026-12-17T04:45:37.083Z",
+  "duration_ms": 2900.869,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -60,7 +60,7 @@
     "other": 0,
     "file_bytes": 4215200036,
     "oldest_modified_at": "2026-11-26T16:14:00",
-    "latest_modified_at": "2026-12-16T11:03:00"
+    "latest_modified_at": "2026-12-17T04:44:00"
   },
   "entries": [
     {
@@ -105,7 +105,7 @@
       "name": "tmp",
       "type": "directory",
       "size": 3,
-      "modified_at": "2026-12-16T11:03:00",
+      "modified_at": "2026-12-17T04:44:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
