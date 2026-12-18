@@ -3,11 +3,11 @@
   "url": "ftp://ftp.wayne.edu/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-17T04:43:09.414Z",
-  "tcp_latency_ms": 62.35,
-  "started_at": "2026-12-17T04:45:36.899Z",
-  "listed_at": "2026-12-17T04:45:38.069Z",
-  "duration_ms": 1169.212,
+  "checked_at": "2026-12-18T03:59:02.109Z",
+  "tcp_latency_ms": 138.856,
+  "started_at": "2026-12-18T04:01:25.926Z",
+  "listed_at": "2026-12-18T04:01:26.489Z",
+  "duration_ms": 563.862,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,14 +58,14 @@
     "other": 0,
     "file_bytes": 17994,
     "oldest_modified_at": "2013-08-22T00:00:00",
-    "latest_modified_at": "2026-12-16T12:50:00"
+    "latest_modified_at": "2026-12-17T12:50:00"
   },
   "entries": [
     {
       "name": "CPAN",
       "type": "directory",
       "size": 4096,
-      "modified_at": "2026-12-16T12:50:00",
+      "modified_at": "2026-12-17T12:50:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

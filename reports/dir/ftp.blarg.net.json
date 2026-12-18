@@ -3,11 +3,11 @@
   "url": "ftp://ftp.blarg.net/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-17T04:43:32.024Z",
-  "tcp_latency_ms": 196.163,
-  "started_at": "2026-12-17T04:45:42.344Z",
-  "listed_at": "2026-12-17T04:45:42.695Z",
-  "duration_ms": 350.327,
+  "checked_at": "2026-12-18T03:59:23.856Z",
+  "tcp_latency_ms": 243.218,
+  "started_at": "2026-12-18T04:01:30.700Z",
+  "listed_at": "2026-12-18T04:01:32.024Z",
+  "duration_ms": 1323.686,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -57,7 +57,7 @@
     "other": 0,
     "file_bytes": 188,
     "oldest_modified_at": "2017-03-21T22:50:45Z",
-    "latest_modified_at": "2026-12-17T05:01:03Z"
+    "latest_modified_at": "2026-12-18T04:01:02Z"
   },
   "entries": [
     {
@@ -83,7 +83,7 @@
       "name": "users",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-17T05:01:03Z",
+      "modified_at": "2026-12-18T04:01:02Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

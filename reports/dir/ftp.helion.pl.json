@@ -3,11 +3,11 @@
   "url": "ftp://ftp.helion.pl/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-17T04:44:07.624Z",
-  "tcp_latency_ms": 174.587,
-  "started_at": "2026-12-17T04:45:54.052Z",
-  "listed_at": "2026-12-17T04:45:56.547Z",
-  "duration_ms": 2494.951,
+  "checked_at": "2026-12-18T03:59:59.112Z",
+  "tcp_latency_ms": 217.941,
+  "started_at": "2026-12-18T04:01:40.644Z",
+  "listed_at": "2026-12-18T04:01:42.487Z",
+  "duration_ms": 1843.621,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -70,7 +70,7 @@
     "other": 0,
     "file_bytes": 133,
     "oldest_modified_at": "2004-06-22T08:12:42Z",
-    "latest_modified_at": "2026-12-17T04:35:35Z"
+    "latest_modified_at": "2026-12-17T23:24:59Z"
   },
   "entries": [
     {
@@ -134,7 +134,7 @@
       "name": "online",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-17T04:35:35Z",
+      "modified_at": "2026-12-17T23:24:59Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -172,7 +172,7 @@
       "name": "przyklady",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-16T10:28:11Z",
+      "modified_at": "2026-12-17T07:51:41Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

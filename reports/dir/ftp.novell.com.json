@@ -3,11 +3,11 @@
   "url": "ftp://ftp.novell.com/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-17T04:42:27.042Z",
-  "tcp_latency_ms": 338.525,
-  "started_at": "2026-12-17T04:45:27.195Z",
-  "listed_at": "2026-12-17T04:45:28.155Z",
-  "duration_ms": 959.715,
+  "checked_at": "2026-12-18T03:58:21.199Z",
+  "tcp_latency_ms": 327.474,
+  "started_at": "2026-12-18T04:01:17.037Z",
+  "listed_at": "2026-12-18T04:01:18.262Z",
+  "duration_ms": 1225.286,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -64,14 +64,14 @@
     "other": 0,
     "file_bytes": 4710,
     "oldest_modified_at": "2013-04-04T21:26:40Z",
-    "latest_modified_at": "2026-12-16T09:58:07Z"
+    "latest_modified_at": "2026-12-17T20:33:12Z"
   },
   "entries": [
     {
       "name": "incoming",
       "type": "directory",
       "size": 1654784,
-      "modified_at": "2026-12-16T09:58:07Z",
+      "modified_at": "2026-12-17T20:33:12Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

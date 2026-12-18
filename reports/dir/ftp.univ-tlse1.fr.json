@@ -3,11 +3,11 @@
   "url": "ftp://ftp.univ-tlse1.fr/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-17T04:43:20.641Z",
-  "tcp_latency_ms": 718.523,
-  "started_at": "2026-12-17T04:45:38.630Z",
-  "listed_at": "2026-12-17T04:45:40.807Z",
-  "duration_ms": 2176.6,
+  "checked_at": "2026-12-18T03:59:12.646Z",
+  "tcp_latency_ms": 712.52,
+  "started_at": "2026-12-18T04:01:27.862Z",
+  "listed_at": "2026-12-18T04:01:29.387Z",
+  "duration_ms": 1525.466,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -17,7 +17,7 @@
   "unparsed_lines": 0,
   "server": {
     "welcome": "220 FTP Server ready.",
-    "login_response": "*** Welcome to this anonymous ftp server! ***\n \n     You are user 1 out of a maximum of 400 authorized anonymous logins.\n     The current time here is Thu Dec 17 05:45:39 2026.\n     If you experience any problems here, contact : ftpmaster@ut-capitole.fr\n \n \n230 Anonymous login ok, restrictions apply.",
+    "login_response": "*** Welcome to this anonymous ftp server! ***\n \n     You are user 6 out of a maximum of 400 authorized anonymous logins.\n     The current time here is Fri Dec 18 05:01:28 2026.\n     If you experience any problems here, contact : ftpmaster@ut-capitole.fr\n \n \n230 Anonymous login ok, restrictions apply.",
     "system": "UNIX Type: L8",
     "features": [
       "CLNT",
@@ -65,7 +65,7 @@
     "other": 0,
     "file_bytes": 224,
     "oldest_modified_at": "2011-12-01T11:08:16Z",
-    "latest_modified_at": "2026-12-16T22:00:47Z"
+    "latest_modified_at": "2026-12-17T22:00:48Z"
   },
   "entries": [
     {
@@ -167,7 +167,7 @@
       "name": "hidden",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-16T22:00:47Z",
+      "modified_at": "2026-12-17T22:00:48Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

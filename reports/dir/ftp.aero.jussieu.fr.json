@@ -3,11 +3,11 @@
   "url": "ftp://ftp.aero.jussieu.fr/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-17T04:43:16.386Z",
-  "tcp_latency_ms": 420.341,
-  "started_at": "2026-12-17T04:45:37.759Z",
-  "listed_at": "2026-12-17T04:45:40.419Z",
-  "duration_ms": 2659.471,
+  "checked_at": "2026-12-18T03:59:08.899Z",
+  "tcp_latency_ms": 644.99,
+  "started_at": "2026-12-18T04:01:26.665Z",
+  "listed_at": "2026-12-18T04:01:28.387Z",
+  "duration_ms": 1722.757,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -17,7 +17,7 @@
   "unparsed_lines": 0,
   "server": {
     "welcome": "220 134.157.176.97 FTP server ready",
-    "login_response": "230-local time is Thu Dec 17 05:45:38 2026\n230-There are 1 connected users in your class.\n230-All transfers are logged with your host name and e-mail address\n230-to allow us to make statistics on the server use.\n230-\n230-Restricted use for latmos only and invited users  \n230---\n230-free space is 500G of 500G \n230 Anonymous login ok, restrictions apply.",
+    "login_response": "230-local time is Fri Dec 18 05:01:27 2026\n230-There are 1 connected users in your class.\n230-All transfers are logged with your host name and e-mail address\n230-to allow us to make statistics on the server use.\n230-\n230-Restricted use for latmos only and invited users  \n230---\n230-free space is 135M of - \n230 Anonymous login ok, restrictions apply.",
     "system": "UNIX Type: L8",
     "features": [
       "MDTM",
@@ -57,9 +57,9 @@
     "directories": 11,
     "links": 0,
     "other": 0,
-    "file_bytes": 164697659,
+    "file_bytes": 164697656,
     "oldest_modified_at": "2011-05-30T15:56:36Z",
-    "latest_modified_at": "2026-12-17T03:51:01Z"
+    "latest_modified_at": "2026-12-18T03:51:01Z"
   },
   "entries": [
     {
@@ -198,8 +198,8 @@
     {
       "name": "welcome.msg",
       "type": "file",
-      "size": 259,
-      "modified_at": "2026-12-17T03:51:01Z",
+      "size": 256,
+      "modified_at": "2026-12-18T03:51:01Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
