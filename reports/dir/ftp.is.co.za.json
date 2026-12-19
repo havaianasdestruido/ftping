@@ -3,11 +3,11 @@
   "url": "ftp://ftp.is.co.za/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-18T04:00:57.961Z",
-  "tcp_latency_ms": 663.45,
-  "started_at": "2026-12-18T04:01:49.765Z",
-  "listed_at": "2026-12-18T04:01:54.348Z",
-  "duration_ms": 4583.805,
+  "checked_at": "2026-12-19T03:57:12.661Z",
+  "tcp_latency_ms": 723.465,
+  "started_at": "2026-12-19T03:58:10.367Z",
+  "listed_at": "2026-12-19T03:58:16.570Z",
+  "duration_ms": 6203.05,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -57,7 +57,7 @@
     "other": 0,
     "file_bytes": 3241,
     "oldest_modified_at": "2007-09-19T00:00:00",
-    "latest_modified_at": "2026-12-17T10:00:00"
+    "latest_modified_at": "2026-12-18T10:00:00"
   },
   "entries": [
     {
@@ -83,7 +83,7 @@
       "name": "FreeBSD",
       "type": "directory",
       "size": 4096,
-      "modified_at": "2026-12-17T10:00:00",
+      "modified_at": "2026-12-18T10:00:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

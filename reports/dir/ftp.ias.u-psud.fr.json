@@ -3,11 +3,11 @@
   "url": "ftp://ftp.ias.u-psud.fr/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-18T03:59:09.711Z",
-  "tcp_latency_ms": 469.8,
-  "started_at": "2026-12-18T04:01:26.825Z",
-  "listed_at": "2026-12-18T04:01:28.217Z",
-  "duration_ms": 1392.282,
+  "checked_at": "2026-12-19T03:55:21.204Z",
+  "tcp_latency_ms": 1171.609,
+  "started_at": "2026-12-19T03:57:43.069Z",
+  "listed_at": "2026-12-19T03:57:45.516Z",
+  "duration_ms": 2446.909,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -49,7 +49,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2010-01-19T14:14:58Z",
-    "latest_modified_at": "2026-12-14T13:20:03Z"
+    "latest_modified_at": "2026-12-18T13:22:01Z"
   },
   "entries": [
     {
@@ -265,7 +265,7 @@
       "name": "mchane-y",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-11T18:15:09Z",
+      "modified_at": "2026-12-18T09:41:57Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
@@ -1215,7 +1215,7 @@
       "name": "mdouspis",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-14T13:20:03Z",
+      "modified_at": "2026-12-18T13:22:01Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

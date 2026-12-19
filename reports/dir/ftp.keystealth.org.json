@@ -3,11 +3,11 @@
   "url": "ftp://ftp.keystealth.org/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-18T03:59:46.979Z",
-  "tcp_latency_ms": 137.898,
-  "started_at": "2026-12-18T04:01:37.572Z",
-  "listed_at": "2026-12-18T04:01:38.837Z",
-  "duration_ms": 1264.867,
+  "checked_at": "2026-12-19T03:55:58.683Z",
+  "tcp_latency_ms": 85.282,
+  "started_at": "2026-12-19T03:57:55.291Z",
+  "listed_at": "2026-12-19T03:57:55.766Z",
+  "duration_ms": 475.214,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,7 +58,7 @@
     "other": 0,
     "file_bytes": 0,
     "oldest_modified_at": "2016-06-13T00:00:00",
-    "latest_modified_at": "2026-12-18T00:00:00"
+    "latest_modified_at": "2026-12-19T00:09:00"
   },
   "entries": [
     {
@@ -141,7 +141,7 @@
       "name": "debian",
       "type": "directory",
       "size": 311,
-      "modified_at": "2026-12-18T00:00:00",
+      "modified_at": "2026-12-19T00:09:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

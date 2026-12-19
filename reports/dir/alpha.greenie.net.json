@@ -3,27 +3,33 @@
   "url": "ftp://alpha.greenie.net/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-18T03:59:22.544Z",
-  "tcp_latency_ms": 322.341,
-  "started_at": "2026-12-18T04:01:30.262Z",
-  "listed_at": "2026-12-18T04:01:30.673Z",
-  "duration_ms": 410.546,
+  "checked_at": "2026-12-19T03:55:34.124Z",
+  "tcp_latency_ms": 399.373,
+  "started_at": "2026-12-19T03:57:46.507Z",
+  "listed_at": "2026-12-19T03:57:49.610Z",
+  "duration_ms": 3103.269,
   "path": "/",
   "login": "anonymous",
-  "status": "error",
-  "error": {
-    "type": "error_perm",
-    "message": "500 OOPS: vsftpd: refusing to run with writable root inside chroot()"
-  },
-  "listing_method": null,
-  "timestamps_timezone": null,
+  "status": "ok",
+  "error": null,
+  "listing_method": "list",
+  "timestamps_timezone": "server-local",
   "unparsed_lines": 0,
   "server": {
-    "welcome": null,
-    "login_response": null,
-    "system": null,
-    "features": [],
-    "encoding": null
+    "welcome": "220 (vsFTPd 3.0.5)",
+    "login_response": "Login successful.",
+    "system": "UNIX Type: L8",
+    "features": [
+      "EPRT",
+      "EPSV",
+      "MDTM",
+      "PASV",
+      "REST",
+      "SIZE",
+      "TVFS",
+      "UTF8"
+    ],
+    "encoding": "utf-8"
   },
   "root": {
     "name": "/",
@@ -45,14 +51,34 @@
     "link_target": null
   },
   "summary": {
-    "entries": 0,
+    "entries": 1,
     "files": 0,
-    "directories": 0,
+    "directories": 1,
     "links": 0,
     "other": 0,
     "file_bytes": 0,
-    "oldest_modified_at": null,
-    "latest_modified_at": null
+    "oldest_modified_at": "2006-03-10T00:00:00",
+    "latest_modified_at": "2006-03-10T00:00:00"
   },
-  "entries": []
+  "entries": [
+    {
+      "name": "pub",
+      "type": "directory",
+      "size": 6,
+      "modified_at": "2006-03-10T00:00:00",
+      "created_at": null,
+      "accessed_at": null,
+      "changed_at": null,
+      "created_by": "202",
+      "group": "0",
+      "uid": null,
+      "gid": null,
+      "permissions": "drwxr-xr-x",
+      "mode": null,
+      "perm": null,
+      "unique_id": null,
+      "media_type": null,
+      "link_target": null
+    }
+  ]
 }

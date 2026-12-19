@@ -3,11 +3,11 @@
   "url": "ftp://ftp.keldysh.ru/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-18T04:00:21.016Z",
-  "tcp_latency_ms": 1048.055,
-  "started_at": "2026-12-18T04:01:44.571Z",
-  "listed_at": "2026-12-18T04:01:47.581Z",
-  "duration_ms": 3009.439,
+  "checked_at": "2026-12-19T03:56:32.770Z",
+  "tcp_latency_ms": 1157.655,
+  "started_at": "2026-12-19T03:58:03.634Z",
+  "listed_at": "2026-12-19T03:58:07.673Z",
+  "duration_ms": 4038.726,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -17,7 +17,7 @@
   "unparsed_lines": 0,
   "server": {
     "welcome": "220 ProFTPD 1.3.0a Server (KIAM FTP public server) [194.226.57.52]",
-    "login_response": "Welcome to ftp server of\n Keldysh Institute for Applied Mathematics\n Now is Fri Dec 18 04:01:45 2026\n See README file for user access rights explanation\n230 Anonymous access granted, restrictions apply.",
+    "login_response": "Welcome to ftp server of\n Keldysh Institute for Applied Mathematics\n Now is Sat Dec 19 03:58:04 2026\n See README file for user access rights explanation\n230 Anonymous access granted, restrictions apply.",
     "system": "UNIX Type: L8",
     "features": [
       "MDTM",
@@ -53,14 +53,14 @@
     "other": 0,
     "file_bytes": 857,
     "oldest_modified_at": "2000-06-06T00:00:00",
-    "latest_modified_at": "2026-12-14T11:07:00"
+    "latest_modified_at": "2026-12-18T09:54:00"
   },
   "entries": [
     {
       "name": "Incoming",
       "type": "directory",
       "size": 12288,
-      "modified_at": "2026-12-14T11:07:00",
+      "modified_at": "2026-12-18T09:54:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

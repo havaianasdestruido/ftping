@@ -3,11 +3,11 @@
   "url": "ftp://ftp.ncdc.noaa.gov/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-18T03:59:12.565Z",
-  "tcp_latency_ms": 144.24,
-  "started_at": "2026-12-18T04:01:28.213Z",
-  "listed_at": "2026-12-18T04:01:28.779Z",
-  "duration_ms": 566.23,
+  "checked_at": "2026-12-19T03:55:23.485Z",
+  "tcp_latency_ms": 161.038,
+  "started_at": "2026-12-19T03:57:44.104Z",
+  "listed_at": "2026-12-19T03:57:45.469Z",
+  "duration_ms": 1365.606,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -53,7 +53,7 @@
     "permissions": "drwxr-xr-x",
     "mode": "0755",
     "perm": "fle",
-    "unique_id": "32U22",
+    "unique_id": "30U22",
     "media_type": null,
     "link_target": null
   },
@@ -83,7 +83,7 @@
       "permissions": "drwxr-xr-x",
       "mode": "0755",
       "perm": "flcdmpe",
-      "unique_id": "32U5A8",
+      "unique_id": "30U5A8",
       "media_type": null,
       "link_target": null
     },
@@ -102,7 +102,7 @@
       "permissions": "drwxrwxr-x",
       "mode": "0775",
       "perm": "fle",
-      "unique_id": "32U5A3",
+      "unique_id": "30U5A3",
       "media_type": null,
       "link_target": null
     },
@@ -121,7 +121,7 @@
       "permissions": "drwxrwxr-x",
       "mode": "0775",
       "perm": "flcdmpe",
-      "unique_id": "32U80",
+      "unique_id": "30U80",
       "media_type": null,
       "link_target": null
     },
@@ -140,7 +140,7 @@
       "permissions": "-rw-r--r-x",
       "mode": "0645",
       "perm": "adfr",
-      "unique_id": "32U8F01A3",
+      "unique_id": "30U8F01A3",
       "media_type": null,
       "link_target": null
     }

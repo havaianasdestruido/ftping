@@ -3,11 +3,11 @@
   "url": "ftp://ftp.uni-potsdam.de/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-18T03:58:50.853Z",
-  "tcp_latency_ms": 388.783,
-  "started_at": "2026-12-18T04:01:24.519Z",
-  "listed_at": "2026-12-18T04:01:26.701Z",
-  "duration_ms": 2182.081,
+  "checked_at": "2026-12-19T03:55:01.153Z",
+  "tcp_latency_ms": 636.136,
+  "started_at": "2026-12-19T03:57:39.995Z",
+  "listed_at": "2026-12-19T03:57:42.980Z",
+  "duration_ms": 2985.122,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -58,9 +58,9 @@
     "directories": 3,
     "links": 0,
     "other": 0,
-    "file_bytes": 1497603,
+    "file_bytes": 1498137,
     "oldest_modified_at": "2026-01-28T00:00:00",
-    "latest_modified_at": "2026-12-18T03:00:00"
+    "latest_modified_at": "2026-12-19T03:00:00"
   },
   "entries": [
     {
@@ -85,8 +85,8 @@
     {
       "name": "ls-lR.gz",
       "type": "file",
-      "size": 1497603,
-      "modified_at": "2026-12-18T03:00:00",
+      "size": 1498137,
+      "modified_at": "2026-12-19T03:00:00",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,

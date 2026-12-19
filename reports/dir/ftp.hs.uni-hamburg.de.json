@@ -3,17 +3,17 @@
   "url": "ftp://ftp.hs.uni-hamburg.de/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-18T03:58:47.006Z",
-  "tcp_latency_ms": 971.943,
-  "started_at": "2026-12-18T04:01:22.496Z",
-  "listed_at": "2026-12-18T04:01:22.902Z",
-  "duration_ms": 405.788,
+  "checked_at": "2026-12-19T03:54:56.043Z",
+  "tcp_latency_ms": 787.252,
+  "started_at": "2026-12-19T03:57:37.935Z",
+  "listed_at": "2026-12-19T03:57:38.393Z",
+  "duration_ms": 458.464,
   "path": "/",
   "login": "anonymous",
   "status": "error",
   "error": {
     "type": "UnicodeDecodeError",
-    "message": "'utf-8' codec can't decode byte 0xe4 in position 15: invalid continuation byte"
+    "message": "'utf-8' codec can't decode byte 0xe4 in position 446: invalid continuation byte"
   },
   "listing_method": null,
   "timestamps_timezone": null,

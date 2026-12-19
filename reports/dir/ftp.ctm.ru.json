@@ -3,11 +3,11 @@
   "url": "ftp://ftp.ctm.ru/",
   "port": 21,
   "scheme": "ftp",
-  "checked_at": "2026-12-18T04:00:10.936Z",
-  "tcp_latency_ms": 379.557,
-  "started_at": "2026-12-18T04:01:43.066Z",
-  "listed_at": "2026-12-18T04:01:45.320Z",
-  "duration_ms": 2254.19,
+  "checked_at": "2026-12-19T03:56:24.876Z",
+  "tcp_latency_ms": 2698.8,
+  "started_at": "2026-12-19T03:58:01.413Z",
+  "listed_at": "2026-12-19T03:58:04.361Z",
+  "duration_ms": 2947.663,
   "path": "/",
   "login": "anonymous",
   "status": "ok",
@@ -65,7 +65,7 @@
     "other": 0,
     "file_bytes": 4631,
     "oldest_modified_at": "2009-10-15T17:28:18Z",
-    "latest_modified_at": "2026-12-11T21:13:52Z"
+    "latest_modified_at": "2026-12-18T21:06:26Z"
   },
   "entries": [
     {
@@ -91,7 +91,7 @@
       "name": "ctm",
       "type": "directory",
       "size": null,
-      "modified_at": "2026-12-11T21:13:52Z",
+      "modified_at": "2026-12-18T21:06:26Z",
       "created_at": null,
       "accessed_at": null,
       "changed_at": null,
